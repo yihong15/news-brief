@@ -1,0 +1,625 @@
+{
+ "name": "2026-12-04-noon",
+ "kind": "daily",
+ "slot": "noon",
+ "time": "2026-12-04T12:43:44.972732+08:00",
+ "items": [
+  {
+   "title": "FEV eDLP: Putting Batteries for Tomorrow’s Mobility to the Test Today",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "星洲日报",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0MjFMSk1KSnViRGtkWWpJWlktaWJKUVpDTVlIMTJyRjhoWEhrUHc1ZEJPTEloaHQ4UTlYLWhNWTNid2l2ZDdPVXUzNFBSRXEtS2djQTJQaG9JajI2RE05TWhEMHRlVkc5dnc?oc=5",
+     "title": "FEV eDLP: Putting Batteries for Tomorrow’s Mobility to the Test Today"
+    },
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTTI5NXc4Mmx2VDhrT1NQTFRoMXhVQWx3OXduYUl4M1RlVjVDemwtemxhVm5GOUNYQ3hjTlRoMXBKUnQ0M2ZaTUNLVG5iTDZ5YVNUNzVPQ3d4VUpqYUlGOERPOU9TQUROWUFGWDU2RDFhMUV3TnY1eXRGdjNpa1VENlpwVFF0bjJMeXpVaFlsTGd2Mm04aDlGOTFNbUZGbnJOUVFrbmNjWmRERGpOUGE3UkZzdVlRRW40ZDBrci1JMzdqdUtiNjZwRWt5c9IBvgFBVV95cUxPMXNhYzN5ZEhfYWRzbUtRT2JhWGotTFBSZ2ozTlVIRDNMNlE3UGlQSzRabGFjdXhMUUdOeldJY0NRd3EwdFVYR0xZZXBiaFFLN3k0VWp3MWZMbm9CTzllU3J1cm1UdHctdXkzaFN2c1c4NGp1U0RkcGJaYm9jeG1vSVlmNWgwVVlmMHFualFpWlYzeW5KSF9ITEhjM1AwWUlVQV93YTRabmNmdVlqSUM4ZzY3bE1KbmlxeWphUi1B?oc=5",
+     "title": "Zahid on one day working visit to Yogjakarta and attend Jogja Halal Fest tomorrow"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fT2tMNEYtaGdsRkZxZkpmNDNrTE5WZUZPd2MzX0g1aGQ3SXM5bkRnUVZIUXI0MDlYVkEtT2NrZC1jc21TMXhoS2w1YzJzVE4xZVQzXzdoSWdpUQ?oc=5",
+     "title": "DPM Zahid To Undertake Four-day Working Visit To Qatar From Tomorrow"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Puluhan ribu warga Israel 'berkampung' di negara jiran",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGwzbDhJbFlhUm54UW1iNjhHRF9wUWgxbFlERllZNjltcGtTbWQwU2VOYjVJRVl6d2RNUGctanNBTUZwcEIxMjVGbzJxYnBUQm5LRDR6dDdFdlNSek1JcjMyRXplUjRJSHJvVFRTekZ0RjlVZkdlb21WQW9ZSXhyeUJ5Y00xVHBqX1o0MkRsTzE4VnZCaHJCdVFFZzNTeEE1cFE1VDZOSTV2Rjl5aHFSTg?oc=5",
+     "title": "Puluhan ribu warga Israel 'berkampung' di negara jiran"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRTVjdDlrZW1nVkhGY3VEMm92Q2VjbVlMTnI4NHpNc1l2TnJHeFVfMU9nUXcyaTJHRUxSWXFDWTc1Y3c3QmVRNWZGRGQ1ZlBQbWJHNVpCc242a1ZCZk0yN05zRjd1NFdIbVh1bmM3MTBqeTN1d05BbTJwRHQxZDJGaTJHUVhvMVNaRTRiVVFCVEYxZHQ4QlBwRHBsSkNYTEsxZFl6eTJJa0kyeWxDVGJBU3czRTFPdmRvSS1PTDdIOENUdXp4TkVN?oc=5",
+     "title": "Kehadiran warga Israel meningkat mendadak di negara jiran Malaysia - Saifuddin Nasution"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0pYV0tXMGgxaTNFVGoyeXd4clBNVDBQa2ZKYV9IRnR5aV90WDktNHBpa19UWVJyTXdDOVB6WnBiLUZOeWM5WDQ3ZDA0NjBTNTVFR1VycFZxS1l1dFI4aFpNZ3NrR2FGNGRTaEJhWkM2OXc1SVp4cWdYckJkZ2I0UWlleXFCSTh5VWxneUV3?oc=5",
+     "title": "Puluhan ribu warga Israel di negara jiran"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "New Straits Times (NST Online) | Malaysia News & World Updates",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50NWRhOXZ0MDBoakJJSVJObWJybmpGNEQ5YUNpVnB3TGE0a3VrYnJjZmdsZS1Zcnd5bTg2d2xiVlBNcmRpdFdKd0RzYkEyMnBiMS1jd0pPdkIwdWhhcHh2VXNreDJiMzhyRXE0?oc=5",
+     "title": "New Straits Times (NST Online) | Malaysia News & World Updates"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa1BTaWVBTGNBeFVzVWtacnpBRFYxUWQtQk1tRFhUTm1pb3RlZnIyY0RHbVVlUHZTQUE0cnRScWpac0FpeHlUcjlyWVFlWUJkTHR4OEQ1cWo2WjJNVV9xU3I5a3lxc0JpZ1VlbGNLZ1NRTDlQWkZnRVIxTEJ2V2NhbXlyZmt0MHhTbjJvNlFUcE9FeWUteDlfcGVJRQ?oc=5",
+     "title": "Latest"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkbVB2NlkzVUNscFQzODVxUlRpN3pTVFBNZ1FVdjlxdXVTaGdNT1hxVkl3bzZlS2FPUmVNcnZrLUhodw?oc=5",
+     "title": "Haiti | Latest News & Updates"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "GPS unveils 10-point manifesto to propel Sarawak towards high-income status",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFF2LVRwZHIyUDZ1d2p2MDREU054WWlUT3YybXlveFpwczdTQVR6TnBRakIxbUNSYzBGQkNLNnJ5TnZFSXpKMHAwVXFWR2psa2hSbFpSdEQ1UlBaMnhsNEhRVFVRcEVudEl1a2d6MndpTUNIZl9kNDNHT2lKTzVrZVNReEpUc094VWtUZnp3cFRhdThyODZZaXNmZDZHUER5ekdWTkJaaURMVUMzaklsa29Vb29fbFZnNGfSAb8BQVVfeXFMUHFQMXhLWmExUF81MzllMG5EZ3hUQnY3M1N6d3loanpHMXJYUzhRV2NsYkh3RUl3bjNsQmFRUnlpMU9vTHhVTnBvMTBtZ0RFdnExanBDakY2R283bmd6UWY5eDFtY24tS0RFN0VCSnRkQkhXdkJLQXhxUklBODlPaVpMRDF6WFBaalBmU0RITW5iaUlBWnZpVngzdjNGejYyLVgwSEo1ZHczYnRxYldtY3lXcXdDZEhIOWhQRHREbXc?oc=5",
+     "title": "GPS unveils 10-point manifesto to propel Sarawak towards high-income status"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0lIWWlTUHdwMFBkSl9ZOU9mRzRCMDNwenlxam85SW8ydVozaWNjZUVtUW1xR0ZSUmJSZ2dUV1pEdVNIZExsYjNtd3dleVFHOHZzenM0dGxrLTdUdnJ5TU12YU9odXlxSnZLeTJzai05Zi1oWGZuMzBpSmtxNlljSUVqNGEtMmYwT2NtQ1RybUhHSU0?oc=5",
+     "title": "Autonomy, MA63 among agendas in GPS' new manifesto"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMXJLODNpcmx1bDlLNkg4U1dSVW1ZT3ZjM1UzY3hPNVRpQlFkOUo3YXNjUkFoc0FaRV9Yc3R5dDc4djZ1c2trdXFmcWlybXpGTThVdDd2NjB0OXFtdTZMZ0dfc25GaW1IYWpNc2VQRGNqeUJMdUt4Q25wRzhkS2tlb2hwN2ZHWnM4ZTdmcg?oc=5",
+     "title": "Hak Sarawak antara 10 agenda manifesto GPS"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "SPM paper leak: Police do not rule out papers were sold",
+   "summary": "",
+   "scope": "my",
+   "category": "社会",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTVnWS1ObEJlNmVLY19fUzdhQ19WdDlmN0lQc29MT3loRVRDMXFnMElVZEUzYzRENnhDMjhTMW1LaWplMXhHcmgwcHlPZmJPUVRYbk5fSG5sTE5OZEhsZjJJR2tWNmZZZXo4azFFWDZ4a1RfN1lMRzU1TUo0REtiVno3YmdUZ29UTEVoUDB6QWlNUHBzYnJqQUlMZVNyTWM3VERIVDliVkvSAa4BQVVfeXFMTzQwelhaQ0JEUG9Qak1aT0VWM0RFQkFBSWc5eWRmVEluMGRhRGxHbFgzMUNMZ0V3YW95VEJFRFpKQTNWMXRtX3dIY3M3U3RkSjRNckFVTTdlYTN6dm5zTnd6Q25yVVBVbFh4YS04NEJSX2N2cS1PRW9QUXhMQUFyeW8xdm5heGxNS3loMkpGZlFnVXhmX1prUTFrRVRMUjFvendSX0xBaU9lRTNCRlpn?oc=5",
+     "title": "SPM paper leak: Police do not rule out papers were sold"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2o3em1GYm9FWmkyRkk4UG5TMzVBSGNLSzVianJVazQyb1VDWUxpdUltQzhFdjkyOUFzaEVvTkx2S0JlNzAxM1Z3MWUzU1k5SVRFWEJ0eE01aHFkeU5PYnZJQ3pQZWVidDJNMHhpelIyTHV6RUFveDlUWEdzUGdDcHRndnpwemkxa3dNSFlTTU15SlJ5TlZtc0tnNTBSZ2RSYXpXUg?oc=5",
+     "title": "Authorities investigating SPM paper leaks under OSA: Saifuddin"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBucmFRWXlIbEpJUFNGdC11akR5QVdtbjNJZUd1WVYxYVRaTHRiOGRPRWI0a3g2aW4taEhjVlpFcS1iOEdReXVKTmdYZGN0NnhLTnI4eEFqLV92aTl2aVpvNG1R?oc=5",
+     "title": "Fahmi denies suspect held over SPM paper leak is PKR member"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Pan Borneo Highway project to proceed, no sections halted",
+   "summary": "",
+   "scope": "my",
+   "category": "司法",
+   "importance": 3,
+   "owners": 3,
+   "work": true,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPblZOY2Ewb1c2R001M1d1ZlFEMzRPc005VERuRjduR3VPMWpSVmNrRHdUaHQ2VGhKT29sYVZwOHQtNGVkU1RxdmZWakRDbjVKdDFKX0U2NFJQUkV1ZGVpUXNDdWNMbkNvZ0RwRUl0dEQ5bDVhR0N3ZkVkb3VYZXZNVTNhYkljekpnTm8tS0p3WWpsRnlvX3hiZ0tkdkZSMS1QR3RqTkRRRWNoNnNlT3hwYnhzaC1lNDlfMFEtTtIBrwFBVV95cUxOaEJUYjBiZHpVZ1VwRXU2Z09ubFJfd2JHRjlqS00tSUpKenJBSzNXbXZ3NmhLR0Z2cXVJUWNFeUpwMENTSXhXUVJqc3ZYQ0t2OVZPNkJONzNwd19Pc2VVTzR1alZ5R25rbGVIYzNhNDVJVlVFLU9adGZBM1BleDdCVVNITm5aYjBMWUdmdGQybFNfTWZmSktIWWtLQ19EZGdndTYwRUtHc3d2QnR4VkFv?oc=5",
+     "title": "Pan Borneo Highway project to proceed, no sections halted"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjOHVGeXFhdnB2TENaZWExRkNtZEJjbzQ3R05YaEpkZW9YSjVKeEkzZ1ZmWlBuU1llWkJsZC1HYWJTMXM3Q1pIOGU4X3dSakRSVGNJQkpmV05YUldaSXJHZDJwUmQ?oc=5",
+     "title": "New Data Centre Projects Subject To Higher Load Connection Charge"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFYzdkMlh6WEs5bTlaOG1jNkxBNGcwN00yVHVpQ3hXeU0xZE4zTEQxaVlzbExnalBpMmNHQ2ktLVR5U3YwLW5FYTIxN3pPRjh1?oc=5",
+     "title": "New data centre projects subject to more than 10-fold increase in load connection charge"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Fadhlina: SPM candidates must not let paper leak derail their dreams [WATCH]",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2VOSmZJU0JwNUxQanlEa1lJMjY5MUNfOEFEV045NVhFVVRSQkNydkxmR2FJLU9kZEdaZmZCM3lZRzNCX0Z5Wjc2ekNaV2ptaEhDYUhybWl0aHhKU0YwSmtrYWhOUDl1eXp0Y3ZyZXBSbE1GbTVSX0FHNUo1WERwMVk1QmpqSHZwWnloVkt4cWxjNFVtQ3BjMkVnZDd2YkR2bVJTTzZEV0xyQTJOOGJsV3kyMmhBNlFtcFHSAb8BQVVfeXFMUFBRb0ZlM1ZUbGdtRzFxUGNkSnlneW5HVDVUbVZtMnNvanoydkVZSUJCM2ZhbmNSaTlqdXBqeVBRYTlTVUNBYms4dHlzUXZjSWQ5WjBDclJocmpfZmdkNzhoSHNWQ3NEZEU4LUZ6WGkwQ3B2RFluX1dwMVFkSTMwMG9LVlJZR1ByYXRsc0dvOGFzYmJ6eGxOTWI4Y1RKaks2a1JUWnlhdkttZnRVdjZyeHdRcElqZW9LZ1p3TTNYNE0?oc=5",
+     "title": "Fadhlina: SPM candidates must not let paper leak derail their dreams [WATCH]"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkRwM1ZJakpHNmVmbURzazY4VHhNSGtsaUJ2cF9td2VBZEdjcTlMNHRReXdfUC1kZHJBaDlUaHk3eW1NY0NKbWpjY1pSUEhtbEk1TFlmT3gzeW1VZ3VoQkgxUWhzUXlHZEU4d2p0TC04QmE5NENyVTktbU9LVWVMVjNPQnl0TlI0RmtzcVFJdEd3eV8zT3RFZ2p1M3pydjdN?oc=5",
+     "title": "Fadhlina says SPM resit decision made in national interest"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwNDRkRGE0V0duTjREQmdUMWdTOE1MZDltVFo0SkdRRkJjZWwyOHlOaXF4NmEwS21wS0U2T0VrcnhHZHExOWtpU2dWRjd4Nng2enpDWExnX2Jvc21zTUFN?oc=5",
+     "title": "Decision To Make Candidates Resit For Leaked SPM Papers Based On National Interest - Fadhlina"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Indonesia discovers rare earth reserves worth over US$200bil, president says",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0FTUEc1Ylo3UUVqZkFVZzk4ekYyMWQ0OWphSFRnaC1qZGMtcXdIMERxTXFiTHhNNXFrWWYyaDg1QXpUdUNpel9INFZxU2pCZnRBc1RMYmFhdnF6bThieDhIeG9mUlhjczl0dHc3UzBGd2F6TWFyRkc3UlZ4Q0lDeVJqbkRiN3Ntb2h4SDFMVVBfTHdmbXh6S29FcDlZcF9Mak9rc3BhM3pibDZYLXE2ZnQzUzMxLTJ2MFRXRTJweF9lMHlGc280dW11SHJjSEc5?oc=5",
+     "title": "Indonesia discovers rare earth reserves worth over US$200bil, president says"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWXloUm5aZmJhc1FTV0pEZVM0cjJNTXNRRlVtUFd6blN2X3hJb2thc0gyRFVHUlVDd3BKR1lzcGE5OW1md2pzMWx3eDBSb2VzRlYxWjc2RFhmR3kxRGFQeDlYWVFmb0RKVlhoMlFpa3pHNEFlTTZiLWJlQ1VFdWg0RThteTdkQllXTUl2OUFZeFdBWUZfMHM3Y1F3blBKS1RtTkF3S2VFOUNKRWdId2RnZGx3cWw?oc=5",
+     "title": "Indonesia temukan simpanan nadir bumi bernilai lebih AS$200 bilion - Presiden"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnJmWVBFS20wLXFIdi1SNWE1Yjl6MjhNY2QxdlIwREJlSmdIME5hX1lMb3lra1EtTVdKRFJ5OHExMF9KVVVHTjNuYzcwbGRIcnowVkxCeGZXTk5CVE92WTc4eVI2djZ5c1BwVld5YUNydTRXS1JuN1p3N3ZQOEUyM2ZUdnVEUXQxc19mXzloaW1Wai12Z0VMWDM5S1pDNERGTWxIRjNiZkQ1VDFSTjVCMF9wNE1PclVhYlBCSW9LdWdxUld4?oc=5",
+     "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Bitcoin falls toward US$56,000 as crypto remains under pressure",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmp3MDhTeG5TakJaenRiNHk1X0Y0eHRmWmxLdkdoaGlTV2ZiNFFlN2pOT2pqUDZ6MDJoTlg3OHFaNXBVVzY2Q3NHX2RwbUhyLW93Wm54TE1xSHhuUVVhWkZmNVZMMG1IcmhhU0VRUzEwY3BMb2MwdUpndHB5X0loTmVZRmRLU1hiMUp3YmtDMm5FNjVSUm96dDJaVl9RMXRmbzYzTGpxVFNxY2dUb0NYdjRvXzFDTVlHTFRFeW5fQQ?oc=5",
+     "title": "Bitcoin falls toward US$56,000 as crypto remains under pressure"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oQnpDdzM3ZHFKYzJlekRBT19yNllVZXJLY1o4Q3RhcUZ5NWRaMTZCZF9WeFBPZUJaVi1yOVBWV2NkSTZYckZjTThlTUNiMzVJ?oc=5",
+     "title": "Asian stocks rise as South Korea rallies, bitcoin sinks"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+     "title": "Stocks rise, bitcoin tumbles on encryption worries"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Bernama, UNA To Forge Closer Cooperation In News Exchange, AI",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zU0VKamtweHhjazdNT3c4amMwVFRBaG1CeEJzUXJqelJWVV9OZ2dmb2loM2hWWVV0dHRkLXhzY3otSGx4UEZVMXdQMjZZT3d2em94dWozaHVaRmFn?oc=5",
+     "title": "Bernama, UNA To Forge Closer Cooperation In News Exchange, AI"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0JRYjA1eTkySGRidVJjaEpwZWRXQTlQNG45ai1LWFRpQUViRzJsV2hLblNZX0NNdlRXdkNjMzk4Z0Z5S0VvSFNNS3RBNDZqZVFIczlXaGY4ODVJa0hMTEhnTG04MnZqaXQ4LUZNRzUzYzV3REZHcnoxT0NEU3JXRlhyZlVHdjdiZ2RYMnFuRXM5Wnphemk4VGlRRFhDSWhV?oc=5",
+     "title": "OCI Announces Net Exchange Ratio and Convenes EGM"
+    },
+    {
+     "source": "国家银行",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qbDlnSXhncmJGbzlvRURqVmM4RWhiTHJ4MVlpY0VYUlFIczYyVVVsU1NOTjNUWGlBMExDZHEwY1hTZTNsZ1hDYkE0V1F1V2hVaGVyV28yTzRQZkdqc0E?oc=5",
+     "title": "Exchange Rates"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Skandal Nvidia: Jensen Huang mengaku cip diseludup, diasak dalam pendengaran Senat AS",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNzNZMDU4a2stcXhXMk1qVmtWdVRqdDFCWXJBUzVfNXJGd25SVGxocnJVSUl5SFRUUXQ2QUlJeXllSGJ1Sk5HRDVLRWltcy1PVnIxMWpVUmFaaXF1UVUyZzNBNERVM3llNnJIRVB3anlEbWxKQU5sQk1VQ2JJcmFYYUdjYTF1eGxQZ3o4cDJpelNyTEQ2YVdmOHE5bTZhRV9tS3ZqM3c2bHhTSEE3SlVKV0JHOFhmREFJZVJpTQ?oc=5",
+     "title": "Skandal Nvidia: Jensen Huang mengaku cip diseludup, diasak dalam pendengaran Senat AS"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWZDYzlKT3lrYmF6MldGQTN5YmFPYU9EQk9wZjNwdnk2TUh6eC0zdmxicDFfdTdhOXZ0VnF3dWotU2I2ZzhFZ25KTk9HelhPcFVPY1d4RURmakp4dVJMS1ItY2NWZWQwU25DZzRkV3YtdnhUNzhPeUgwMV9Uekgya0pyOW9wcHBfU0M0blFZSWpUQ3JkUHlwWll3X3kxekhHNUNyQzV4MkJyQQ?oc=5",
+     "title": "Jensen Huang percaya cip AI Nvidia diseludup masuk ke China"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44T0pxcVB3TG9KLUE4S2RwTVRFZHJ2NXJDMUlEWVlFSjlZYV8zRkR2blFzZWpqRnRYSHJpMzJvYW5DWm9HUF9CN0hJV0tTVGF3dmpPTFU0NUZWdnc?oc=5",
+     "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Nvidia didn't find evidence chips sent to M'sia diverted, CEO tells US Senate",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 9,
+   "owners": 9,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYmhFcEMzNTJsU3VQZXQxbHVoRjhUZHJZaVdvWUNlYk5aVHdEaDdEcm81aUdjM3Y2ZVZtSE93eklKRjI0eC1SVHk1VHBOV1haaFNoVEh5U2xiWjRWSWJLaVZPazFvTm5VSHlHZjFPTWQ3YXJ2M3BTZFdDRmVaOTdVRXRZNXNDVzlWUEUtdFdqampTS3IyY01qalktT1VPV09uWEtFT1BaQ3ZOTXdxME1wMG1GeFVhZw?oc=5",
+     "title": "Nvidia didn't find evidence chips sent to M'sia diverted, CEO tells US Senate"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByQlpfeDVUaWhfczh4SHZCZDREQmRaNE54Tk1nMVNJeGpaeG5qRWtIakRlZHV0YVZObmpob0N0Ql82N1pjUmo3Q0lvNHEzUGw3?oc=5",
+     "title": "Nvidia’s Huang faces angry Senate focused on chip diversion"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
+     "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+     "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+     "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0w4dkdtWDVGeV9YU0pkZVV1YmhveGJHMjgyM0FndUNJbEdYYUd3bFlDQXRYcnJpR1pUQTViSjdTME1TbWg3TFhtZVk1Z1AwTzg0cXNDQ2UxYjJkclVvSEptS1ZVUTVWTTZWRUpDNUtOYW5VN1FTcVNCcE9oU3c1Q2phdnJ5MS1uUlNvck5ZUi13UnNvQnRFQnNDbE5BUzlUM25UaUVhUlfSAa4BQVVfeXFMTk5NOVpKT1BpMFhobnBIeXltYTl3dnVxRzNCZXQySWZBMk5HSlpiSDQwZWpvZmtfelBPNloxeVVyNThPcEdJT2dVVk5OWlRJUkRKOGlBc195Ums0U2tRSkc4QUpWd1lTZjduTmFsb24tMkU3aWMwUlNzZkxOa0JWWGRSWjU3LWIyWmljRmpPLVp0VUxRa3ZSVXVVUjZDWG15c1BnTXJJQmg3NHJweFJ3?oc=5",
+     "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXdJSnFwbFMyR0xBRGR6aE5jeF9wYnJRTnFfak1Ocm4zZzc5VE1sSnNXbkw0REc3RW5tN3M0ZzlJcXdMZnZ3OXlVcVFTcDhBelZFMDdGaGdETEJDWExhVDJmSzJDWTBXXzVUZFZOcnVYczY0MVl1TTd0N1FvRy0yaUZENVV5ZldZdHVLeA?oc=5",
+     "title": "Nvidia CEO Jensen Huang acknowledges chip smuggling in public grilling at US Senate"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3d0UnJhTEc2emNKLW9fWjViMm5ETlFwa0FBZzVKSDJnZWo5UUNnQ3Z2czN2R2lWQ3VmMkZPY2ozVXpnd1dZSFdOckpkazBXRVltanYxdjhBck5PTmpiMmtzRFFDdXFSYUstZHhQM3hGTTZ0OEszaVRNMnJfMlYwbzA3bmFqdGEyTHRBME5tVTU0WFVwVTdzT3BSSWRUTTZqR2xseHRzdVBUalBPVUEzNVF5VnY?oc=5",
+     "title": "Nvidia CEO's contentious Senate hearing in three minutes – video"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM19BUDIxYkdIa2p0aF9TdmpqV3dvOVMtbGs5MFVwcmo4NFlQREFVZ0RTUlMyVUtZSzBTczZtWkhhNXNBSFNhanRMNW5iMHo3MUZIZC0zb0dsMTk0M0NRb0ctOWZQVHZpczBaSERYczhVcmUybmNkNzRtSFl3bjJEaDRTVVJOSTgzQ0ZiWElOQjFrcDBoU0tiSXdqampuU0NG0gGgAUFVX3lxTE5odTh1OVdpYTM0UjV3TkZnbGpVRFhnU1R5QWs3eDJKUkk4eFB5V1FrNEFXXzNzY2kwQkxXSXdCZUZzN1JKY3g1c3BSbWdSY1Z6Sm5CLWt4R2x0bUliVFMzcXNjOVBsUmk4eEUyWU5pUFRDTGxxeUxIbTRqTnpvWTIyMUNSRVVSOVB1b054aHR5REpDYV93ZUU4dDNPN2xQdlY?oc=5",
+     "title": "Nvidia's CEO Jensen Huang tells Senate some restricted chips reach China in supply chain 'leakages'"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Four Injured As Houthi Missile Debris Hits Riyadh Office Tower",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04c3JUVERXdGloWUQ1c1RUQzU5aUltRURsaUdib2ttQ1J6c2NfdWFNRnpTMGNPU3JTR2U0bFpHall2cGRyeXVrT0dheDJvekdJSEN3dHMxREFpd3Nh?oc=5",
+     "title": "Four Injured As Houthi Missile Debris Hits Riyadh Office Tower"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5",
+     "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5",
+     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+     "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUDJzYlFNSlF5b0sxTXhieXpUcTA2ZW4tdmFkWHFXVnpoc3lUdkFyMG5sc09jRHdZclVrb2x0ZHBSUmFzZWQzYVZsQWd5ZURJZjJXa3FreF9wWkotS3Z1SVhaMUZRSjNiOG9WdE96aVRUVzMwakdnTVVVQTFrNXlMU1NsYUlLdmdqTDlTRXloRHJLRmJFd0VqOFpn?oc=5",
+     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "One Killed, One injured In Central Thailand Shopping Mall Shooting",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xUE9XdVB0R2ZEanoxNHNSbTNUUF9MandteTZSSG9IdS1WZXhXNGpCVWM1QkpEZGY0TFNiTmF6M1RueWhlcmFDcmFMTFNzT09zNEtmRG5vbHJEa3ll?oc=5",
+     "title": "One Killed, One injured In Central Thailand Shopping Mall Shooting"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVkdZRlo1UEg0bktOLWFxVU1HRnR6NlNGTUdXQ0dOdE83TVJvQkgwWkNXTXlzRnZSZXNpZ2YwRlRLRFZSWFRIZHdkWDBmV1FmUjlyT1JPYjlzZ28?oc=5",
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXg3c3RKUDVwV0RSZGRmNHQxZW1CcEdhNVcxRmdFcnJiRDFxQTl5amUyZGl5VThyZVg1VkFXMVo1ZjhTSlp3SDdmVmhQRjFPTkV0dTUzT21wck1QcmtEWnQxemJ5azRiWnJkeTVwZnVEbE9XRmJfM09xTFFLVldlWHFfVlRDSTdmdUlLSm1xS1I0bHo5VjNjcWR30gGfAUFVX3lxTE1aMVpCMjdzbldnWms2cS1KbkVyaGhYVEFoYUFUZWRiejU3YkxKX3JhZWFrQnFER0VxdWVKOF91UjdBZGlKS1JyQlMtSENIbEo1ZjdsV21hTkVRLUtPTUEyOEtPc0RBdzNMZ3RoQmNLMzJUeVNTNVpwNHFoUXZ2NjR6cml6ZW1TaldjVi1sZW9LTzlhQ29MOC1ZbUN6ajAtRQ?oc=5",
+     "title": "Four killed in Russian attack on Kyiv shopping centre"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXBabW9vTndzQkRtTE5PZFI1WXlRWVFMZHp0Sk9GUUVueGoyUDNiaWRobk11NHJrbXcyazRLMGZZZktDWE9JNmt2S2FNbjZhSlJUU0ZkUk9aS2J4anVVRVU0VXNjamdmU2tqQjM4UE56S0ViYVpmRHR4YlZ5c2xtaG9xTlN4VnVvaTdQNUJ0VlNsQQ?oc=5",
+     "title": "Gunman kills pregnant woman, wounds child in Thai mall shooting"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Nepal confirms thousands more deaths from August floods",
+   "summary": "",
+   "scope": "world",
+   "category": "社会",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ROHBqcUk3MVBZV25GY3JkQ256RGVMOXZoaUlKamd4RzlFZlp4TndFVk1YbDl4WEh3ak9jN0JFZGE4OGJOV2g0TFVyZ2R6RFN4b25fS1NiZnJmeEk?oc=5",
+     "title": "Nepal confirms thousands more deaths from August floods"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2VmT0R5enlGNmg5RmhEV3BvanJwNlZxTFo4cTYxb2JWazdMc1dmVWhyNHUwNmVqTlJ6YUl5Vm1fdXdCQ29MMWtzcF96MzdaV3gzRVdvNVhhelZhYkpfQkt2SjRvSnZZMjVTaW9CUnk1ZDQ4NnA5dFZpa1RIUjc2VGh4T2tEaEtUTmc1aDl1RnNuczB0NHUyWU1PaVRvTEQwa1FBaUxzbHk5eGtQ0gGyAUFVX3lxTE9nWVVrRTZuYzhMUTFJZGdWV1I1OFoyVEJYOXNCaWEyeGRjc2VVbTJieWFsQVd5ZnJkRUYtWTdnX2FmeUNqSVZ3dkVqaERfeUp6MDRFSWdOaVl5b1U2eFNCMzJTUGhyXzNzSmpDRnE1dmE1NzBCV25nYUMycWRCYVZCb1BPQUxwY1UwU3pDMnNaUllnYnlkdkhwMHF4VFA2UFZSVmFvNkNwUHdoWnJUSmpRdlE?oc=5",
+     "title": "Nepal declares dead thousands of people missing after August floods"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdk1UNmhmNzBzbXJ2ZE5FSFY5a243QzVTRmNJVXJscy0wcjVPQVNNcnFmdG1IOXd6S090bVE5Vk1ldXAxM2hTVEJPTnJtOFRwMVNjNms3NEhUMENZRjIxcWdFYi1qaGRkZkVoRHMzcHE1d1pNcDNpVGR5UmtILXUyMmZxal9UT0ZJdkhiQ2pJT1JyMWFvMTlOYmc3N01HYnRHMFc5cHNRZw?oc=5",
+     "title": "Thousands missing since Nepal flood disaster declared dead"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNDU4OUhqRklJRDlmTE9xeGF2MVpYSWR1d1I2NU82UmpleDJ1WFU1eGM3U29sV2F0OFdOSG1tTkI4YnNrNlpHdlZIMXBoNzhfRjRmR1JPT0xJWUhNbmhJVFFqLTNoT3BOT29sSFBuMEtRYy1NT1hONHdZUG1QalIzenZWN0lxUG13dzVsZG1mTWtIZkd1bzNvYS1wMzNHVmlsT3JHclByRWx4RkdkSzktSU96dElPWGw4WENDdW94QWlZZ3ZKSWtWZXA1NnhoOWFXVS1qT3h0WjZsTXh5SFI40gHfAUFVX3lxTE4wclVZQXhJeTJjWEY4bzVkbHY2U1lLUkZoUVhwczhjeHd1T1d5TmJFTFktTTZvdUFNVDNVY2tpWXQwcTJmRzdCckRxakZ2U0I3S2gxNVljUVVGRUpjQXQ4SGZlT0JldWhxdEpkNTUxcVJrY3ZlbFpmOWQxaTVRc3RFX1ROZHNWNHJ6VVVaSXZNd0VQSkh2d0pDdTB3bk5aUmYyZEVjTElHVGxDc29Ga0RzdDRMeldjcFRTTFh0aUNoc3JqTE5SY2wwcVlHRkRjS1h4aU5VXzBFZmlFOFd5Q1E?oc=5",
+     "title": "Nepal declares 3,915 people dead months after a flash flood devastated its Himalayan border region"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Failure to call Adam Radlan crucial, Muhyiddin's lawyer argues in Jana Wibawa case",
+   "summary": "",
+   "scope": "world",
+   "category": "司法",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVktMnVOZnBVa0dqek52Wm9jWGdPVHdrOU5fSnhZbEQteF9IU1pKQ2J5RC0tLTZocFF4dEViVTVDeC1PbHJvQmpnYVNMckpRSTVuS3RLbThQdHNxRHN5c1I1aDJXOE9oLTVuS0VkdlNyZ0FCdVVZelM5am9IaF9VNkZZRElUZktqUkpQWUlOWXdxaVFsWXlEcjhYLXR5bi15S19jMEt0aG54VGpuWGZxSHVkZWZibVQ3ejZCNNIBwgFBVV95cUxOeTZkMGFnRWplUHNfeHltRE1SakRkQUpyWXVSWXZGQ0VsOE1JSG0yYnFEdXlzWFE1NTZ0akgwbzNwX0lCekRXM2pZQ196eF94dzJ0R2hGOHNjQk9tZDFUa190aVY1OUF4eE1PTVBfUUhUdUpYWUpPNVNYZ3hXSVRsM3UxdzBmTmtDM0pCU09aNXBVbjdoM0xzVlB6b05KMUgyRlF1eVdQTlVuUlN6SGs0VWxKc0drMXlRRFNHTnEyT25nUQ?oc=5",
+     "title": "Failure to call Adam Radlan crucial, Muhyiddin's lawyer argues in Jana Wibawa case"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjcxV3V0dUVLSVpkcHp0SlMwNXZwTy1jQjJ0bXJPNWlpVVlqLWJWUU52T2xrODAyMmdFaUZHV3hMcXN2a1FWbmRPR05TVjBDOWNHYXRnX21QMHRPby1ra015bzAtQkFCZkR5VHh1T1JfUGxyZmN4cFM4N3M3R0lXa0ZtWWx6N0piMk1lbUFPdVRxTV81ZFR3MC15NENfSkhWX2dIUkUwMUF5dnk2T1ZQdnN3a3NmT2l6YUE?oc=5",
+     "title": "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjE0U0hJMjhLcWhab3hkZ1hKOE92N0N1V21YMF9ZdDVkNmtMbkFaNFdrcUVoZWVDZ01zdm93RmdZVTVqUjlNVl9NYUtNWTlPU3ZfT0xMMGJqZkVuZkVzUEM3VTZhaHdQNHFUZDV3eWN5VU9PdzA4RGhrajkzQkpmWEl5STN3RkxPWDNyM3dMTkdkdEl3ZVNUZ2hzZnJjYm1ocklhQ1ZRQUhXUQ?oc=5",
+     "title": "Malaysia's ex-PM Muhyiddin acquitted of sedition charge, lawyer says"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Strongest El Nino On Record Expected To Last Through March 2027 – WMO",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JaUxaNlNXa1BucHdrLUN6bnk5cXFHRnJqYkkwOTBSQzJwWHVRRGNjVFVGVl9TdFpPd2JiZmRnRXR0c2ZxRjR1dXhZVlRnNDJHc0l3a0lEWmtFSmha?oc=5",
+     "title": "Strongest El Nino On Record Expected To Last Through March 2027 – WMO"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5abkFWdTh1RVFYZGV0TUlyWXBycTFFR0U5Nnl0THVqUUxfeHF4QjZxekltTEg5N3YxRVN1cnZ2NGpfdThwTGZmVEJPdVRFdUNyQTBDU0J4U0lXUE0?oc=5",
+     "title": "Record-breaking El Niño pushes global temperatures to new heights"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjVUcFZkUmlyTXZSOXU2X2lSd0tqM2F2RHgyVGZTTk9sZkE5NmZUR1pBVDJoaHpHWUxZcnpiVmNkRmtQdDNmWC1vSy1lTG5mRThOazBsQ29JS3ZlOHg5ZGstMzFJUjNXUFppeUttbjZ6eUpjc1pzQUhzeDFTaXJCMlFxVlhUQ1ptOFI00gGLAUFVX3lxTE5BUnF1TnlBZ3dCU0ItMHhCQlNjTlN3RGI5ZHBSS1QxNkhUT1ZSQm9kd3FqWkJYazAzX1Q2M2hjUHJZTDdIOHhzS1M0TmxHNW03Vy1fYjFLUmdMZTY0ZmZubFRIV0RXcDJQR0FqX1A5SXpkT2JUemVYckxxZEhCQ3dkVmNxVjNvUFpYNXM?oc=5",
+     "title": "Record-breaking El Nino to last through March 2027"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Sarawak Shifts To Circular Economy To Cut Reliance On Waste Disposal",
+   "summary": "",
+   "scope": "world",
+   "category": "经济",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zUk1MM1VYNktLV1ltZ3NYMlBZNUJQazM1cnc3SFFuaWNUc0dZRVczX3hfRENlVDBsVF9XNEJZYjM3eXBnUmxjeWJUcnl0cUZvbk1hZUxxNFlwWC1DN3g0?oc=5",
+     "title": "Sarawak Shifts To Circular Economy To Cut Reliance On Waste Disposal"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
+     "title": "Trump says he spoke with Fed Chair Warsh about strong US economy"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVpOeUxGMUhZUjJnbG1oQnh1SXdHUDNIaGlENUt6WVJVcWl3WlFvckVNamhtLWNvS2JRcTh4T2VYMURNNVB4ODZBZW5fRzQtSVhEbWNReVAtWlZOMlRmYU5QQ2RRdHNPVURpOXljZ25rbm9NM2FKWGZLTUlVTTlYOHhLZDh1U18yLTRFdWstckdfUjl2bGhxQU12REplZ9IBowFBVV95cUxPdTh0S0VkMURxQWJQd0cxQkhMdUFMSzRVUkdMWVBMMkdUN1Q5dVdTOUstZFVKdkZSSHF3b3pXRHBCNEh4QWtiTUU0X3RzQnk0M3ZoMGZ3MGY5cjBabkNaYVJGZVVBbk90V013V013Y3BWZHZiWFBTSWtFLUFSY2dPUmZvZ2pWR0NIRjJlcEhtRzhJcXlDbTM0LV9OcTh2a3RFOFUw?oc=5",
+     "title": "Is the US economy too dependent on AI?"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "New revelations on Huang's affair ended 'around early 2026' expose Nvidia security blindspot",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKbjJ3V2w2QjNhUTFHbXJ0M00tcGRES2tJRFZCQm00OFc3azBEWkJPdG9sY053TnJxQ1hRaTliaGJrU2pvdzF4S1JTVkowMU5K?oc=5",
+     "title": "New revelations on Huang's affair ended 'around early 2026' expose Nvidia security blindspot"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1TekRCSFl5aEpkUFBYU1d5cUtBZTZyMUtZVURBYUQwODVKQmlQMzd0Y01sSktoQzl6ZmFKY1hXMENlZ1Zjc21zM1BUUFBwSUU1ejh5a0JtN25zVHZyaHc5MERKSlZmRXVCeVN3TEcxUGxLeWZIRVVMNHVpblBBMGNLTFE2NWE5RlE3ZGZOY00yZnJPYjZ5QWx5NFdBQzZnak5sdFZvTVl3M2ZlcVFNRk16Y0VOOTlIQjZN?oc=5",
+     "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWxwemZJc1liR3JwZVY0cXUtbGZXSzRJNll3ZmpDaFJNVGxvRE50RmNiZ2M5RXdQU1VmTW81cWlONVZqbjVpUW11VmlrRXozT3VNNUlKZy1hQUNuSG00ZGk1QWx0czBseDNHaFlJMngtSFZHWVlJbGZwYmJIZVBsUDFBT3N0cHhydkpsV2hUblo?oc=5",
+     "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1saFpSRFM1LXpRZEp2cXptWkY0dGcySmYyMHpJVEtaUXJrUzVUQzB3Qm9UZWQxVXp3cXNzMThTUkQ1eDJ5dkxyYVQxbDJIaHlyYkpMd3RtckItdHc?oc=5",
+     "title": "Petrol prices fall 16p in November in biggest monthly drop on record"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUN3dk9DRlNZS19GU002WDJQOFRhYWFoeW5ZN0VacVJ5QWVRaWZtMFBlX2NTVHJ5dVhoVm02eW9RMXl0X2dobUxjQ3YzM0NUN0xMT0NkYTM3bEhzdEN1MHRQNjNCLWVQenc0dnRSNkg5SXlpaUd5Qlh5Z0gwdFRaQkJTOTlFbDVDVzZOUnMxcE8xTGxuM0hvdE5mNDV2Q3FMUWRwZC1GS3J1ZHBrMmfSAbMBQVVfeXFMTU9xcDFTaVp4RFNrVlEwY2pXX1NFSDk2aFdUMXh3RHRQU0FvdGN5YU9ibkUyNWwzY29jREp1VDQyRE5RZ0dEOGN2UzB2NnF5bUtFWm56bUQ2Y0dwVC1rczZfejJteHlVQ2MxUksyUUk2NWlRYmo5d2hEQVo2akJHSjVNTnl0U3FuWDBmNHBXdm54dzJkNUxMNmtPdENxSEZDNnBCSGNUOXRDYzcwQTFCTTlXaEU?oc=5",
+     "title": "‘Strongest El Nino on record’ to peak in December-January, UN warns"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjNNdjltZnhkZDZTeVBqa0t5OFZhbHdtTU9qZXlzUmVvQTBDVGlrMmtfLVRKOHVqUXZYTE1sMFFkak1jTUpRX0tWNlVwTkJBN3lseVJYeEtObXB6X1RHV2JUOV9XVEV3X0RsZUl0TTZQYnJ2bkdLU1hsaU9iMW9xaXVBT0JuUkdZVjJiczAxZ18?oc=5",
+     "title": "Hong Kong logs hottest December day on record"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+     "title": "Crypto market value plunges below $2 trillion after big tech encryption warning"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSlNOVmRBamFLTno1bUJZalB5enNMQlJ0MGtOaVVaNEZ6bC1oakFJUFRZRnN4OURncS1lTnpRV1ppeHZSR0ZmUmNlWHIzYzc5SXVQM1Z2emRlNk1LYWYxZi1iVVF4SHNsNUtaVlJzejVsNUZrbEQyNmdiYVEwOWxBS3JiRFJhNUpDcUNKRUFkWXg5bGN1MXdCdkJyd1BEYlZGbV8xNll0U0ZINHdRR2swRTlfRG8tUdIBuwFBVV95cUxNV3Y0SHl4RGhiUjlRWnZrY3dYVDNrQl9CQTktREVhMjJEWWMtR01xeDNKNUJWc1g4Nml6YmQzenNqOE1lQWRTaUdtd2ZxSEliQmM1WF9ONTRXbkVzMHFBU0VhWGpna09RRmtYV2tOcWlhb2pyVVoybEZBSGdWMzNYYUxDYUlSbS1hbXh5NV9FVUNKMWNOWVpramVrZ1FZTmxpRXI4ZGw4VENvY2M0Wkg1blpFODFVME8wSGg4?oc=5",
+     "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5",
+     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption"
+    }
+   ],
+   "new": true
+  }
+ ]
+}

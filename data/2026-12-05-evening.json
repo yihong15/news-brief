@@ -2,444 +2,319 @@
  "name": "2026-12-05-evening",
  "kind": "daily",
  "slot": "evening",
- "time": "2026-12-05T02:11:45.270369+08:00",
+ "time": "2026-12-05T20:29:37.161336+08:00",
  "items": [
   {
-   "title": "Menteri Besar Kelantan diserang penagih dadah selepas solat",
+   "title": "RTS Link, flexible air travel arrangements to boost Malaysia-Singapore connectivity",
    "summary": "",
    "scope": "my",
-   "category": "政治",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGx1SXJXWEg4S3lNR0g1ZmtIZnZsNUtaTXRXTHdHd0NlMksyckoxYTdWQ003ZDJmTDkxdEhsazhyOURqanI5Mi12QU9NSVBzdjU1LUIydzBicWZMa2hCSk9rZEVWMUw2RFpBYndKRGFFQklzcUFRX0FSZmMwZzVoMmVXYkFpY3d3aENtUUpLMjZpbjhKbDZIQ1hvd0Q0Q0xvVGRxbG40Um12dmdzZktMZFBycjdmUmVHYmfSAb8BQVVfeXFMUFplYTBmQTBCVGprWTJJNWFCTGsxVHRPVUtxUDJnUjNsNjFzMGduN3RjOEhHX3VyZVB1TFV1TGxBTFFrMWw3UlRSUVpZRWZhQTE0QzBtUE9fcUFfcGZUbExTOW4tUzVqRVdPNDRqYnc4RThySE13b1paWVh5VkFwanhWUlJ0MlBaSDNZYnZiTFdMRjVGTnRpTUh1S21POTkwM1ZwdTBPd0dIeEd0bkFCR0pWTEtSNlRjX3M2eG9RaTA?oc=5",
-     "title": "Menteri Besar Kelantan diserang penagih dadah selepas solat"
-    },
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3FodU1keWxXNGwxWXZ5RENJQU5rSDBlSTROemtYUnoweVBkN1ZTZnVBcUxJel82NUMwQXZWekNzQjJtRDhPeTAwdmd2QVQwV1E3YVRkU0ZBY01fWTFoX0h3cE1OdlFrMjZtczVKc3VqMzBwTEtFbXlUb0FxdHhOcWpubkdESGg4V3JHdzQzNTdSSnJCd1Vmd05FTEZQTFVkb1JNb3FpclZ5c2I10gGyAUFVX3lxTE8wX2RRZ2FZMmJQWTlLdmhJYk9BUUFUNEkxS20wQ0JIOHlwQUFyTjgwLVk5Sml0SFpnbWQ0RnVZbFRLM0FRU2E4YmQzR3RrNlhldFIzUndqMGZOOF9yRWItVy1ScktmYkdGVnF4T2puUjR4TjF4ZXJIUzVlNk9MdkpmSUMzX0l5ZE5sTy15WGdqaF9FSDlFS1B4UXZhMlNMU1VGTzFKcG44Qk05ZUwyLWdVY3c?oc=5",
-     "title": "Kelantan MB assaulted at mosque after prayers, man arrested"
-    },
-    {
-     "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXh6dkNJNUtyc2phbkJYNUhYcmM2RVUwZ0xCT0NzZlR5VjNwYkl3eWhYSks3clh1YUJZdEFCYk9Nb2ZsbnRMX3NmSm1sa2NmODFJTFI4ZTEyZU9MQ3Jha29fSkRLcWhlazJvTUpHMHdyRExEck1YLVdnYURLMWFpdjBjeTEyRHRGS2I3MUhfWVF6OFBHZ0p0UzJYa3hsM1F6Mzg4?oc=5",
-     "title": "Man who attacked Kelantan MB remanded for four days"
-    },
-    {
-     "source": "Malaysiakini",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqUVJlSy1NSU52cHgzdEdobS1YZU4zQ09EVW1WVE44Zlhrci03bmo5NmtpNktqWDBTYWM0OVZLLUN2X25FUjdJNG5BMXRqdmVYX2tPdVlvWEcyVWZocE52Z0s3S0tjU0E2RUdhTVVkMA?oc=5",
-     "title": "Man kicks Kelantan MB repeatedly after prayers, Anwar orders probe"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQS0tRFdPTDY3NkdzWlB5bmhpc191VWRiY2NpMlFsWmdzZkYybE9rQUc1bFdlZ2tMaGViZU84dld3Tjg1VUlMQy16RWxGb29iVncwTGQ0NkdpTy1PNlNXXzNZeHdzajZJN0NoYzV2NUlDOXl5a0dWQXBiMGJwZHJHWDVyemNLYnRMdjcwTmRld0VCaGMwNnJOdjV6TTZuOXM?oc=5",
-     "title": "Kelantan MB attacked by man at mosque"
-    },
-    {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalY5LVZJaEZ3YkRqLTZDaVFTRjFCQ1RCbVBLbXNGUFd2MTQtQUtxTkIwQkxLWjZ2UmRDY2l1VkdSczc4cTBaeng2aUw0djNpSmtjZzhTR1lfWkZkWmlpSUlCbnF5RFpRajdpdWx3eTVaVG11U3lQSDdZejJBbEhDTHNnMTJtSzVjREFlTHpLN0NCX0hBdlFfQ1lYUGp6ME13TkE?oc=5",
-     "title": "MB Kelantan cedera ringan ditendang lelaki tidak dikenali"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "AirAsia to impose RM2-RM15 carbon surcharge on international flights",
-   "summary": "",
-   "scope": "my",
-   "category": "司法",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY3JVSm1uVjlYamZqMDdKcjRvTnZndlNrWnhVWlNZaEVlNlRYOGUwSjR3TEFUNE9OWGh6dXF2X3VLVWpRV1pjSjZYOXZ1REhnN3Q3YVBzNEdLNnBzSlRpNjZFMlJTWWNLSWFqSTdSTDJhdHRsMWZKY1BDdWMzMGJ0cXUxTS1sUnBQVU80SGNCLWtFYXlsNVhRZkt4UTRuUjc3S00tMUNfbk9zZUxSNVd1TU1zdjJFWDNISThfQVBKR09PLWhTNFQ2aQ?oc=5",
-     "title": "AirAsia to impose RM2-RM15 carbon surcharge on international flights"
-    },
-    {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZzlJVHRIYWtlRU5odV9MMGNpUU14MWlpSFNZdEpuM2VMUUlVb2NSTFdLQzVkbFpEQ2dZNk9rV0ZxRGdlUnBrcUJvQ3pneWcydEJMSUExRERuR1JLUHpZMjZGby05ZWdsSlA5a1d1R21YQmJKYlhBYTBzc1ZRX05JcUxzTTlVVnpiZEVxQmd1S2NzbWVISEkwVkVsVUJoX1ZZelQxR3N1azZueHJhTElMdEdMVkFVbHNTOFE?oc=5",
-     "title": "AirAsia perkenal surcaj karbon bagi penerbangan antarabangsa mulai 15 Januari"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXV0eG5kRWItWUp0NXFuaTU5NjRLUWd4dVEteGU4dzJTS0VJUnh4SjFRR09ESFNvMFYwRXZwaHNQN2Z5ZWktWFFJbllrRkFFV05laWpqMUlHcS0tWWdTM3NsdjJQZ1kyLVpNRFd1Q3hxcWN6aUo2bzRISWtpcm05RU5KZDB2aTJ6MlpvWDRCS1lBTkJIdnc5NmZmREs5czBCbHpuLVFPYjY?oc=5",
-     "title": "AirAsia perkenal surcaj karbon mandatori mulai 15 Januari 2027"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JTkZMaEVLbHNhWFhqdGJEVkJtcE1aLThBZHlublVDTmlTY0hGZmFFVlF0Mzlqb1pKOTM0ZUJKenJZNkRmZERpWl9YMEZGQkp6?oc=5",
-     "title": "AirAsia to introduce carbon surcharge on international flights from Jan 15"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXJJX2E1Sjd1YjloeHRfOFN2OENqYjZBSEVITEwxRzNIcGV5dXRmNVlrYk9DSG85Q2VnVVR6ekNaSmJYdl9MRTlVbWE0MmEweHJibExYVUhQX2lkLXFjWVJCWWF0ZGVlMXRueUZ3bldFbHRQdTdHOFlyZWt6OTQxN2xuczFPaHJ2Q05uTXhoVzBZQlJ3X2xaWXp2WkxwYUVPZkhCclB3?oc=5",
-     "title": "Malaysia's AirAsia to add carbon surcharge on international routes"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Kerajaan rampas semula 59 lot tanah projek River of Life akibat langgar syarat",
-   "summary": "",
-   "scope": "my",
-   "category": "政治",
-   "importance": 4,
-   "owners": 4,
-   "work": false,
-   "links": [
-    {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMndRU25TbXd2eHRaV1ZJTmJoUWh0UUhJZVltcGdDUzVzMDdGRmtvTUxKNkR3aTVDX2xKa0tNc3owcHhZUnh0eDlJdTVQQ1FPeG0wV1k0akJqejM5OWJkUlM2c0NzRExBbURsaXVQSkpuajdNSE00dFViOG1MOXpNUlV6aHFJa0hoTzgzaVB0QUlQY1JoT3FBbmlJbms5TW56Yl84ZmhXM0RqX2JlcFVQOFNGcU00WklzanNvR3M3ODR6WE55aWfSAcsBQVVfeXFMTmt2cUxpQlRVbkJLbFdONFJWTzlDa09BY2NaNWhaWVVOT2xTbTdMYjN6c1N0OGIwSENFQl81aExDcFc1VGRTVG1pMkFwcFlEaWx1SXF6VDlpNWg2bmFLSnlWbDFVUE1EUWcwMm1qYzYwOUw3SDNNS0pzSWZSX1k5Sm5nWmNRd013c2hjY1BCVzdwMEpTQS1ldU1mTEpPbUc3a2lKVXZtXy1NUmRYR21aY3dsQ0lzYTVCcGJZV0NfRnV5aW8xZVFWeFR1em8?oc=5",
-     "title": "Kerajaan rampas semula 59 lot tanah projek River of Life akibat langgar syarat"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNBUWdrQ1FHSGxfcEwwV2xKQ0c0dDZ1NkdCcEFQSEl6ZG12SG84NTJqWV9vSWlRdFhPYm0xb09ELUNFekV6OW9ETTkydFNOQU4zdzJnVVN2MzVvZEw1aEZLR3BCZzU5SjltdFR1Qnd6dXdsTUI1QzJubE5rOWZHem5vRVFoZElTRGdLVEhEeUlIQklBVi1ibV9SeVJnZ1plUVcwUW5MTVBBZzJKUkEzN2RycEFncGczc1ZLajB3R0ZfaWNkekkyeQ?oc=5",
-     "title": "Govt takes back 59 plots of land earmarked for River of Life project"
-    },
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fd3JBamJfazgwU2tuZXo4UVpMeVNkUHFlQWZDaWVhNFVYR2gyYU10cjd0cHRNMEk0WkRhQkFqeWF6Znl0NTNGcnZCaUxqUVNWa3BYc1VTMzdsZE5YRHNZ?oc=5",
-     "title": "Govt Reclaims 59 Land Plots From 'River Of Life' Project Due To Breach Of Conditions – PM Anwar"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWcG1WQlpJYVA1SnNxckFMbUJIbGJmQVFWRHU4d0lNTG4tR2NoQmQ5dm9JbVFTVlhMX1MtWDZQRkx2WDZaWlFQTTRnRUNBZE1x?oc=5",
-     "title": "Govt to reclaim 59 land plots from 'River of Life' project due to breach of conditions — PM"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "IPO KK Mart terlebih langganan 11.33 kali",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 4,
-   "owners": 4,
-   "work": true,
-   "links": [
-    {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVENiVTBxMHpxNUFKem9GR3Jsd2xlM3hMQ1hyMzVjS2h6RmRscXNDYTUzNTUxYm5QN1RQbXNYMXYwYlViS1lOcEZROTBSV0wtVDYyeWVQaWNIYjh6VExpcGR5dk9QMUdIam1BNk1McXJqNGZKT1pSVFh4M09kVUZhUm9WVHh1TF9sVFh5ZlNFYlpSNTVSOUk2MEhnQk5SWHFZ0gGmAUFVX3lxTE1aM0hsVXJMaXMwcFhoWnlyTEVHUGZ6RFNCQ3AwaHprS2lnTndTbkxza1IwcW5CWTV5S3dqYVZLZDZHeWd1Y0NHNEM4RmdFS1p6NDduRHJiYjVyM2szYXdfc21zSWJyOVZBMWV0cWJiMW9WUkpEVFFOUEJTMFd4TFVLejd6dldheC1XaTJITmJmZnBZc0EyUUR4alkzWVI3YWtqeEpiTnc?oc=5",
-     "title": "IPO KK Mart terlebih langganan 11.33 kali"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSGRlZ3dmRy0tcjU4Y0swSU1uaVZHT1huc0M2YV9WWVUwNGZkZFZxa0pfQjYyZFBHQ28wV1VIeXpxOERfa2tlanpMUVZCN0wtWFp6S1lKbTI4aGpvUkVNbVNWc3p4TEtLN05PdzhIeWh1SmE1ZlpmTDNsdWd0R3BTOVJDbWpzWmZVYU5zMzJWYWtGM25CV0l1NVVoYW0xaGwyblduWjZqTGwwTXZvclBQZENCcw?oc=5",
-     "title": "KK Mart share offer oversubscribed by 11.33 times"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNckg4YlhjTFVfUllRcmZjM24wM0IyYWdFXzhLUVlGZGNOMWxjQU03Rm5WMEViM0hVT29yUTl2emotYVFiaERMeGJBOW9peHREdzJid2MzT3dBdktvSTNwcEpwazRyd2toQ2tPRlVzX3J4bmlfeGxpc3REUVl6c2w4N191UGYwNU5vMjBMOGdoYk1PSUY3UlNj?oc=5",
-     "title": "IPO KK Mart terlebih langgan sebanyak 11.33 kali"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DTVBCdmpjYUl6WUg4ZjVtM3B2bm1hc01DamRjeFM4NUdHQmtFRlptTzc5RjBUeDRpT0dMemNpMWNEZVd4MnRRX3BmV1AzSHJL?oc=5",
-     "title": "KK Mart’s IPO oversubscribed by 11.33 times, final price lowered to 53 sen"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "(Video) SPM paper leak: What happened and why must students resit?",
-   "summary": "",
-   "scope": "my",
-   "category": "社会",
-   "importance": 4,
-   "owners": 4,
-   "work": false,
-   "links": [
-    {
-     "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTliUnRBYUpCSFJGdVJwclg4b2ZjUFo4VGtUQzZpdTA1ZjZPNm0tak03M1hMVnFxa3pvZXBQWDJLY084R0tfOFpGLXlXalg5am5ZLU5KcEVUWF9EcW9ldUM3ZkN5TUc5aGxsNjE0ZEtkZlNYS2ZsaHFxOUNNdXJTbUZxTEtEeG5kTGlEVE9jeDcxNnJDcFhKQ3VMb2dYWHdaQ3hmeXEzWldqcW9TU0dQRVlB?oc=5",
-     "title": "(Video) SPM paper leak: What happened and why must students resit?"
-    },
-    {
-     "source": "Malaysiakini",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYlRjYndsX0RZTG1QYzRMVUVvM25YU2Rkc3JQbVpoXzVtVzlrS2RBRXJFa1h3cmxTT2x6UmJxNDZKak01QlBDQ0Z4bVBLSHRiTU9YSnpoMUkwZk1fdlNDLWR0OU5vcFgzVFd4M1VLcjlmYjlhVjZsVVRscVZHQkNBMnhvbVlFMWZkTGxMeTZ0bl85Skd1c1FBdDNFam1VQktDenVTVg?oc=5",
-     "title": "SPM leak: Students pay the price while race takes centre stage"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdmZzSWFEbXFQQ0RWRWVMUXlPc1dYa0Fmb1p3VWZVOVNpUDhvQlphdFE0UTZDc1daVndZVVhBNVdubGRzcTB6dmlCQno5Z3VoSXVQdG5HaGc5MlkyM1NFX1N5T0JqRDdqMVZnQUJialNCc1lFdklJcGc1NWE2M3BkLXZTeFBaTllhMkhXSXhBZWlmanhsNnFwSGpXRDE3OG8?oc=5",
-     "title": "23 called up over SPM exam paper leak"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkRDYWhnbUxKVnFoN0Q0TkJuQW1xWDFad0JOV3JleFRqaU4xMm14Z2N2OTkwN3RhMEJzMlRqMnk1THZXNG9OcVRJWW9UcXctREhGeGZGaWxHS05Md1RjMXZFcTdRMW5yeWs4NGNRMjNidXFzRzl4UHFQUWcwbFgyamNkU2NjNmlHVklwcjQ2VDhjaml0LTVKSg?oc=5",
-     "title": "Malaysia considers delaying start of school year for some students after exam paper leak"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Mubarak Thahak hadir ke mahkamah untuk pertuduhan menghasut",
-   "summary": "",
-   "scope": "my",
-   "category": "司法",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYy12VzhucWlNYVRjRWh2OHFubUtWODNNYURoUjMzMThfTWczWUJEZHVycDBTU19tbjNLTnJCSlROTm4yWDQ4Yk9CeTdTS3V4UUhBRDhVT1hGTU9CdzBRaGpWbzJzM2hfcWVFNG5uYjB1M3BNTFFnVzh5cUNSdndzZHN1SkNORFdvR2ZGc19jWUlQUTZNWVhySjI0VFhaQXpQZzNlTlFXYXJ4ak5HSDRDZWZUX1BnWFlsLXfSAb8BQVVfeXFMT1NhaFVlZ2R3c2Yyd1BkdXRrS2JqVnhOZ2lJdUhOQ1ppalB1VXVQbG5iSGpfZERqTmx2ZGk3c2NaVVhRbEl0UnBHSTFSNFdEUEZVTDlfNDZJNzRIT2tsQlQxX3UtYm83U0hYN3NRVzQ3WnFqT2JxQUVwR1Y3M0RsYXJtWDhFTGhzWjBBTlVJX1E1NFFJblg0Z2l2QnBLcS1WQ2VpTm1td2pNUGVvOXFDYUx1Mk1KaW1zWEoyb25DYTg?oc=5",
-     "title": "Mubarak Thahak hadir ke mahkamah untuk pertuduhan menghasut"
-    },
-    {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGc4eS1ZZFhsUGVCQUdFV2pXclNtY3Jkam9XZ0hQZUpnbmMwUmZBR2VfdlZEcGctRGUxdzhpX1FWNkJtdk1MeWVIZ0VISURpZUhsWDJpSmtqbWNyUDVsUVh5NjBqMkYwNWtzUk11NWVnQS12WEpaR0VNelkxZDBnZVk1VUUtZ1F2U0tyZUtfOW9SWnJVZTROWUI1aUlUbWlhODNFcF9ucDZrWXhMU21aVndqM3k5NDR2dlhmaU9xZw?oc=5",
-     "title": "Mubarak gagal bagi kerjasama, polis terpaksa pecah masuk Balai Luak Sungei Ujong"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYV9yOXBybEpDaDdoSkhuR0xRWkVwcXJQblZTX0lSZ0FlOWRqUG8tU1RIcXhMYlhKcjktV05oSXdlZHNrSm81cEViaGV5eFRRSDJuQ3ZSYmVuQkNTN05scDZlU0tNdGJ2Sm5BaGg4M3JHV294V0ZmM1VRdnkwbjNPTmxvWXZtN1RHaThr?oc=5",
-     "title": "Mubarak tiba di mahkamah diiringi polis"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Soalan bocor: PM minta peperiksaan ulangan SPM disegerakan",
-   "summary": "",
-   "scope": "my",
-   "category": "政治",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOallVbHV6VE1zRW9jbjBqajRQcm5OY2FGVE5kTGw1MWxwTXVMN0RrTzAwQmg3MjQxSTRCV2xXNUJjNGZtUVlWdThmWDJCRTZZZW9QQWh2RDBNXzRDOEloNEhlcEp2M3NERmQ1djctTV9ySVhHZlJOUFNiZTV3ekxXTmVmOXN0cWNQSmhNX0MtMGVhR1h5RHZxYm95TE1wb2pBU3h5aXo2NTEwZzNvMlBSSks1OGFkdUnSAbwBQVVfeXFMTXFXVXBWUktCdW9qZDNSNDNhLTVkMWNWUm9uWS1qUzNlTURCN2VqUkJxbXVNNF9aVWE0d3NKVDY4amQ1WDRYZFpveWg3a0hRVjUwQm9uU3VXekFDMklrVTRucUJPU1hzWmh0UXFEd1NvVjJFZUtYLXZQRDhSRURZLThXZEhTUUl3N21tRVBYQ0VBZUZSQkxJVDNtazYtbHdVQXpQNG1NWFdIMHl1bXdBN0pIZ19CUVc1dTNDMlg?oc=5",
-     "title": "Soalan bocor: PM minta peperiksaan ulangan SPM disegerakan"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OOU0tS1B6T014cVlsODBPXzFoZnJMN2hIQ1pSWG9GcTM4NHJHTHVvUEg2a01td01Tc2lyOWMyS2l6Ukd2YmxILW8zRGl6RGw0ckl6R0ZLWVpIcmg4V25lYVVB?oc=5",
-     "title": "Anwar gesa segerakan peperiksaan ulangan SPM"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWxMQzNTUzhHZFRTZTloNjA4RHZqTGZCQzYzaWtiV2cyWjRaMWFUYXhlTzZCeEE4d2ZrbE84cVlzc0d4UnpyVzB1ZlJLcTBIMzkwdUlrbGs4QnpoT2oyXzhUd1hma1QzYXNiZ2h6LVpHMGJUSXUyQjkwWXhKYXE1dWdWRlFwX19pTmRJQ0VoR0twX2x5elRCQjRNSGcwSVpvUHI3U05yX0VENWxTcDVPMw?oc=5",
-     "title": "Parti Gerakan sasar raih semula sokongan pengundi Cina Pulau Pinang"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "NST Leader: Integrating refugees into nation's workforce",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORHVvRG9ETzNqQ1YzZ3lQNmJLbTdTLUtlRmxpVVZJZ2kydG9ZVUtzLU16c2RWZEhSQ2xwS1FaSnNLTHJFVTktd1dNazJsVklrbVB5VVlTZG1sWmttazhHRFJPckNEOGhNUWxjTzBXMHJWUUthQXl0dkt0dHRjWE1fSFJDZGxkN2JYYl9feVdSMzVmNndncWh2V1hud1FlVldEZ1BwWjRlRdIBrAFBVV95cUxNT1REX09QRHFkV3hMWmxpUGhUbUNBVmVudi12c2llajJ3Tl84Tkx6U25UQTFzVTAzeU1fcHpabC03cWNDQTFvM0FHakpoY0Q2SGlHZUJuVUIxSHdQVFg0Z0UtTWp5a1M3dU5BbjVxRUl6NkhKaU5JWTJ0SmZEajRuV2ZDX3BlZm51cDhTWUctMFZrUWFTaEJxU3hIQmtZTW8wWHEwR3JtcGRwbXZK?oc=5",
-     "title": "NST Leader: Integrating refugees into nation's workforce"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUkJ5TU85U1l6NnB5SWdhTlBiT1BjN1BhUXJUc0drbU9lZ1pPUS13d2ZLcFE4bnRxUVRBb1AwckxCc1NLZHVyQmRuUHgtTnhqRnlSLVV1a0V1b0xDX3BDWFRkX2FBRGhLWGFpT2pBVmZ6MV8xUEtwWEtQV3NWSkhmVGxwM3BuYTdjaHI4MEE1NmpsV2J2eUtVTFJwOUVJNENKVExOWnA5ellYeTdpNkdyU3hhU2tobVo0RV93?oc=5",
-     "title": "MyDigital ID financial integration under way, says ministry"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxVGI3WWNxaDFwRHRsbDFoMTBpWGoyM280ZldzTHE0NTlTcl91aWRfZVFob3YyT2pBd1p6cnFhc2lLYlV6Y0JsakNnU29BNHI3?oc=5",
-     "title": "Govt integrating MyDigital ID into financial sector in phases — MOF"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "New Straits Times (NST Online) | Malaysia News & World Updates",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mLTExWWZlUmJuNHpKMEdXOGdMSENtRDhPWmZOdFdEQ0RFOHVfeUlVbndXOGZBT3dqSnNKTlNVYmk0YmN1UWh4V1ljSU9tZDNjeTdZMHRxRldHNFJJcFY3dlNzeWlNdw?oc=5",
-     "title": "New Straits Times (NST Online) | Malaysia News & World Updates"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkbVB2NlkzVUNscFQzODVxUlRpN3pTVFBNZ1FVdjlxdXVTaGdNT1hxVkl3bzZlS2FPUmVNcnZrLUhodw?oc=5",
-     "title": "Haiti | Latest News & Updates"
-    },
-    {
-     "source": "大马交易所",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQm5NaUgyR3RzNF9vQ2RmXzU1Sm4tcFR6eEdwRVZYQ1VtcVI4UGUzcFpSc3g3NVhwRVVsajZPNlZZSGVBOUdJdlg1YmF2X1BNak5UcllwbkktZ3BHUUlxdjF3andIYi1wSEd5VVJSWVQzbVY2YVoxemZXcDhNbEh4WEoxNHRVb2RVR3QwN2pISGlvM21GTVlsUlFOSGZtWG1USWthVy1qTkdUQnpERnMxVG5IQ01oZw?oc=5",
-     "title": "News"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Police escort disputed Undang to court via back door after entrance found locked",
-   "summary": "",
-   "scope": "my",
-   "category": "司法",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlc3X0NxVXppbWZob2hVMVU1dnpCeUh2RW9WUXk1WkdTTkI1YWlneXlBS05NREV2OGlyc2xDUVZVSko4cjRJTmJ0RmI4dzZGc1RmSjNpVmszSUJyX3JrbzNlNEI1dEZaUFBFTzgyRkFwY0FfdVdScEpBeTJkamFhZ1I2aU5xNjZLbGNDbDMwczJ2eXlhT0R6VjRlc0ZMQWdsSGxqRTFZYTFBYmc3VC1nT3hnMGJvTmx0UGZV0gHAAUFVX3lxTFBaS1R0ZkV1YW1UU2N2ODRLQjU4SVpRa3QxVDRJN1pqWkg2SGZXTmtxVlVoUFZCZVk4ZHdyZkVnTTBIQ3RiUjRPNVhqWHpTRC15a0JJbG4yeE1fVmNRdUpUM0VnTm84bEJXVk80MnJFUDVMZlpYeTgxMDFIWUFLdWdEMVl0eXRhRUprLU5ZVTFWajNQbWZOZDJsZllBSEMyc1pDZmlpRi14OG9oNmlQUk9kT0t0Yjk3Unh0bm9BSk0tSA?oc=5",
-     "title": "Police escort disputed Undang to court via back door after entrance found locked"
-    },
-    {
-     "source": "Malaysiakini",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakVYdl9vU2ZDZUxvTUswVmFBZjFZdjFKSUY2Vkc0RjBiY08yU21qb1o3UDlXZkJBanBvYzhNeUs0X0pMSy1XNURVUFpnWGRDYVBxQmRNWThhbXNzY09PRXlGYWkyQzF4akN2cllFZEJkZERxcmNpTWlPNktaSUtYcGRjaTVqeXBHQUgzelFCZzhUSXdxSHdCU3MyTDJveEtrM1ZUcnZYT0p0V01u?oc=5",
-     "title": "Cops bust down door to bring disputed N Sembilan chieftain to court"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1obGFYR1Z2WVkzSk92SkVvOEs4SnYwYi1meHlZZFNOYnRUSWpZaGg1Z0w5MWhMcTlZVEdPTF9yNTNIdk16X2FtcUtXVmFlTXVm?oc=5",
-     "title": "Disputed Undang Luak Sungei Ujong brought to court under police escort in sedition case"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "SPM leak: Anwar wants reprinting of new question papers expedited",
-   "summary": "",
-   "scope": "my",
-   "category": "政治",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOERsNVhxZUpFSndZb3cwUXhFNTB5X3pEOXdsSk1VOFBvWkJWNVVQWHd1Wnd0eWRJdlV2SVZFMzhNRjg1WlBCQmNxbU9aTGRjaTJhdHI3WVdpZkZ4NXNvcURsYkl1NVBrNGdNeEU1MnNXLWpTWnJXbjd6M0VKWG9GbGxlYlhzLUtaaXVOemtXUlcyWjRHZkhOdHFzU0phYzZIbDZkbndFUUpxMlJnY0JrclA2Nnk?oc=5",
-     "title": "SPM leak: Anwar wants reprinting of new question papers expedited"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYVd0ektUYldGX2Y1MlRLZS1vczRqSjRTWlJiVWVPc2JLOERud0YtVko2MHljT0gwMHFHeEY2aDN6ZllYTVJYMHNaWDFrR0tEYnBmT1JpTFpfMExjQnJZaHJqTVpJVUw3Vk5Xb1gtQkxYNXJtbG5kbFN5d2luRHVYeW5zVmF5WnZnWGg1a01zNGFYRXJ3WHo3eFhPSTFxY3BI?oc=5",
-     "title": "Anwar wants SPM resit papers expedited"
-    },
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yb0FMd2tObkU5UnBVS1JzV0k4TC02M3FNOGhtT29BYXpBUkJBejhDMG43aHI0TnYxSlRGMnZ5blhiN1NOUXhMVnpqQWJONjRzVmdCNFRLRlY5VnMzWXdN?oc=5",
-     "title": "Anwar Urges Faster Printing Of Replacement SPM Papers, Wants Resits Before Mid-January"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "A taste of Malaysia in every pour",
-   "summary": "",
-   "scope": "my",
-   "category": "经济",
-   "importance": 3,
-   "owners": 3,
-   "work": true,
-   "links": [
-    {
-     "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZlFwTWdfb0ZubndoTks0SmpoaU40dXJtdzFGYTRiLXZCQmtweDByWXlQLTJqc1M2Um1kY1V2NU1RaXExd2lMdkNzY0FEYmw4bUJEOUVlRkJtZnRNT1hvR0JIYjBwZVdNMm1iVmhyZ3NyaktoWjRRVnh6NXJmTzlhR19penZ4ZWJpczJrSGNJVkE1UQ?oc=5",
-     "title": "A taste of Malaysia in every pour"
-    },
-    {
-     "source": "大马交易所",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlZscFVYMkJHQ2VrYm5LcUdPbnd2d0w2UzEtY01idHVzYjRyeHlqeWJ3VWNva1dSQmlUR2RTVVkzNjJLeVR5ZWk3akEzNnhidVMxSEtmQXdFWk9aRmo5dF95VFJ3ZTJMY21KS3VzdUphR2VpNjBiMHExdl9hZy01c3UwY1B6Z1czamdURVBaOF9xd28?oc=5",
-     "title": "FCPO - Bursa Malaysia"
-    },
-    {
-     "source": "统计局",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGEwRFA5TkpQRmIzUV9BRk5SNDJlRENaRTQtWmZibTZuTmFneTRVa0dJTWo2VDB1VGJtcEszekhEYUZ0NFdYN1Q4WFJlelZzYmMtYlZfd2JlMVNCS3pBbk0wV3h5WFdBSHplR1lMaHY1SjlzRGRrNUh4VmtHbG5JZVh5bw?oc=5",
-     "title": "Department of Statistics Malaysia"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "ACAB Calls For Greater MACC Investment In Digital Transformation, AI Expertise",
-   "summary": "",
-   "scope": "my",
-   "category": "司法",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rVmxLZWZmN0lGenF6cnNoMjRERW5GRC03blJxUGoyMFN6YUhDQ202RE15UzYxbWV3QnVnZHF1UkdzM0lTZmtnc3hVY0lsdFNodnJwT1lXaGZRUWRY?oc=5",
-     "title": "ACAB Calls For Greater MACC Investment In Digital Transformation, AI Expertise"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVZDRlNhcVlid3JGdFkwRTNsZHhiaDJSRW1hOFFKZE1RbXZaNzhYb01zU3FQaURtbnRWVHBFRWl0MEk3UXZLNFkwdGpLTGpqNFhPVURMUThTbDdObWoycWpZX1plOVpnTkg3TGxtbXZBTWJCNTlQUWtHaTVCdVllZGFGeXU1ZmR0dDdMQjYydldNRVRBanVYMzNyZXo3QQ?oc=5",
-     "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment"
-    },
-    {
-     "source": "统计局",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLURBX3JQbUJndk1OdWdHa2hEYnR1ZWJxYjJyRnAyaWVzaHpZVTNOdmZPVHc4cmRWSmxySVpRNTQ0aTItNTBudER4TVotY3BZM2p2Ry1wMVNkWUl2MzBNMkR2R0xKUHVhVzdkeS1GTU1MZTFfb3otb1F5eTdLS3FoUXBEZFdWbmM?oc=5",
-     "title": "THE LINKAGES AMONG ECONOMIC GROWTH, FOREIGN DIRECT INVESTMENT, CAPITAL FORMATION AND TRADE OPENNESS: INVESTIGATION BASED ON VECM"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Bernama, UNA To Forge Closer Cooperation In News Exchange, AI",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zU0VKamtweHhjazdNT3c4amMwVFRBaG1CeEJzUXJqelJWVV9OZ2dmb2loM2hWWVV0dHRkLXhzY3otSGx4UEZVMXdQMjZZT3d2em94dWozaHVaRmFn?oc=5",
-     "title": "Bernama, UNA To Forge Closer Cooperation In News Exchange, AI"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0JRYjA1eTkySGRidVJjaEpwZWRXQTlQNG45ai1LWFRpQUViRzJsV2hLblNZX0NNdlRXdkNjMzk4Z0Z5S0VvSFNNS3RBNDZqZVFIczlXaGY4ODVJa0hMTEhnTG04MnZqaXQ4LUZNRzUzYzV3REZHcnoxT0NEU3JXRlhyZlVHdjdiZ2RYMnFuRXM5Wnphemk4VGlRRFhDSWhV?oc=5",
-     "title": "OCI Announces Net Exchange Ratio and Convenes EGM"
-    },
-    {
-     "source": "国家银行",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qbDlnSXhncmJGbzlvRURqVmM4RWhiTHJ4MVlpY0VYUlFIczYyVVVsU1NOTjNUWGlBMExDZHEwY1hTZTNsZ1hDYkE0V1F1V2hVaGVyV28yTzRQZkdqc0E?oc=5",
-     "title": "Exchange Rates"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Skandal Nvidia: Jensen Huang mengaku cip diseludup, diasak dalam pendengaran Senat AS",
-   "summary": "",
-   "scope": "world",
    "category": "要闻",
    "importance": 7,
    "owners": 7,
    "work": false,
    "links": [
     {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNzNZMDU4a2stcXhXMk1qVmtWdVRqdDFCWXJBUzVfNXJGd25SVGxocnJVSUl5SFRUUXQ2QUlJeXllSGJ1Sk5HRDVLRWltcy1PVnIxMWpVUmFaaXF1UVUyZzNBNERVM3llNnJIRVB3anlEbWxKQU5sQk1VQ2JJcmFYYUdjYTF1eGxQZ3o4cDJpelNyTEQ2YVdmOHE5bTZhRV9tS3ZqM3c2bHhTSEE3SlVKV0JHOFhmREFJZVJpTQ?oc=5",
-     "title": "Skandal Nvidia: Jensen Huang mengaku cip diseludup, diasak dalam pendengaran Senat AS"
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMk0yTFl2Yzh0ejRRREJkTjJVOUtHX3JxalR3Wk1yaHYzd3lldW1KZGY4c254SXlHQVlUTDRnNnRVTTUybXkwUkFOTFpndW9wNmxCX1dEM2lNeDQ1TlJhdFlKaFktazNrdmpFa3puTmZYNUFtZ2tPODJUNTViN3lzSUNaMlFhRmJvM2pnazk0QWNqczRCMVZENU0xRmVSbGdRd3g1ZnpiWmdWSnVpTXhIWTQ1MmdIOV9UdFJVbUExQVNZeUxqNFdlR0Z1Y9IBvgFBVV95cUxOV2tXWkJkWlRST3FVdXNBZ2l2R2NTVk1NcFMxalkxQWVJcTdRclBtQ2FGOGduay1iQ29LT1NIR2JXRXBuM1U0TEF4d3BEMDdaeXVGbmhxQVhBSmFwRFkxUVpjY3RXMzI4bVJ3X1dfa29iM2NIclNOY2lIQl91SWN5eHZLUENQSmF4S1FPb1F1R3paREJpSTFsMWV4dzJnem1yOTlSN3FzcU9lcXZWNnk2TXU0WDQzRFV0UEMwOTN3?oc=5",
+     "title": "RTS Link, flexible air travel arrangements to boost Malaysia-Singapore connectivity"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNenNMSmZ3MTNFS1l3aThKQVVVa0I4TTZSQklFMjNyLXhsUXZVUzRpRFVPTWVONWp6UW5LeWxvY0ZURjFUUy12aC1MZnl0OU85SElfSGRlb3RoQUE0QlpBTTFPaUJPc1U3LVh2ZWxONHU0OTBOdHNhUzFPQlRtajBHbmRCd3ZJN0FLTF9mMUlNUVZaUnRwMEhkNkdyS3Rrd2wwZHZvUjU4NTlKQW9kV2hkbFg4WDBkOUlUTDJQRXRiSUlVVm96Q2c?oc=5",
+     "title": "Malaysia Airlines, SIA developing flexible fare system for KL-Singapore flyers"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUxjNUFRVUlycnhmVDJWaTVILU4yRDZfTlRIUDFWdF9aWHhSOHduTTNoSTJqTER3SnNSTlJXZlQtLTZzVERzWE1ZX1Q4YVJIRDJic2NSYWpsQzNIWUZvWjJsZkJpeE9fR0dzbE5ZZmNFMWs2RkdiV2dUQ1FfdFktOXJWUUQ5RkZSWlFvTGdqMW5sZTJLaUNldVh0b1NKYnhMaVlKR251VV9SVGtFV3pfTUxNckVrZVdGMF9KN2lzdmwyRzRxNkE?oc=5",
+     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PTzlsR0EwVVd4R1BuSmtUV0IxYnZiU1BXeXJ1bE12dzRuQ3lHM0JRcno3TTNTMnVTU2YwakpSazJvLUVmY3MxSVpfRFNaX2l4bzNoSjVON1l3dE5a?oc=5",
+     "title": "Singapore, Malaysia Airlines To Introduce Enhanced Fare Arrangement Next Year"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SUmt0UThlM1dkUWVqbWJ4MEVXeGR2bmpHRmM1TnJBUl82cko1dFV1YnJjenVPU1hPMWxBcXdHTHg2MHlqbTFNcEt2VWdWNHpv?oc=5",
+     "title": "Malaysia, Singapore Airlines to introduce enhanced fare arrangement next year"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
+     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDZ0NGZ4U1pjSnZ3Ql85YlBWWWlmUkhHdmFKMlExbDFLNmtyNFk3eTdoMFhEQks2dEl4TjdqWU5Ub1dydTg4OWFfdHI1Q2lSMHhiOFlOTmdiSkw2czRmdEk5cWFOZUVoRjc4WkF2Q2xMdWhpS3luQ1phbE9nQVF0eFYwTkZNRzczSUgwbFRJdGdPcnpiNzRZ?oc=5",
+     "title": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Anwar: Malaysia, Singapore make progress on longstanding issues",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVXJyMXd0aG9YUDgzNDg5NnFyaVBUbi1BTko1cTF5aEtWeFRUc0VxYU5Jd3RuNEM1a19XLVFXOHBJV2NRQUFkMmt0dXlkd2VlWURaclRINk84S3NsMzdGR3h4Xy1MSkFoQ1h1cTVPZGZpUGtOQ0NNaHZralowbDJlVEp2Zlo0LXVjMEdQdUhJeEZXVFJZNDZjbDkweWFOaTZlRDc2M29fNGR5NjFVX3NXetIBtgFBVV95cUxNSVBvSW5pMHRoSzQ3bEtwSjBTNmhsVHozN2F0bGhraVpvbDBHV0lrci1FTC1LbzQ1SnR4ZXlVUGUtQmZnZFBWNXlRZndxQW5JR1NGLWYzLVlXNGdzS3hoMTc5YUtueEpGMlNYQXlTUG1sQTRkU3hqbElac3VaQ3dXNHZXYlBfNTluVjdyRTBId2NRdkxqOTY1OXB3WWdmYkR4a1NINXllQXl5VDBwa1FGQnBEVW94Zw?oc=5",
+     "title": "Anwar: Malaysia, Singapore make progress on longstanding issues"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXJMNllQemV4YXhJODVOdVRtLVZyQXZGRE8wT0F6NmRHVjc4WnBmSkFMaFVkaEtHd3JwNldCUmYtS0xQREpFLUhjMk5wb1FsYi15T19pVGRlN0FHalhETlJaOHRoWU1rSi1LbE1rLVU2eWVrMDdjeGI5OURDR2JWWHNBY2xSLXFDcl9XbjBHLWZUanZoODFMR0N2cE5HVTdLR2pfSllmUHNPZXN5aG5ReWxmdVNlS2phYm1mYmowTzFCOE5vOVlsd3EtektTZmxJ?oc=5",
+     "title": "Malaysia firm on national interests in maritime boundary talks with S’pore"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGZjc5WnhsWEotcWk5dU54QkRUUnRORXhqTXFpLUsxNndyV1poTTB1YWc2UkVlWFRVSm5NdFh6dWZDa1pvMjlZYUFLSndqd0JSQ0VOUFZUUG1TTzJN?oc=5",
+     "title": "Malaysia Firm On National Interests In Maritime Boundary Talks With Singapore - Anwar"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JNGs1Z1FCZ3M3c29qak1IUzJmM3llbkJIaWpYNFEybnBSakotd2EzWm5WaWZIbExDdnVGTnI4U1NUVVA2TlJSSFJzMUFjRlZh?oc=5",
+     "title": "Malaysia, Singapore PMs reaffirm February 2027 launch for RTS Link"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDBLUGN5NVRMWjFUSVRqeDhHTUw2Rjg0ZlZoNjFaNUFfR21zTXhQaF9OTEpFaXFZampHTC1ZbVp1U0JuWEg3UmdzMW9nQUl1X3NZRzROc0hjNHRmUGpUYXY5OFN3YmxnTk9XOW9hWHJ5elBfR0dXYmpGNEZLbU96YUdDUWhPTERmeFNlbXhYblNoNHpWY3pXME9SV1p3SXlkaEZpLWZ2czBXVWJ1WWJV?oc=5",
+     "title": "Singapore, Malaysia ink supplementary agreement to update Johor Strait maritime boundary coordinates"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Lelaki, anak saudara hilang di Hutan Simpan Jerangau ditemukan selamat",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcnlPb0plWXNTR2h4anNTNmJ3UGItSWJILXJtWFpSd2FGTDg3UjJsSFVxX1k3ZS1YYmNiVlNIVC02bWlVQWRrOFhfUHQ3Nnloa0FmMVZDSUZ4NGo3eDdQVTNWNndwQTVLcWFrSmpaODVMWUh0WnFyUFdKeW5JUW56UjlBVXAyQUZtVExvb0lBeWlIVHlMX0ZNUW9Nc2NnbXM2cDRiN0t6Nm50VUZ3LTJKUXlJRnBELURfbm1ZLXNoZkd4cm0zQXdFWm5FUjhVdnBZR3hB0gHGAUFVX3lxTE1UQWhMSGZpOFZ6bE0yQ0toNm4ycGJGRWZhbk52YmxldmdFcmFvSDlCQ1piakh0eGp2VmZfbzhSQUllUjlRejZScEp2bVJYYmRXRTdzYXV3U0dnYXV5MGF3NG0yVkRYMVY2bklOd3NOTmxUdkVHeFhIbzJlVjFFczNFWm14ME1DSEVjMTVZQmJCZzVTLXNLYzcxUmUzYklJNlNfNUlLRHVtQmlRYkFOYlh5TTktSFUtelRzSVZCSktBbnFGc2pDZw?oc=5",
+     "title": "Lelaki, anak saudara hilang di Hutan Simpan Jerangau ditemukan selamat"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zZzFlZlplWllwWUM3VlY5dFktTUx0dXk3M3RSdlVlS01iWUkzS3lSaGVMMFhTajR1THlJMkRudEhfM0FXUHVkMHFCczhidlBfVGIxS2hpRU11Wml6ajN5SUNn?oc=5",
+     "title": "PAS tingkat kawalan keselamatan pemimpin selepas MB Kelantan ditendang"
     },
     {
      "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWZDYzlKT3lrYmF6MldGQTN5YmFPYU9EQk9wZjNwdnk2TUh6eC0zdmxicDFfdTdhOXZ0VnF3dWotU2I2ZzhFZ25KTk9HelhPcFVPY1d4RURmakp4dVJMS1ItY2NWZWQwU25DZzRkV3YtdnhUNzhPeUgwMV9Uekgya0pyOW9wcHBfU0M0blFZSWpUQ3JkUHlwWll3X3kxekhHNUNyQzV4MkJyQQ?oc=5",
-     "title": "Jensen Huang percaya cip AI Nvidia diseludup masuk ke China"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdU9BZGxGUDhOaTZrMk5GWGstZ1R3YnRwbkxDMVZpZUt1bEl2b3dOZEFVWk1ucnl5REdPRThfZEZWd3lvbU01a1lQNmtVbVZZN1VyU2NvY0w4MmVMYVpyVXlVNkE4dm5WU2kxWXRTVTNHYVR4VHNvdTFGd21hZ3BxaUU4MWlWYTFjN0haT0xNdmN0LVhGbkVuV014eDA?oc=5",
+     "title": "Pas tingkat kawalan keselamatan pemimpin utama parti"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Anwar, Wong steal the show with musical jam session in Ipoh [WATCH]",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHBkTElwanI2cm4zY1VkMWN2SWoxMlc5ZVBhby1qTkVCR3pQUzNYVHJOc3RvbUNqbUZpdHY5YzlSbDlzbGxidjdTVzd2Y09jbTJ3MWtQNnFRUUtWZ2RkSThraEJxdTE1ZzFkSGxjMk4zLVVZRjdCaUJQUUFzV1NneTFERHhoUWx0RmRyVHlUVzVQS2NzUnNCTHBKRUtCZFVHd1E0SUln0gGrAUFVX3lxTE9YTy01RGVhQTg1aUt3cG9BUEtBUlZyeUx0bGtwemo4SXBGc2dKVU5YaDdRYjdPSkp1X1ZHNVRvaHZCVHdZQWt3djNFd3NIbnZvWVRFZjQ0c2xxdHBUa2E0VkwxS2Zhb1RJSTFUVGFOYkRLaEwza2VNMDZBX0pGby1UM1hnSzYwOWI1Tk82ak9WUTM5WjkzakFFM3JiXy1OckdxTU5IQlpUOUxaaw?oc=5",
+     "title": "Anwar, Wong steal the show with musical jam session in Ipoh [WATCH]"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sZkNFcHZqQ3AwUGxmWVh1VzZ2c3RIRFJFYV82VUZYa1lILWtIbTEyU0RMcWlqam1XRnVUbGl1NG12Rktwd1NGZmxpSHV2Q0xFb1FzQmdBNUtZdw?oc=5",
+     "title": "Anwar, Wong Explore Ipoh's Historic Concubine Lane"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeUw2emE4d0RXN3ROSlRfa3NnUW5VbkFkS2xqSnhxQnFkZElqRVRRSTFkUjVweUdUcVVwMHhiRlItUlBPM0ZVQ0hPM0JSRTFGR1JCMUdfRWM1RHdDZmFPUXZlb3FRMW91ZjlSVWQtTkdmV2R6ajZ5ckdBNG9PcTRuakY4VUYxcEhod2N4c1NxMldBckpsdUt3VFVKNXZBZw?oc=5",
+     "title": "Anwar, Wong luang masa kunjungi Lorong Panglima di Ipoh"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "ECRL ticket sales hit by website traffic surge, buyers face four-hour queue [WATCH]",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2J0c0V1cFRydDV3Nk9wR19ySmZPM0ZMSlZfSTJNMnZVWjRidnUydUpyRUQ1c25QRzBYYmR6RFdaeS0ySE5MZFZMcFpXV0JXR0dWbnVIUzVKa3g3cTVBc3Jkd3FZb29NOTRhdl9fN1V2NmtXbHlsSDdaRngtREdBZU5xdjNKNWlCbmdKay1KcVcyNHdCbnBhV3Q0a09hVXNOcTFUdmZKNVUwY2I3elJzQ2p5eTFNYlJMVTJqbThBTdIBxAFBVV95cUxOMDZtZ1R5RFlJd0swcmhtTm5Mdjg4MlBzTlZHWjRleE1rTlhSdFBNbEhHMW94Y29jaER1RlNEZFY5SWVYOTZmd3BqNVBOZVlnaWI0X3FTc25qWWNxaEV1OXR5dHE0MmRjWG54amFHeXUzYWhVNzhZLXRCbG8ybzl6ajREaUczam5wckhuSDdiU2FLcDE1cWYzQjhyc3JiV01TMnNEWW9LTm40VUtKeDNBU29iOFZSWFZlSUV4cl9LR01tOFNp?oc=5",
+     "title": "ECRL ticket sales hit by website traffic surge, buyers face four-hour queue [WATCH]"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajN3ZnJIbnQwSDE1b3NpRXZ1WVBPUGJ1dXBRY0tMWUJDZkdwanNyNEJGTU1uNGV4b2Q3emhzbDNtaDkzd1A2d0JQT21UUFdyTWc3U3Zoa3otU3JoX1ZiMV9HN1drY05kbV9DMzJVYjI1UDVaMW9SR3pfZGRyQXBNSUtVS0k2bjQ3YTI4QWJXV2VSaHNzNXY2dFJZdDh5S1VGY2ww?oc=5",
+     "title": "ECRL ticket sales hit by online booking disruptions"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UTkdKbmQtWHY0cWRaUkprQTZUcFQ1MTNldG9LZlJrak1lSTlRN1RQQnNCZlhrWGhJZEY0VjhQd1BkSzlNT3ZvbTQyaHFIbDAw?oc=5",
+     "title": "ECRL ticket sales starting Saturday hit by online booking disruptions"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Fadhlina's official Instagram, Threads accounts blocked by Meta",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzB0SkJoOVdXdGJsMXZvZUJscURiaVpybWVVMTdWR2h6czF5OUZlZzU0RWNKdXBGeG5CM255a0x5R3ZPOVB4LXYxYTZkSE5jcTd1TDZRRVFVdHYyS0NzcUp4eEFQaDd0cnpNQjhyQ25vYWFSY1RKMHE2NHBWWk1hbllZZTdNYkF0R1hsQjRpRlRUV2hQNHBpc0dORmJWSzVhbHI5Zw?oc=5",
+     "title": "Fadhlina's official Instagram, Threads accounts blocked by Meta"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWdFNTB6eTZkdFdDbjJqZWZVeHFsVUU2NVd4WGF4Q29zR0JKUXB5a2xnalB4azlhUDdUYkYwVzlxZWdLT1JDMlNOVjNERFQ5dXZwanV3cEM1U2J0aFo4OEtNXzJ6cmNqS3VGUkoweUkxRHBnLTlxY3dzckw5RTlvQXRUblEzRTlCNDNqWkFoMV9TaHREejlYdEZKQlhNM0tQUHhkS2t3TWQ3MzBLNkpYLUFnVQ?oc=5",
+     "title": "Meta restricts Fadhlina’s Instagram, Threads accounts"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWdoc2cwaWFucHFvbV9QdjVCSm5UVmhVR2cyXzBPdmhpWjVMbXpzUWlTMnNIUlY2M3BMRzFYLUw2eXc3QjBTeEVPVmhvX3RlVE9zX0k4VkYybUlzZkhxRG9WUlQ3cUozTVhydXJvVnlfYVYzYUl4Y2p2RGpQeU1wOEFFZ2EyY19Oa1cxM3BjNS1hZS11MWxJd0RFMncxbk1j?oc=5",
+     "title": "Akaun Instagram, Threads Menteri Pendidikan disekat META"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "#campaigning",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83SUY5bXBaRXJ2OTdaR1lvVjZFYkRZWWFrREEwc2hmRVkyZElXSVl3UTFpeHl4ZkZ4ZURIX2VOLU9LZVFSR1dSTEJ4TWtybzZidFNiVUpMcnNqb3JCX1NkVGlSXzFXWm43blBjbw?oc=5",
+     "title": "#campaigning"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RSFdQX1B0Mi1GaHJoVjdXdzRXbzloQkxCajNUbTJnYVlPQ3dYX25WdzNFM2ZfXzc1RXhFaExUNHBOTUVOaVFORGlEY3FObGl2?oc=5",
+     "title": "Seven days into campaigning, Sarawak polls 'lukewarm' on the street, vibrant at grassroots level"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVpMRExUS2ctc0JPVDhDSndpQm9HU2F2UnNBZk82Ujc3R2huYlZickVfN0N6MjFEWFgtQ3REQjJtbVJXUi1UbGtPTm9IU0tMVHRHSmFGTFZWTlhBVDlxbVBPVWZhX0xaRlFzcVdGVWRLUlVqQ1I1c1M2Q1BLb2xtcUdRaF83bUNQTTRTTl9RdDBmWUlOYkNpeTByQnhkN1NOT0sybVVGNzE0ZXZCR2hOalFCZXFEOEI5?oc=5",
+     "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 6,
+   "owners": 6,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+     "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
+     "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3RZVzZ0VTJhWjg5NldEV2xDaFYwd1Noa2duLU5zc1c4SEw5eTZkUUlEWGloRlJpbGwxVjNULUxHcjg2Q1I2UmVMN1ZwUUR2X1ZEbFhIcF9qSFp3LVpVdHlfOTdmTXFGNEZvZFlqV3ZQTFc1NDRQN2lEbG5yYzBoZTR5Sk1DSG1fajVwcXQ3b0ZackxJV3k4QnYzZGhXZ1FUakJYVmU5cEExaEM2LUw4RW50Y9IBuAFBVV95cUxNM2gxdF9GQ2R6c29yVVBFWFJDTHM2STFfVWIwRGN5amREVTFMaDB4OWZ4bmpfWS1PYmpiaWhXVE1QYWdBc2w4UWpoRkVKQmxpaUVEaVRJQjRwNUxTakhENU1WZmswRXhZSUdGNHE3dDR4cGtrNDRLOGctLVhxV29VRjBXa3hjaWQ5RkZ5T3JHRUhOcWIzcDRWcFFPVUUzVGx4M0prUEJWNlRVcUl5cTE1Sk1nY2N0VjRq?oc=5",
+     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3E3VTU0a09WUm5NTTZYVmd2Q3ZvOG9MeVRPdHlybTdKUGJFeGdmeXQ5UW14bktWVGpYNlBQendHUTlGVElvSHliQmJjRGdqdUVVSTFHNTNRaEEzYnZFa3NUbmZMSUlfRjdiUTVMQ2JudV9rTTBHaVlwVG1qWWNKR2JWbUVLQmQwT2R3?oc=5",
+     "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFFuWTd3VGRqVUt0S292RERmTzNXOUp5VFJTcm5TWlhseEY3NWY5VHJkNjFJX0tOR0VlVjgwVGdrTVlpalY1S3NYQTA2NDBHQ1Zmc2xGUXVtU0FPMngxVkVtbUJXYldZa3V1MkpVYnRRZE9heXRQdTB1NFlFY3lBQm5HYnB0MXN0dkRsMtIBjAFBVV95cUxPcVBNVEFPNnliZHloWTNXd1pabGtZb2w0ZWRPdGRwV1g3emRyWkVCS1htdHd0YV94NV9QNnZoYmlWTWgxYU4tUkY5RlZRNnFxaktkSExrX0hoQWJPaW85ekl6Rm1ralpFb3BlbkRUVjA4WGNFa3ROc2NQS0F3M2dYWjU4TjA2TnJPM2x4aw?oc=5",
+     "title": "US Military F-16 goes down near Strait of Hormuz, Trump confirms pilot rescued"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "China tunnel fire kills 26 trapped in vehicles [WATCH]",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUJxQXJRQW9vdUVpUl8yLWNnMTV5UEdNZmVZYkhHNEdibDQtZHFlQnRiUDlWdHpmRVVvaGN3b2NVSHRXVHdFUXR3NzhJOTF5UlczSWU4RzNJWFVQTnNqMG5zV2hMcmRKa1BLNmpzSmdCc3dEY19QaGgwUmRsT0wyV0lPTXVLRkNvOFhxZFJUVTFkbmNra2drT3NB0gGfAUFVX3lxTE1rQmNNUmtNMi1ZeWtGYXczQmNVLUNGMDFNaE55TWNzOGxRVEMxMEV5bUp0ODJCLW5DVnBpYzZmemFNYTRIWUZfNXdtS3FBV0RhR0taWmxkY3pIR3pLcWRhTjRwTnJYcEMwNWNnY3BqOUJwQ0hDaFBpajBKRjREU0pxLWlvMkstNUtmR2RrRnR1c0NfZ2xHdUo4RUlPYjg0dw?oc=5",
+     "title": "China tunnel fire kills 26 trapped in vehicles [WATCH]"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DNEswdFJVcjlOaW55eUFDSEFCdVdpUmdPQWVZOVJIZ0paRUxaajF6UVJUQnR6UWlnQ1NmdFNFSnhkazIzUVJZRTRVUzUzOWV1aHBQc0kySU11OG8?oc=5",
+     "title": "Highway tunnel fire in China kills 26, state media reports"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+     "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
+     "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaVpvYTRJdHQzV1dKYkhENjBnM3BXYUE4aWxubXI4ckFEVnpwRUJBUGl1ZHZlNjZKSU84ZzNjd01DczU1by1XQWhIQ0o5dER1RzkxdWZOWmphVUFpc0VkNkJfSkxPWWhuYlNEbnhMcEFOMjRZc3NwbUM2VjF6UDFZbHRMLXZ5UXFRczhGNQ?oc=5",
+     "title": "China tunnel fire kills 26, world's deadliest in years"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Key takeaways from Jensen Huang’s 11-hour hearing transcript",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vQ3p1dlZYaDZ3U1dHQlR2TzhoMk9HMGpKWmhiRlBkWVNMT011ZGlIdGVJYkcxcFNYSGF2c2JIZkt0b2hHQTZ6dlFhYzBGcG90?oc=5",
+     "title": "Key takeaways from Jensen Huang’s 11-hour hearing transcript"
     },
     {
      "source": "BBC",
@@ -452,14 +327,9 @@
      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling"
     },
     {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
-     "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang"
-    },
-    {
      "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHhkMFA2VkNpLUQyRjBQcVZvSlExMWxHREZoS3BWcFFMSUJLdGk1UjV0R1cxLXpQLWl3cV9jWHllbG1YSldlM2VpVVkybEhDaEs2TlFiaFY3eHl4WnZsV2VnSDJkSV9jUU9iMThlY3ZiLUhucjNrNm1HYmd0Y1puVkVPaUNiV3FmTUNKY0tZLUpEaG9PMFFUd2Y4NjN5cFk?oc=5",
-     "title": "Five takeaways from Nvidia chief's bruising US Senate hearing"
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0NldldPRmNoYjdHRUs5TS1GS0ZkQU84Q2NwRlNXdGNWeFFGMDY3V0hXNVVzN0p1MHpmek5penFRR01vZVp6bFdyejhHdDY4bTNNWGxiWVNwMVY1Y21QUE5xX250VldWZk02NlhnQnNnOHdnMlNWWXhrLTNNZFE3cVNnbVFfU3FsWmc?oc=5",
+     "title": "Nvidia admits control failures as Trump defends Jensen Huang"
     },
     {
      "source": "The Guardian",
@@ -470,19 +340,51 @@
    "new": true
   },
   {
-   "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+   "title": "Wall Street slips on Nvidia filing delay",
    "summary": "",
    "scope": "world",
-   "category": "社会",
-   "importance": 6,
-   "owners": 6,
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
    "work": false,
    "links": [
     {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
-     "title": "Five killed in explosives accident at Russian nuclear centre, officials say"
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdGxSSTc1SkVvLXA5Mk9ickczeUVWQUN0RUdsSDdnd1FMLWE2ZF9CcGtZRmV1b0VZMktSOWlQbE5SSm9JZFoxZE1ZRFQwWU5U?oc=5",
+     "title": "Wall Street slips on Nvidia filing delay"
     },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kZjlTRkU3NXlUTWhQTHF4ald1ZXJHSUVnX3g0SmdMWmF1ZlNoNHAzSWRoYTlWUHVhRDJrMDNDcmktZTFBM2tLbXJYdURWejZyV2huMzNmeDhpLUU?oc=5",
+     "title": "Wall Street to launch all-night share trading"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+     "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
+     "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWpjSlJnQjZFajJqM3gzOHdGekR0WUEtdlFEbV9vd3lydFhrTTFfNmp1c1pELTVDazZBYWVQV2NSZU5HdXVzQTEzZ29sT2kxbzN2YUlXMkpDNVZjT1NUNTdJWU5RYU5NNjV1bHZBeGdPR0xSU09rU3p5aXZjWXBCeUk3Rm5KaXUyMEE?oc=5",
+     "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
     {
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
@@ -499,224 +401,148 @@
      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported"
     },
     {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMksyR21zS0FUX3FmZHN3WEVmeDJMb1U4azBXbkdRdVFJVnBIdlVzeXpUOTR5TmNkaXlkUFk0RFA2UGJJUnl2QkMtNkpYeFVQRDI2WFVfeTAxN3dRY20yYzk1MVlYRFR5V29EQ05ESUZjdmdWRWdhZF85dlVyam1Fb1NZX1NpSE9WR0NqNzBhNzBFMFRyMDBON0dn?oc=5",
-     "title": "Five killed in fire at Russian nuclear research centre"
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFRpTnNxaU5CYkJOX2sxc05xbkdEUmlhRFI5U3BBSnFKalVvd0xkbTV2YjBhYWd5dzAxTmVoVlNtWTJldV9WTkdhV2UzS1BTa3lKZmJ3cE4xLURwc2NGNTJ5b1pvOVpES2NmUlltckF6SXVWOS1pVGYxRWxOTlVFaG1ZR0JmS292a253RE1wc2Fxd00?oc=5",
+     "title": "Five dead at Russian nuclear arms research facility after ammunition explosion"
     },
     {
      "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmk0cTFmZDU2NW10djFhTlZydTM2OHFoT2dKQW1RYlEyc2ZSaDR6a0VRd3ZfLXFNZkRicUwzeE5WTTVuSWJRWTVjdmRaTThpbC0wQnJVdWJSdE9vclI0ZGtLNThwVVFtaEpmN2d3RF9uVVB2eE51V0xPcHJ3cFNCUXl0NzB3c1JHSUhteENCcVdVM1NwVEN2VNIBmAFBVV95cUxQU3hOLWFnN1R0X3NIMzAzYzBxVGYzVWVNRlg3SFBmYnpxUE9peU9faFdzZTA5emdTdlMybU9GcGR3ZzZQTTRra1RpdWh6ZERUbEdTb0lTcGVRS3NCU1A2ZU5XLThRU1ZpVktiUnVSdC1Qb1BYWkV2czktYnpFSUlBYlI0TmNmdG1JaHlNY0lPOGMyVnN6M09ZOA?oc=5",
-     "title": "Fire at Russia's main nuclear research centre kills five employees"
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3d2bTdOdkluS3BacDlvbXcxblo1czZ1NjQzTk5sMkhMNmRreUtpOGpiTkNKdUt6WnBZMlY4ZFp2UGpuR0ZoLXFZb1NxTEYyMG1hTVB2cVBLUTVfUXBxNXp5cnZIMG5tRGdtQ3hwOGhiclNvcGoxVmw3U1FkeDZZRjhpTDBhWllXeVNLblFteG1aM2Y0bld3dXg4VdIBmwFBVV95cUxORkd3RnFQTGJyckpwQ3B6cHdiT1RTOGpCUHlIQTVfdG0wLUM1cjhyU3VyVjhfN3BFc2d1d1ZUMURPUGlwcGJnWms4eUtSV1RsLW40VnNTS01oLXVKU0ZmY0llUjVlZ1VIck5nQ21ZSzVyd19IMFA4dWJMaC14c2RsSnBUUE9OamJZLW44V2xDd0tYLTVDY2ctM056dw?oc=5",
+     "title": "Blast at Russia's main nuclear research center kills 5 employees"
     }
    ],
    "new": true
   },
   {
-   "title": "Hong Kong court finds former husband, in-laws guilty of Abby Choi murder",
+   "title": "New Straits Times (NST Online) | Malaysia News & World Updates",
    "summary": "",
    "scope": "world",
-   "category": "司法",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWRxVzRRa1pySXItUnhHeTZBRVloaTNuWUdyVFpCSk1GeUlvTjcyQlRfVlpGTEphaXJsOWFjWTBpVUt2QU9FeDdoZnFxUTNyaERNenpLUHdqeHNCd1B3ZkhBNEJsWTZPUG81d1hrTlplblliajlORUZ3VkJZdU9wRC0xOC1nVlBwc19VMGMxNnotdTF0Wl9mTmdMM3ZnMzV2UjQ0UVJkRVV0alVuQ3FkT2ZaRkpUQU3SAbwBQVVfeXFMTXo5VjRCNGV4ZHF5Vi1fZG5ROC1UWUdINzZWb0J0Z2V6d0swYzNsRXljYjR1blNvelJsN2FvcTBibGNYZVdWaWFZNlFnRkhEb1dEa0Q0VTBiNVQ1R2E4ajVqZW9kYWF3MGpNZ0tPbjdFNTdGdTg4UDlsdG9tdVh2VC13NVkxUHY5RzFZSVhpdnF0S3VsNi1TS3Z2YjFCZFpjM1pBWVZaSGMxSGlUZnBzenpkQjBfWElhZG5tcC0?oc=5",
-     "title": "Hong Kong court finds former husband, in-laws guilty of Abby Choi murder"
-    },
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xNEdXX3MyX0lPMWd4YWVBWTVFdV84bTRwQ0N0bE5JYkpOOHRyYUNmd1dKRVhPeTZfZVhud2V2aWJtUWd6TTRzLTFiRlc3aFl6WFRfREpIeHlyU0RHdFE?oc=5",
-     "title": "Ex-Husband, Former In-laws Convicted Of Hong Kong Influencer Abby Choi’s Murder"
-    },
-    {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtWXVua2l3YmZ5RXJ4R24zb3FJWVEweWkyem1fWWlLX3dsYzFDMlFvUkVtQzAtM3BCTW9vMGdyMnc0bGtOSXZNMHhVbTFMb0E4ZWtDNzRPWTBpTXc?oc=5",
-     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQelVDNk83X3owUEttR0dIam9DT0Z3eExqdDczbThNSnRsRGJwRGhSeUhuQWhIWk5na1B6OFZkbXhpSzFyMk0yNngtX19BVGJkTDF2b0NTSDByOVd1UjRrbjktUFMtb003REdLZzJBRW5TSHdzVHFUTW5MazBTTjRBaWdON3h1ZUtTbjhpbDEyakhjWGpIZmZmSzNuN1d4OEVXaUc1djJSWWNBdDVkekhwUGZPUmJrZw?oc=5",
-     "title": "Guilty of ‘butchery’: Ex-husband, 2 former in-laws convicted of murdering Hong Kong socialite Abby Choi"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVThobWJkMkpVdUU4UmJ6aUd0R1R5ZHV3WGc1NjJ3Rnk3ZHVLQUpaYWROeFRCbXBUSnY4bVFXZy1ZMXBfZ3R2V2hrOXZFY1FwOVFQRHVYTVpGcEVoVVJxRFphUkstY0UyYTRDT2NEQ3dYQ1J5TlhkREhLRTMwdHZUOEFlMHJtRi1KU2hYMy12RERHejRuYXUybWxxN1JCbG5KY0VpU1RyZnlnRVhMWlhSTEM2bFBYVjVaWGh2WDdCcw?oc=5",
-     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
-   "summary": "",
-   "scope": "world",
-   "category": "社会",
+   "category": "要闻",
    "importance": 4,
    "owners": 4,
    "work": false,
    "links": [
     {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hUmpGZXlyY0NPd0IzSFFnNENjY2NEX3hxQnVVeDNwZ2dpSDVtQVF1ZlpxQTBDOFNZQnk5eDJVSC1tSG8zWG5qUVJiMWpjUU8xbnVqR2ZmMTFxR19aVHVZZi1XQjJLdw?oc=5",
+     "title": "New Straits Times (NST Online) | Malaysia News & World Updates"
+    },
+    {
      "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
-     "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01SlNLRlI4TThtN2w2R3lUaE5yU3hrNHZLZHFIaGk4eTVLN2tUVjZWdHQ1VWlfWDZHX2RhTm1FNzVtLWFEazA5cnp0SnBDNnh6NzZrN1pWZHJ5Ql9YYVJHR1lnYjMxMkVwcUktVg?oc=5",
+     "title": "Old Market Capital Corp (OMCC.PK) | Stock Price & Latest News"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUVNpQ18tOTRaYm1HN1ZXdUpWaHNfQVYtdFh0WnFNbXVnUzlPS0NRUS1pV1M0UVpoSGpXREFIMmRVLTVRV01CQk9oSWFLMXY1V21XZGtoMVRDTEM0WjVvcnJtaGtsUkdGQS1mcXBjcklhU2lfQy1QaGNfZm91dG9LeGo4VUZPUHE3SENrX1lHaTJ2YjQwVWFNVDR5bkFibHVOU3c?oc=5",
+     "title": "- AP News"
+    },
+    {
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUEFHMnRUd3FMLTRkOF9RRXN3V1B6RjI5TlBlcmgyMGJrR1lXVWc1MnJURzdLYlIxTlBKZjk2N044c3pRQ2o0UXVQbmw5R3NIVDRkWHdOeGw5Qy1taFZqSHhkcnNGVG5adHdqcE1wRnN3Rk5BaVpQQ05xM2R3dFNmM3FUMi1PWXJYQ3p6RVhDUDNsTy16RFJpZ1JWV3VKc3JRblg3QjlLQUVVek5tZ21ob090VzJJTWdYbU1TbHU2ck1iaURIZ1hDdFIzMERkalRCSklONWdHRUdPSUlQclR2ME8xTzk?oc=5",
+     "title": "News"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzE5VHBzNmNqNEhjZG94bzZWTXc5UEsteVd3UkMxZUtFbEk5V1FJcHZiSVJQVVgzN0FJUmhhSTFCdGRVMkRGRVZSVnlyblBNS1ZjdEhDUFhRWTFSbmlKU0dwbWRjYWZweFNTWHdhWmI2MGNHR0ZLVWxWV2dWMGlOemcxaDByQWVoeU1QbWdSVjRwSEk2VDZvdnh6Q2pta0RaRGNJQi1lR2J1YU5hUmsxYV83VUJ5Z9IBuwFBVV95cUxPc1JsckNhMUNXS3J0eGJuVFlRSDZLV3ItWGtCT3puaTh2cGZkb1FnTHJPbnNtc1dUeVkwZDBZSTg5TTEweDg0RDUtWndiQVdsemFLT3hLaFVWUVlBMlF6Z0hUb3lzRDJFVFhrczlFeU01WDUydjgzVndTX3hDQ09nR3UyZi16Z21pTkdiaHRXcWowV2t2V1prcjVQMEFCQ3oxNWtZZUlZeDVrUzZOVkYzemo2SldGbFBEaVQw?oc=5",
+     "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZR2ZWT2ZnaC0xaFBya216LVBlVmdsVFdTOHdPMWtEbTdXRm96LVVjdFg1akJ1dDJWNXNsdi1WbzlScTVOYkI3NkpmSG9PVGhGUTZGWHF3OS1PQlk?oc=5",
+     "title": "US Ambassador to UN Mike Waltz named as new White House press secretary"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
-     "title": "Indonesian police report at least 62 people killed in Papua unrest"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEwzSzU0WTR0aWRXeGtHdFpPYVc5cFMxdVFmRUczazNnUFlWNVlDTHNlalZUMjZmNy1RVHBGZ0RRejdZa0xpT3hqMGpLLUZYTVUxV2FGS1Q0RW9OS3hIWE43dl9La093cVdqbm81NjJOd080UjFiTDNpNkp1aUJ3YjhLeHZ0TUwyM1BVZE9kNERMd00?oc=5",
-     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64"
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFhVQzBWeElGblotUTdZYmc4RC0tWHhZck4wY3U1dGNEZzJwUGpHcU1uNE1HY0lRZ2xMX3FDUEZ5dnlPRmhYVi02TW1lOFl2VzJZWVJJTUprdDMyNnFEV1RYODZSLUkzY09UbnI2QWU2aXRreEhncTNIbDVCeEljR0hla0lTQVRTbjA2LVU3WUprTnVsQmIwc25KYUNoQ3RscmFud2lndFExTUZu0gGyAUFVX3lxTE4zenBZd3VHQmwxSzhOUFVUQkg0dGZ6aHZlb25DTTdrekhHSTFIQWt0S2otOVFQX3Bwb3R6RzNHUDVLRWc4WlBzUGNzZmp6SWowUnJhUm5JSHowQ2MxbUxzTTZpX29IZE9sYzdIZlRVTFJhOTZzbUJTRmNBbVNYbHZuRDRMQkx1NmF5czlVdDFjWjNfNUdPajRRYzU0RTUzYUtXUUloSnMzLUstbW9zRmJLR3c?oc=5",
+     "title": "Trump names UN envoy Mike Waltz as White House press secretary"
     },
     {
      "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVZlVFM3QWplRTY4S1BITFFETGVSUnlLUDduaW11a0hlNE1tOWZXNU5mSHdhMlAwVU9DUUh4dmNOcno0Y0NHZU5XN2I1c2NiMnpvVGl4SWpYSmtVNW5vaE94VUF1THhPdHJxNHQyYVpzY1ZQNnFtY3Y4UG1adEZGazh6WUhHQdIBhgFBVV95cUxPQ2xFTmZ2YmhwQ09saUZBbVRaUzVVX0p5SHZoUm9udGUtLVU1U1FBMXh3UG9mZjhubHhVM1dacFR5YVpOZWRoTzlvM1hXcDhPb3hKaVVGbk1qOV9HSk1sLW1kVzRhZW8xY1dNRDZES0xSZXJOMmJxYXIwMktBa0lJM252REVtUQ?oc=5",
-     "title": "Indonesia: Over 60 killed in Papua region riots, thousands displaced"
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjkwWlJzSEI4S2l3V25HRHpJbXFkZVcyYmRua2JJekVFV3F6ZlZYMlRWNVJrdFdaUXcyZXV4dGxMS2tvZk96TGpaSkFKWVRsa0k1eWlfeUtkZWNRX0VXaU5YaFFSVGU1T2dDemlIQV9uUlk2akVIUW02UUllVG5NcjNQeUl6cHRYb3NPa0piWjZGazA0OU90YU1n0gGaAUFVX3lxTE5CUEJPVTZJeXRLWkhQZHhVWU52R1BCY01QcTJJLWdjdGNxbjg2Z21DRl9oSUNZZEJGbHVFSTltZ0tRUTRMVTdtMDh6YjdVajVlSkM4SllNaTVzb2xWYjFDRE9iV3JEWDVRQldmdlA4MnNzS2lqbHJlMFZKTEliRTB6ckc1MnNEMThhZzM5cHF5SDdRUWdWVDN6YWc?oc=5",
+     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary"
     }
    ],
    "new": true
   },
   {
-   "title": "Nvidia didn't find evidence chips sent to M'sia diverted, CEO tells US Senate",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Malaysiakini",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYmhFcEMzNTJsU3VQZXQxbHVoRjhUZHJZaVdvWUNlYk5aVHdEaDdEcm81aUdjM3Y2ZVZtSE93eklKRjI0eC1SVHk1VHBOV1haaFNoVEh5U2xiWjRWSWJLaVZPazFvTm5VSHlHZjFPTWQ3YXJ2M3BTZFdDRmVaOTdVRXRZNXNDVzlWUEUtdFdqampTS3IyY01qalktT1VPV09uWEtFT1BaQ3ZOTXdxME1wMG1GeFVhZw?oc=5",
-     "title": "Nvidia didn't find evidence chips sent to M'sia diverted, CEO tells US Senate"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
-     "title": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmpfYTJxQjhsMXhXRVBlUGVhWWZldVFFakxrT0RLbWQydDJqZUZyR3F2emw1TExjQmxQTnBlNW4wNWExc1MxUVA5YUwxeEV3WHowUlF0YXk5anhsMGc3UmJHYjR6a1V6ZVRpcXFaUFRBbEFNTFpXNy1oel9VVllIUGt1LXFoc19hRy0yZmpESEMxTG5U?oc=5",
-     "title": "How the Nvidia scandal exposes Chinese access to US chips"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "UK, French, German security officials in US for talks on Ukraine",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXpzZlFSZURZVEJicGlySHdTcWZNUlRic2RjMzF1dml0eWpyMHJHOGxpcHRqa3J0TkhMVFU2WVE4MFpnTGdaaVNubXd4UkdjS1pMZ3IySEo2ajg5SzhTck45MTN0UXc0RG0taFMzTEtiUnFqejlPcW1mRS12MW9yNlhTT21DR1NZbkV0bkExemRCZS01QV9Wc09JcjVQU2NYLUVock12dS1Pd1VuUmJza19valNIVF9wWDJSYURwMA?oc=5",
-     "title": "UK, French, German security officials in US for talks on Ukraine"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
-     "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say"
-    },
-    {
-     "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTGhtY0ZOZEpPV0pMeFg4NGk5MDJMcjVNTHZodmc1NUtzUzFNbmxsUnBEQVdoOXo3UVN2czA0enZGQmNnNldLS1NRbmJrM3VrSEdrWldFekZNaG9SdVFTWGhybWkwY3ZxeUVIS19CUGFLTV9nTWNIclppbkNLSzc2ZDhCdXpJTjdqY1E3QkU5X2I0OXNQenJyUUhzQk5CcGxfczZ0OQ?oc=5",
-     "title": "Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Venezuelan Opposition Figure Edmundo Gonzalez Returns After 27 Months In Exile",
-   "summary": "",
-   "scope": "world",
-   "category": "政治",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NbTlkaXFWTzI5WnE5cHZBSzMyZWpEYjZ2Ul9XZjdHU0VjRmRROXgyU0VmSXR3V1BiekxWdVhlY0tuN3FQTkhrb3kwb21Qd3FEekRGMU03bWZGT2Nqai05MkhQd00?oc=5",
-     "title": "Venezuelan Opposition Figure Edmundo Gonzalez Returns After 27 Months In Exile"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTZ5b28yQjlYcHAxT1VyUTlDTm82N1Zac2VWa1ViOEpFZzdxcnRPbXlGSUZkWUhGaFVfMlJNbm5ySHhxUjluTGRCZm1KbGkzcnJjbFJvcE1QdnpaWWNoZy1GS0wwYWpnaUotUXlfTVJYeHJUVENrRHlwVzAtdXloS0ZWaGtqdE4wZDFNT21HYmRCNVI1R1JVMDZmcS1Jbl9PSFE?oc=5",
-     "title": "Venezuelan crude keeps flowing to Spain at record pace"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
-     "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Palestinian Envoy Urges Global Action On Gaza Aid, End To Israeli Occupation",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KM0pRV2sxWnJDMnRPc3ZpUnJwbUkyRTBwVWtfX1VXUFJ6cGlXWldlek1oazE3OTFMMDlEcHNCS3pQTnk4UWJBUC12RHcyREhfcUZ2bGFpc2xMSzlyTGc?oc=5",
-     "title": "Palestinian Envoy Urges Global Action On Gaza Aid, End To Israeli Occupation"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzQyNkN3cnhyQ3JxTDBkWjJPNjVHd01yaVFzbjh5aV9mOXR3SUg2UXgyTjFVclp5c2wycXB2RGMwdUxlWWJFLXM3S1pMLVI2ZXFsSTM1THl2c0lqX0tPNjZIRmJJbEl2Rk1TOUdwcV9VSG9XN1JETXlmQ1pjOUpDWG1LTDF5bmpUdW96dW9PRzJ1bUc5STNrSUlXelJMeXVTN3JKZnVaTjJScDg?oc=5",
-     "title": "A US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVhOYVFNd3lzZC0wel9BT2wzQUt3b0tlUC1lTkI2ejFYVHRNc1pXYk9DMHp2ZWltaWE2TV9sb3dkX3dkcG5VY1VlbWh6UWROT0lEVFVfQUZzakNTMUN6M09qWkhVcUFhMW1YekVaUVI1LUh6c1Q0b08yTEpraHV4dV9jbjJIQnliZFNQNVNia3R0MkQxSndKSzJNNXZBci01VV9mc3lfR0RFMGM3dnJSSk5mdm5rcDBfYXAxZ2dKUjdQaGpvWTI1LQ?oc=5",
-     "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
+   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
    "summary": "",
    "scope": "world",
    "category": "司法",
-   "importance": 3,
-   "owners": 3,
+   "importance": 4,
+   "owners": 4,
    "work": false,
    "links": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5",
-     "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage"
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BaVAxc1hqM095TWZIV21SU29oQjM1MVdfbHhjZEF2N0paVEU2Z1NCYWFMcmdxU3lrQ3dhN3RKQkVITzlFTm5XajNaclk1VDk3Q1daaFpHQnhMMVU?oc=5",
+     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions"
     },
     {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUhKcENKS0d5Z2FxQVBlVGh4VlFLZFVSV0F5djBNbjI1cVhTNDNyd1Mwc2syYmgtOUhtLUVfNGVwSHdPd1Z1dW1qcE5uT2I2VDRpQWlLVXJRVTZnOEcwSzVZR0pNTGJ4OTJmTDM1TG5MRDlTV1Z0ak5KNGU4WDR6aERkRGtad0FRcmNNeURET21qRW1YVVdONk1kVGNQR0QySWpXVVk1ZWdhVV9mM2FaVGh1dw?oc=5",
-     "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+     "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
+     "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood"
     },
     {
      "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG9DMDZmLUhzODZJTUw2VjRwTVRDVlBlSVMxcGZwZGVkYkNWWlF4cU5rcWtrNC1OTGMtY3BBVW8yV3dWalYzUjkxdFZzb29PSkY1NlU5UXpORXJEOV9zWFZ1c2V5d0FZUzMyd0dsbG1nOVEtWVVzRzVpUDlZeUxNSTZsUEsxTVhrRnJHUkNXaFRxWTBaUkxIbmtNNNIBmwFBVV95cUxOcDNyTDVhXy1xdkUwaTMzc21YeHNXYnpVVkZMT05Jc3hSb2t5MVBXbm00bVVra3FBM3Btekd4QTlOZWZHQzF0aDlUdjByTXJkaTBsWGpDSUVDOTBpd25vVDdHWE90Wmd1aldzYzllSFpNZVI2Sm5DVVRYNnFSR2ROYmZ5WjdVOXIwMmpwYkJNeGRsMGh6TU5sdkxzVQ?oc=5",
-     "title": "Japanese court backs overseas same-sex marriage for first time"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajVCdmVjR25CS3h5STZGM0gzbVl2dEs3akR0eWoxcXRLT1p5U0lQM19Mb1FWNGxycl9TUXZEcU1RWTNTUm5sbUNhT1RncHBYSjZIZmxaX04zU0toT1pvd1FWdjZBNHVQMEZxX1FpcDNodmlURmVqdUhXRlg4eWs2UHcxcTFFcmhBcXJ3Ry1Ea3gxQ0RGeUNkOU1RclprNDVrNm5J0gGjAUFVX3lxTFBGMFdDTm9NSGVtYXk3YnU4SGZ1VHhXT0d5NjV4MUd1MTBPZ1FJSFR4c0tfRW8zZG5uY3JxbldlQ2dRS1d6ZmRodDQ5dndNaE5XOGlrcnVKdTdfSWd2UmhQRTBxcm5lZXhzQW0tWE5VUGhOenl4OXFEUkwzMUZmcVFGcE5iZWtFeWdaUTdFcXJGOUNKTGxNb3hJUlBwWnB2a0ctWk0?oc=5",
+     "title": "US military to execute Nidal Hasan by firing squad for 2009 Fort Hood massacre"
     }
    ],
    "new": true
   },
   {
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+   "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5",
+     "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXZwM3dkcmVfa1ljSUdwUW84NERCMHBpOUg4V1B4WFF2aFhEQlNMWjNhQTFZZHhXSEhkSVh2cms0RlN0ODZKemNfRlNMTTlISXdHVHgtcWlfaUxoNUwtZFdpVEptMHpVU25ZTFVXMElLNVBLdkV1dDByQUkxenRIQklTeDBLZ3N1Si1BR25KcWdVdDBPLU14YXAxZDNwWml3RVhMTEIxY3RvQ3dyT2V0ckdKV3JMNlXSAbwBQVVfeXFMTkdGZFY5VzRMWUVDRVdGcHB3WENHY0ROZzUtUDNPUTVDUnBTRjdGQzJjMnFwcU5PMm1Zd1NRMXBJZjFreWJqOHFsdFNYNk9acWJVcE1aT0VrQll2cl9VNlRSa2JKYVZfWWlxRms0YnFid2RobEcwSUtILUlkVGdneVZqNXBFV3o1NTR2bnp6aUZZS2VkTEJTNnZBcWNBTnFhdnVNYjE3QkJDQk1uZ1ZEQVg2bHZHbTQydTBiY0M?oc=5",
+     "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXRGQ2NC1uV2lnTTNQdklmN1ZKb1RXbWtGd0pvRXdBUkpBdDY1RnpxSUlpN2hNcmpzekZBM04yMHhCcy1tT0RUei1FN2o4UFlIaVJROVNqODRCNGZ2NGxJTDg3bGViMU92T1NpZEdsN0RJM2hpTGNr?oc=5",
+     "title": "John Bolton sentenced to six months in prison for mishandling classified information"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZmVpY2dsRXIxcDZwekRFSm1fRkloRW1UVWgwNHVqcUdyamlWLXJCdnIxNlFKOF9mUFBhSlN2VTNXVVdsS3d2UEQxRldxeUstS1hiNzBxV3o5TER6ZVhBeGNxVkZPZ2VJeTk5SDJfV3VSVXFuM1A2bjBjSkpCc2xYNHA1ZEowTXl2VjZrblJIelBZWGVDcDlyY1FB0gGaAUFVX3lxTFBhNVJSNFBQcktkUmdDVW1CejZTVHpvTVgxYU9XUEVzWGl2UWRLaG9yeGJtZzlrY2hST2NTbG5CU2tXNGNtdzBWVTF0dXpMM2RGSHdhejZyRkNudmRDbTRwOHItNEdBa0dZNUhWWHpid3BzV1BXNEtJNm5SWkxMNk1IT05jZXlSY28tYTNlM2pxU1J2TlFTMEJSTGc?oc=5",
+     "title": "Ex-Trump adviser turned critic Bolton receives six-month prison sentence for sharing classified documents"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Cheong Min aims to make 2027 SEA Games a career highlight",
    "summary": "",
    "scope": "world",
    "category": "要闻",
@@ -725,19 +551,19 @@
    "work": false,
    "links": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-     "title": "Wall Street ends mixed after US senators grill Nvidia CEO"
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMWo4ZHA2dmF2aVN3OWpLZmxDQW1Hcjc3OVRVUmc0Q1h0bHFBTmxZTTFZa2RGaUZBb1l4N3VzeVRobmNGMWhURGF0MzkwUlg1b0hsSGZvN0lBOWp4SWtIZkVPa09wTzNVTzY5UzFFeF9ndlRPVzdlenE3N0w3cTIxbGFid2xOdTU2QWFQN1YxU0FITXh3MjJBN09vaWlXUFZLWjJIekFQSE7SAa4BQVVfeXFMTzlId1FtWFEyaGkyZkhQUUlFR1JlVC1yU3BWVExoR3oyd29haFRkWUsxSXJheDlrTGNhaDBrTlZwZTYwdXBKb1JFOXo4RG1KSFZWOFN1S2FVdWZDVG5HV1VnTTNWWk5fQVEzTFU1dV9GTG1QcVB6dldHVHdXa25nVmFuMm5CUUZqQ3BFeGhSNldIWGRBWnd5d3FSX1VCV0pCRzFVUlBMN2J1Zmo2cjRR?oc=5",
+     "title": "Cheong Min aims to make 2027 SEA Games a career highlight"
     },
     {
      "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXV5YnFkUE10NXl3SjktNHV6dmVoeVBkd3puRjl3V3F1TVM3NVhFNWxHSnY5ckJHNkdfeFA2MEN0R1Y3UVduaUZuZWdDOXRKTll4UkhJLWhlMnRpTE9DWC0wVXFVb1UySmdXYjh4WW1Vd1oteWtScGREOHhUSHBjTEUzUnQ4ajlGQjZnalNtYmxkeU5DSkpVVTNHOUx5QjRLaXFEcFhhZ2NLZm5Ca2d3?oc=5",
-     "title": "What Nvidia’s CEO told senators about his affair and his security clearance"
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5",
+     "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines"
     },
     {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmpjX0RQY1V4X2FGN0xOR0lyb3hXWi1xQ1ZiaWhrNHVqZWI4anQxczh2OU9iSElCejh0c3REQmFtV2dZQjh2UlNnWk9jak1sZ0J6Vy1FSGs3cWVqbDQ2RVdZRnVSNGgyRHRJYU5XT1FCWlgtRXd5ZEZDeE5UZ2gtdU1jS1hRNTg?oc=5",
-     "title": "Wall Street ends mixed after US senators grill Nvidia CEO"
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbWJEMlpiT29tbk9RSWZoUzc5WFMwVVAxQ0x4OVdDcDJxRjhvRVQtckxqNzNLbVdkWHhZaWxYTjhCTmluSE5STTlKQkJfUV9uejBwLWxNYlRmWFprY21ONnFtWDVYSF80UTBzRGdFUHJSSDJtUFF0Xy1ZRC1aTVZBZkNwWFdJTm5oeENFd1Ezbks1SGMxc244R3pYUzItTFVXYmxCVm00ejFqN2oyNmlfeHdiZ2kzaWRuNFFmOEtEeWFhb0Zrc1gwdWJMOHpYdTRKSDE4dG9ULXQxNWZLT1JaVWZ1LTlzVXhvQUNuNGRTc3B0YkU5VGozVlFXb1ludFpaT0YyMVVJME1ibi1KbWR0R0JFandRamk0a29jcWJTVkx3RkFRUzNKWDdOMVB1Zw?oc=5",
+     "title": "HIGHLIGHTS"
     }
    ],
    "new": true

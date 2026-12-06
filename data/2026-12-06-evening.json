@@ -2,57 +2,10 @@
  "name": "2026-12-06-evening",
  "kind": "daily",
  "slot": "evening",
- "time": "2026-12-06T02:15:17.620316+08:00",
+ "time": "2026-12-06T20:27:16.095721+08:00",
  "items": [
   {
-   "title": "RTS Link, flexible air travel arrangements to boost Malaysia-Singapore connectivity",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 7,
-   "owners": 7,
-   "work": false,
-   "links": [
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMk0yTFl2Yzh0ejRRREJkTjJVOUtHX3JxalR3Wk1yaHYzd3lldW1KZGY4c254SXlHQVlUTDRnNnRVTTUybXkwUkFOTFpndW9wNmxCX1dEM2lNeDQ1TlJhdFlKaFktazNrdmpFa3puTmZYNUFtZ2tPODJUNTViN3lzSUNaMlFhRmJvM2pnazk0QWNqczRCMVZENU0xRmVSbGdRd3g1ZnpiWmdWSnVpTXhIWTQ1MmdIOV9UdFJVbUExQVNZeUxqNFdlR0Z1Y9IBvgFBVV95cUxOV2tXWkJkWlRST3FVdXNBZ2l2R2NTVk1NcFMxalkxQWVJcTdRclBtQ2FGOGduay1iQ29LT1NIR2JXRXBuM1U0TEF4d3BEMDdaeXVGbmhxQVhBSmFwRFkxUVpjY3RXMzI4bVJ3X1dfa29iM2NIclNOY2lIQl91SWN5eHZLUENQSmF4S1FPb1F1R3paREJpSTFsMWV4dzJnem1yOTlSN3FzcU9lcXZWNnk2TXU0WDQzRFV0UEMwOTN3?oc=5",
-     "title": "RTS Link, flexible air travel arrangements to boost Malaysia-Singapore connectivity"
-    },
-    {
-     "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNenNMSmZ3MTNFS1l3aThKQVVVa0I4TTZSQklFMjNyLXhsUXZVUzRpRFVPTWVONWp6UW5LeWxvY0ZURjFUUy12aC1MZnl0OU85SElfSGRlb3RoQUE0QlpBTTFPaUJPc1U3LVh2ZWxONHU0OTBOdHNhUzFPQlRtajBHbmRCd3ZJN0FLTF9mMUlNUVZaUnRwMEhkNkdyS3Rrd2wwZHZvUjU4NTlKQW9kV2hkbFg4WDBkOUlUTDJQRXRiSUlVVm96Q2c?oc=5",
-     "title": "Malaysia Airlines, SIA developing flexible fare system for KL-Singapore flyers"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLUxjNUFRVUlycnhmVDJWaTVILU4yRDZfTlRIUDFWdF9aWHhSOHduTTNoSTJqTER3SnNSTlJXZlQtLTZzVERzWE1ZX1Q4YVJIRDJic2NSYWpsQzNIWUZvWjJsZkJpeE9fR0dzbE5ZZmNFMWs2RkdiV2dUQ1FfdFktOXJWUUQ5RkZSWlFvTGdqMW5sZTJLaUNldVh0b1NKYnhMaVlKR251VV9SVGtFV3pfTUxNckVrZVdGMF9KN2lzdmwyRzRxNkE?oc=5",
-     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement"
-    },
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PTzlsR0EwVVd4R1BuSmtUV0IxYnZiU1BXeXJ1bE12dzRuQ3lHM0JRcno3TTNTMnVTU2YwakpSazJvLUVmY3MxSVpfRFNaX2l4bzNoSjVON1l3dE5a?oc=5",
-     "title": "Singapore, Malaysia Airlines To Introduce Enhanced Fare Arrangement Next Year"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SUmt0UThlM1dkUWVqbWJ4MEVXeGR2bmpHRmM1TnJBUl82cko1dFV1YnJjenVPU1hPMWxBcXdHTHg2MHlqbTFNcEt2VWdWNHpv?oc=5",
-     "title": "Malaysia, Singapore Airlines to introduce enhanced fare arrangement next year"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
-     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMDZ0NGZ4U1pjSnZ3Ql85YlBWWWlmUkhHdmFKMlExbDFLNmtyNFk3eTdoMFhEQks2dEl4TjdqWU5Ub1dydTg4OWFfdHI1Q2lSMHhiOFlOTmdiSkw2czRmdEk5cWFOZUVoRjc4WkF2Q2xMdWhpS3luQ1phbE9nQVF0eFYwTkZNRzczSUgwbFRJdGdPcnpiNzRZ?oc=5",
-     "title": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Akaun Instagram, Threads milik Menteri Pendidikan disekat META",
+   "title": "Anwar directs Miti to assess impact of US chip curbs on Malaysia",
    "summary": "",
    "scope": "my",
    "category": "政治",
@@ -61,77 +14,40 @@
    "work": false,
    "links": [
     {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPREVhQzF1TGFVWUlRUU9UQjZRZU5lNjBzalFnSlV6LVJhRDdqbTAwZFZmR28wU2h5aDVCdEVrQ2FXMzBsT1V0VFpiUzFReTB3bmZFcDhRQjk1OG9CN3Itc1g5MEM2VTNJSTZWVEtTMnlBVUd0dlNoenFGTlc5bDFQQ3cxMnVJMFpjUndyQkN6MTcwOTBfcFFwUmYySUtlRzdsQnlkTE9zajJiWHoyRWlBdEk4THhNNFlJZm84WdIBwgFBVV95cUxNdmhENElhcVU5MndjV2dFX0NfdXpjV2FMajNnWm1tSlkyQW9QaDU4aG91Sk5qb2dOTjBkUFZSMHNsU3N5dmhROGNhZ2lobVBVNE8tZVEwYkxWUmhJZXZ3WUFLRHl3SGVKNkRkeF80NVJ1NUR6czJhMVY4Rm5oZjhEZWIyTkNyenRsbVMwSmFYdDJub282Y1o1QTQ1MmY0c2tRM3lSMFFvU0dBdnlEZkZyRjFFdjBvWFZlVFE3d2JLZzNzdw?oc=5",
-     "title": "Akaun Instagram, Threads milik Menteri Pendidikan disekat META"
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObzJIOE0tLXlFaDNBWmxLbXp3UTJPOWQxZzZBVU5ZcjJpT29za00tdlNxY1NJeUY0bVI2Q0I3eVAtV0E5dVktaDRrc3dXTnFWOGt5ZkRncVdKaHZMUjdUSEZJQXY4cVR0N3NmdnZvUnV6Q3BQdVpZaWg5V3Jmd0QtdEhTdHctT2U3RHVTMl9HUDdDcjNHaW9hUE15aUFTTFdZSUpfVl9GRWdjUHdmdHItaE9Ya01PVkJWTlNpUdIBrwFBVV95cUxNRnJUejVmVmE2Q0VEcHBRVDFTSDF1Q001U2ptcmhIb3hOVXk5SlNVYUx5Z2xVSUdGZ1kwYURDRmNwajE5a0lQREt0VkFPa2hTTC1rT0ZOZzZxN1VvYUp0Zlg5OG9KcEVmME42VTI3VFdZUGVlQXN1dmNWOFQtQW5HdjQyRTVXeDQxVE9yUGZYMFNUbHRMZGQ5RkNqVXFqWml4OWQwSWJxNmhNb3haSVlr?oc=5",
+     "title": "Anwar directs Miti to assess impact of US chip curbs on Malaysia"
     },
     {
      "source": "Malaysiakini",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZzB0SkJoOVdXdGJsMXZvZUJscURiaVpybWVVMTdWR2h6czF5OUZlZzU0RWNKdXBGeG5CM255a0x5R3ZPOVB4LXYxYTZkSE5jcTd1TDZRRVFVdHYyS0NzcUp4eEFQaDd0cnpNQjhyQ25vYWFSY1RKMHE2NHBWWk1hbllZZTdNYkF0R1hsQjRpRlRUV2hQNHBpc0dORmJWSzVhbHI5Zw?oc=5",
-     "title": "Fadhlina's official Instagram, Threads accounts blocked by Meta"
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnl1aXBfalExRVJmQVBjOVNXZmVjS1JGSlpnalNlQUVmV2hKbTJDajllZlZiSWtHVnJxY2l1YzQtWEk4U1BPTU90dUlWckQ3MW1WdzA0enQ1elVsMGJ6Nm13RVdrYTJpZ0ZUSlRwazNtUEliRnpTWmNZYjRCaWtyUi1VYnNhR3d2X1Fpc1h3RERqQUdPb3ptOE5ZdmppZVBKZEg4QXYtVTJIdw?oc=5",
+     "title": "Johari, Amir to assess impact of US chip export restrictions - Anwar"
     },
     {
      "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWdFNTB6eTZkdFdDbjJqZWZVeHFsVUU2NVd4WGF4Q29zR0JKUXB5a2xnalB4azlhUDdUYkYwVzlxZWdLT1JDMlNOVjNERFQ5dXZwanV3cEM1U2J0aFo4OEtNXzJ6cmNqS3VGUkoweUkxRHBnLTlxY3dzckw5RTlvQXRUblEzRTlCNDNqWkFoMV9TaHREejlYdEZKQlhNM0tQUHhkS2t3TWQ3MzBLNkpYLUFnVQ?oc=5",
-     "title": "Meta restricts Fadhlina’s Instagram, Threads accounts"
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HdG1fMU9UcVp3T0ZDcGhfb29iSHVVZzd4WkpxZnNwZ1B0WW9vaTFncWFBNVdsemx3Rkl1Tnc5Yk1RWmRGOFRtMnlhRHMtd3BjMzJVUm42ZGpYQl9ueHJOcWpn?oc=5",
+     "title": "Anwar to discuss US chips restrictions with Indonesian president"
     },
     {
      "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZaVItUS1qX0NzdDEtUG1uTXU4cHgxMHBJb0hEbng3QTZVWkZkaTRHdTN6S2UyYnNpaVNLdjV2ZF9XRTN0Wm5Hc3NYcmctRVpJLWhRR3BhRnNSUQ?oc=5",
-     "title": "Fadhlina’s Threads, Instagram Account Restrictions Likely Caused By Technical Error - Teo"
-    },
-    {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbXh6OG9BY2VQZE15SnktRkwyXzFCc2J6V0tILVpvUmZ3UE80X1dZb0otYVdKd1A1Nm5qb0dTMEdjUFRxdThBUVM2VmQtclN0Z0hQNkxxMWMxZkJNdnk0cmdPSXBCcDhKZDJwNmtuQWVKVDlINEVOUjdCRWFfd1U5eElBTi1aSW9vaTNIVkpmcllPYTVBbzVTVnRZbXByWGdIM0pUS2V6eG9JUjhSYkhKemxaaE1OWTBDZmw4NTgtZDE?oc=5",
-     "title": "Sekatan akaun Threads, Instagram Fadhlina dipercayai kesilapan teknikal Meta – Teo"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWdoc2cwaWFucHFvbV9QdjVCSm5UVmhVR2cyXzBPdmhpWjVMbXpzUWlTMnNIUlY2M3BMRzFYLUw2eXc3QjBTeEVPVmhvX3RlVE9zX0k4VkYybUlzZkhxRG9WUlQ3cUozTVhydXJvVnlfYVYzYUl4Y2p2RGpQeU1wOEFFZ2EyY19Oa1cxM3BjNS1hZS11MWxJd0RFMncxbk1j?oc=5",
-     "title": "Akaun Instagram, Threads Menteri Pendidikan disekat META"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Anwar: Malaysia, Singapore make progress on longstanding issues",
-   "summary": "",
-   "scope": "my",
-   "category": "政治",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVXJyMXd0aG9YUDgzNDg5NnFyaVBUbi1BTko1cTF5aEtWeFRUc0VxYU5Jd3RuNEM1a19XLVFXOHBJV2NRQUFkMmt0dXlkd2VlWURaclRINk84S3NsMzdGR3h4Xy1MSkFoQ1h1cTVPZGZpUGtOQ0NNaHZralowbDJlVEp2Zlo0LXVjMEdQdUhJeEZXVFJZNDZjbDkweWFOaTZlRDc2M29fNGR5NjFVX3NXetIBtgFBVV95cUxNSVBvSW5pMHRoSzQ3bEtwSjBTNmhsVHozN2F0bGhraVpvbDBHV0lrci1FTC1LbzQ1SnR4ZXlVUGUtQmZnZFBWNXlRZndxQW5JR1NGLWYzLVlXNGdzS3hoMTc5YUtueEpGMlNYQXlTUG1sQTRkU3hqbElac3VaQ3dXNHZXYlBfNTluVjdyRTBId2NRdkxqOTY1OXB3WWdmYkR4a1NINXllQXl5VDBwa1FGQnBEVW94Zw?oc=5",
-     "title": "Anwar: Malaysia, Singapore make progress on longstanding issues"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXJMNllQemV4YXhJODVOdVRtLVZyQXZGRE8wT0F6NmRHVjc4WnBmSkFMaFVkaEtHd3JwNldCUmYtS0xQREpFLUhjMk5wb1FsYi15T19pVGRlN0FHalhETlJaOHRoWU1rSi1LbE1rLVU2eWVrMDdjeGI5OURDR2JWWHNBY2xSLXFDcl9XbjBHLWZUanZoODFMR0N2cE5HVTdLR2pfSllmUHNPZXN5aG5ReWxmdVNlS2phYm1mYmowTzFCOE5vOVlsd3EtektTZmxJ?oc=5",
-     "title": "Malaysia firm on national interests in maritime boundary talks with S’pore"
-    },
-    {
-     "source": "Bernama",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGZjc5WnhsWEotcWk5dU54QkRUUnRORXhqTXFpLUsxNndyV1poTTB1YWc2UkVlWFRVSm5NdFh6dWZDa1pvMjlZYUFLSndqd0JSQ0VOUFZUUG1TTzJN?oc=5",
-     "title": "Malaysia Firm On National Interests In Maritime Boundary Talks With Singapore - Anwar"
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZWQwcmhEZDhWd21QVi1SSFFrd0N3b2UtaE5SVXhTcl9CUjgyc1M4YzVNQnlaakw2eFBBQlFPSkdyS0hEdDd6cU1nSWJHMEFfTzhrWDlZMGI5YmtP?oc=5",
+     "title": "Ministers Johari, Amir Hamzah To Assess Impact Of US Chip Export Restrictions - Anwar"
     },
     {
      "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JNGs1Z1FCZ3M3c29qak1IUzJmM3llbkJIaWpYNFEybnBSakotd2EzWm5WaWZIbExDdnVGTnI4U1NUVVA2TlJSSFJzMUFjRlZh?oc=5",
-     "title": "Malaysia, Singapore PMs reaffirm February 2027 launch for RTS Link"
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxajBTMXVIVi1abkZPaVg1QnBmaHdBd1B0M080Qng3cnFQTjRJZ0FoM1ozZFAyUXhUYnlzUjFfMnktTDFMSGlYcGhZWFg2VDly?oc=5",
+     "title": "PM: Ministers Johari, Amir Hamzah to assess impact of US chip export restrictions"
     },
     {
      "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDBLUGN5NVRMWjFUSVRqeDhHTUw2Rjg0ZlZoNjFaNUFfR21zTXhQaF9OTEpFaXFZampHTC1ZbVp1U0JuWEg3UmdzMW9nQUl1X3NZRzROc0hjNHRmUGpUYXY5OFN3YmxnTk9XOW9hWHJ5elBfR0dXYmpGNEZLbU96YUdDUWhPTERmeFNlbXhYblNoNHpWY3pXME9SV1p3SXlkaEZpLWZ2czBXVWJ1WWJV?oc=5",
-     "title": "Singapore, Malaysia ink supplementary agreement to update Johor Strait maritime boundary coordinates"
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGNzM0x5MFUtYkhROGVPdHBJSGJWTmNSLWRmZnhGbmIwTVEwcnc1a0Fia041Wk9wcXR6cjFxcmp0MHpLYmJSWWpYR01OV3B4MEg5QllZUF81Q0J4WEhUaE8zQmdxVEUyb18zd1FIZ2ZtNkYwTmF6eThxZXkycVRmcE5iQ1pXNzZhQzJZRkFhb2hneDhLNWNQVWlQYkJZMGlmTEdMbWp3cWZUcjFaYV9FQVVaTFBYQQ?oc=5",
+     "title": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions"
     }
    ],
    "new": true
   },
   {
-   "title": "Lelaki, anak saudara hilang di Hutan Simpan Jerangau ditemukan selamat",
+   "title": "Draf akhir pelan induk JS-SEZ sudah dipersetujui Malaysia, Singapura - Akmal Nasrullah",
    "summary": "",
    "scope": "my",
    "category": "要闻",
@@ -141,61 +57,29 @@
    "links": [
     {
      "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcnlPb0plWXNTR2h4anNTNmJ3UGItSWJILXJtWFpSd2FGTDg3UjJsSFVxX1k3ZS1YYmNiVlNIVC02bWlVQWRrOFhfUHQ3Nnloa0FmMVZDSUZ4NGo3eDdQVTNWNndwQTVLcWFrSmpaODVMWUh0WnFyUFdKeW5JUW56UjlBVXAyQUZtVExvb0lBeWlIVHlMX0ZNUW9Nc2NnbXM2cDRiN0t6Nm50VUZ3LTJKUXlJRnBELURfbm1ZLXNoZkd4cm0zQXdFWm5FUjhVdnBZR3hB0gHGAUFVX3lxTE1UQWhMSGZpOFZ6bE0yQ0toNm4ycGJGRWZhbk52YmxldmdFcmFvSDlCQ1piakh0eGp2VmZfbzhSQUllUjlRejZScEp2bVJYYmRXRTdzYXV3U0dnYXV5MGF3NG0yVkRYMVY2bklOd3NOTmxUdkVHeFhIbzJlVjFFczNFWm14ME1DSEVjMTVZQmJCZzVTLXNLYzcxUmUzYklJNlNfNUlLRHVtQmlRYkFOYlh5TTktSFUtelRzSVZCSktBbnFGc2pDZw?oc=5",
-     "title": "Lelaki, anak saudara hilang di Hutan Simpan Jerangau ditemukan selamat"
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0l6YkdSN0pxekYtSThLRk0wbkpyUFU0TXIzMFFPVloxTXVFQUdiVHdRQUZzQXBmaXRFSjNaY3IzOHNIeXRCVVZtUk1wQzdiLVBaX21sdjlTVjViVkt6VGlkZEluY2RGTmFqbVVsQ1oxc3JrblhiOFplSmJPQVdaUHJ4TVJ6S3lwMDlFbEZtN243RERFVGpTcW9zdE4zdE9aUlZIVW9yaWg4Uy0zTENRN2UyTll3N2E2TDBZMXNibHNYc1J30gHKAUFVX3lxTE1TZWhWMmktZC1YSWgzQmJ6M2hjcUZkVFVoMV9TYjBvT25nWk5tRExqb0VPMHhJWmQweEFmMW5hUWgwSm5PeXJsSjV1NDdPeUJLQnJ3eW9CNXBhT1lMZXZGTk1pbUQ3OTVKNW5vRkZQOWU5VHBzV2lfWFhia0MxTjZLdUlRTTM4amp0QUcwc3RoLUlDdjN2QlJwSXZCeUwyek5NOFpqbzNwVm5oTWdnQ2dOV0FoWkdueXFDQklyZjQyWGl4VDBtZTRvWnc?oc=5",
+     "title": "Draf akhir pelan induk JS-SEZ sudah dipersetujui Malaysia, Singapura - Akmal Nasrullah"
     },
     {
      "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zZzFlZlplWllwWUM3VlY5dFktTUx0dXk3M3RSdlVlS01iWUkzS3lSaGVMMFhTajR1THlJMkRudEhfM0FXUHVkMHFCczhidlBfVGIxS2hpRU11Wml6ajN5SUNn?oc=5",
-     "title": "PAS tingkat kawalan keselamatan pemimpin selepas MB Kelantan ditendang"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTRUWjFCSEozMHd2Yk1RT1ZnRm1yNTFpWDBVUmMzdXNyNE9FbW04V21UWmdlTTlFRTVoS0hUMFcySzJPdW5NYzZyN21tZ0V2NHJwQUYyUEZuM2lpQnlQZExibmh5S0N0OVlWLUg2dU1GUUtzZ2ZienN4RE5FSDctMXZ0QXZOWW42cFZiQnJBSkVoUU96bWVYVGtaODVqSDdaMzdnNkh1MXhUNDZHZmN4VXUxNmF6cHZ6TjhydXV6bw?oc=5",
+     "title": "Malaysia, S’pore agree on final draft of JS-SEZ master plan"
     },
     {
      "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlhiRzZEd2FDOFp4Q0J5aXdnbHJzcV9OSVNWUjlrNGszdmdiUG9yWGRVcDlBUWdGUVVZUWptekl3S0VRTllJcS1UTjNfUnQzcnh4WEw5c1hkMmFVWHFveUF1MHBCXzJ4Y2tZMjVHVG9MdjZXWXRfYllHWmpCQkROZFBPeThPdldaYUlMQU50NndQemxDZVg3ZTZScWtPeEtVaWZiVmhuVWJ0TkNUOW1ETQ?oc=5",
-     "title": "Keselamatan sempadan antara agenda pertemuan Malaysia, Thailand - Fahmi"
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDIycktfalF2VmQtUy0xczVzcGxYenhZYllobXJBaWZGUExjSlg5OURUVUZTSG96Z29Fcmt1R1JHZUJ3UnQ3ZUpKOWtqNXdmamdRaVI5SjJOaXVxWC1VYkV5WEJzb2Mxd1hyUHB3OW9DT19PSTd4cndvR0tsX0pKYWdyZHd1TWhSUm15M0x4WHZuX1JBSUljeG9hWGVZaU5uWWxiOTVoWmJYRGFiZTNPaGpR?oc=5",
+     "title": "Malaysia, Singapura setuju draf akhir pelan induk JS-SEZ - Akmal Nasrullah"
     },
     {
      "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdU9BZGxGUDhOaTZrMk5GWGstZ1R3YnRwbkxDMVZpZUt1bEl2b3dOZEFVWk1ucnl5REdPRThfZEZWd3lvbU01a1lQNmtVbVZZN1VyU2NvY0w4MmVMYVpyVXlVNkE4dm5WU2kxWXRTVTNHYVR4VHNvdTFGd21hZ3BxaUU4MWlWYTFjN0haT0xNdmN0LVhGbkVuV014eDA?oc=5",
-     "title": "Pas tingkat kawalan keselamatan pemimpin utama parti"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWM5MWxjZGJjZDNUTjNKWG1xLXhEMW5xNmF4VWVNbUxDRDhnNlhxTE51MXJHV3VPTjh2V2haelhoX0tDaEplaGotekF5aVZCWW9KNzdRaHMwVDZjZnNhNzRiRVpIYU5kdGsxNzdhcWY2dW1jbGRaQ2s1MENFQk1aano3dk9wTDNRZEV1MC02SjA1T2JNaXhTbUpNVjFzZw?oc=5",
+     "title": "Malaysia, Singapura setuju draf akhir pelan induk JS-SEZ"
     }
    ],
    "new": true
   },
   {
-   "title": "Amir Hamzah tight-lipped on plans as senatorship draws to an end",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 4,
-   "owners": 4,
-   "work": false,
-   "links": [
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEpNa2pYVjdseFc2X3pVME5tcVotUEdRMkl4RXZkcGI3ODJobkJQNHBQeW1DTzU0OWRVYnJRQTlMam02b2FkaEt0NHQ2X0g3bWpDcGlOYVhtTHByQURZUEJVb1ZCSk91ZDBUYnM0dW9LRVZ1cDRFWUJHRDdYTHFHbG40Mm44ckQxdUhSS0RVdndiVWJ4bmhEek9RTGpGaG5LUmVkSXRMb2tPT0VaTzkyd3pXRFdRS3Zuak5CalhvdExOM2M?oc=5",
-     "title": "Amir Hamzah tight-lipped on plans as senatorship draws to an end"
-    },
-    {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzNNWGFiQUhlS2VnYnEweVNzT1J1S2ZjQUZuMFdFc2hlMDFBUzFGWDBQYktmU0FJenRjRFQ0dU5IX1gtWGhSdk5nYmhaLS1KQ21nUTRlZVB2WUU3dk02WWJBTjItY3JXelg0OVpnYmdxMGtHQ3dlLVVBSENYN0ZOWkVXWW5wTXNPNExvdERjNXZaLXFzam56TVFOX2hnNWlpZmxkRVVYLXVRUFFkZkc5N0xNa0MyMldnTkE?oc=5",
-     "title": "Amir Hamzah fokus selesaikan tugas sebelum tamat tempoh perkhidmatan 11 Dis"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMWhiWEdKSWgweVdBc0VweXVhdW5FV29aMUQ3ODVYd3NrT2xSbTRrTGVvTzBlTFhjUnpXT0tSMTNCVF9IVi1BeTNraTgyNFhDMkdfQlM0Y09wSU8zM2dHYmIxRjYxZUlsMTQ1Ym5IMUQwSHNzN2lNY2dwQ1o3dzFKN3pUeHNPQTR2ekJwRzlyTFhlVVZxVWtnZmxSNXU?oc=5",
-     "title": "Tumpu kerja sebelum tempoh Senator tamat – Amir Hamzah"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhQm5OZGRyaG5ON0hqZGtKTlVNbmpQV1ctM251czBJci11OENJbXk0LXNHdWs2LVN1VjZzLXRkSnQxaVBRUkhvc1BrR3o3SDlh?oc=5",
-     "title": "Amir Hamzah to focus on completing tasks before term ends on Dec 11"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "MH370: Waris harap pencarian baharu dijadual bermula esok jumpa bangkai pesawat selepas 12 tahun",
+   "title": "Singapore’s Education Ecosystem: Strong Foundations, Global Performance and International Pathways",
    "summary": "",
    "scope": "my",
    "category": "要闻",
@@ -204,106 +88,79 @@
    "work": false,
    "links": [
     {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNelJFTjJtQWZwTk1NUk1kVnNRejN6Ym9BM3hVVGFubmptM2RaRl9IMmNsSDYyTmxLRTktVU1iajl2cnIwV0ZYNGFXLTY1NDRhU2NUZGo3UkU5UW1IVU9TRWYwLWhtbWpINnZYdmhnSE9TejJua3RjRkJNWXJMT21CY0hvYjNRd3Q1Mm1tcTAxS2labTBwU3Ywd09IOWJneDU1T0JXUVBud2k0WThvOEMxcWhEeHRDT01UMGc1Q3B4Z0RYcmfSAcMBQVVfeXFMTXpSRU4ybUFmcE5NTVJNZFZzUXozemJvQTN4VVRhbm5qbTNkWkZfSDJjbEg2Mk5sS0U5LVVNYmo5dnJyMFdGWDRhVy02NTQ0YVNjVGRqN1JFOVFtSFVPU0VmMC1obW1qSDZ2WHZoZ0hPU3oybmt0Y0ZCTVlyTE9tQmNIb2IzUXd0NTJtbXEwMUtpWm0wcFN2MHdPSDliZ3g1NU9CV1FQbndpNFk4bzhDMXFoRHh0Q09NVDBnNUNweGdEWHJn?oc=5",
-     "title": "MH370: Waris harap pencarian baharu dijadual bermula esok jumpa bangkai pesawat selepas 12 tahun"
+     "source": "星洲日报",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZNGlndU9kX2pWdlZRN19EbzFNUUNRQWhOVG5EdXI3alpPQTBHNTJCc04ySFMtM0o3Z3ZBelkwVkN3ZFROc3V2Zm40eUpMcjVOQnU4ZEZ3ejRxMjk2WS1KZWt3UWhvcGkzOUE?oc=5",
+     "title": "Singapore’s Education Ecosystem: Strong Foundations, Global Performance and International Pathways"
     },
     {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDBpSEE5UWhwOTRVdF9oQUJOTDZmeXgwYkw3OFNfWE10NDhlQjUzdk9ackJUZ05UOE1OQm1WcFFUUkVFcGZRVFdpVl9PRUxlaS1xMUFQZ2NidHE2enpTZHM5d25XZGFRZ0g1azJNdXd4WFBtdTVIWXloemF5N04wVjVmcldQamVheDNEc3lsOExndjFnQ19VdlBodVZaWEVRMzNVbFQ1dkZPOWpJQ21yeXVHS1RKWFpidnc?oc=5",
-     "title": "Waris MH370 harap pencarian baharu temukan bangkai pesawat selepas 12 tahun"
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZndyUGhNQzBVa09LREtmVVBMS3NPZkZRcHpXSTRYUndjMHpkcHlyOXhMOVZfcFduTklRdmtZUVVKaGpZeDFrWmdXSjlZVktDRHYyVXNBa0ViTDRkLVBqSVJ1OHAyMV83UXc0OUp0VTktNl9vSzVxdXUwLUVtenNucFRLTzJoUFljeFNQemlNdWFqYmxkTVJGdUNndkpWMXdQNEVXdTRfVmJIZw?oc=5",
+     "title": "Leaders' Retreat raises Ipoh's international profile"
     },
     {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjVUV2NKaXdDakdxcTZDUDdkbGFoblEzY0E0MHlWallVUjVMUjhYQmpPZ0tRNC13ZmlrTklQdk9IcTh1NW02ZmsxdThmU19OcERKQ2EtUHkyaE5JZ09ubmx6cDZlQUhrX3h4dmdveGEwd21PYm1lcWdLbmllZUNuUm1oaWpGX2U5NjVNeFo5WklTdkVnN19FS0FwbWs3dw?oc=5",
-     "title": "Mayat suspek pembunuhan dikenal pasti selepas 30 tahun"
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzRHVHaUlhVXotUE9RQzNUbUw0SkR1Q2N6d1RPdUlfcF8xamJLUVphSWVkcGxmWGlMWHRtRmNDYndHWW50LVdBTWtWWFBvM0gwWGc5LTU2YTAwSGtvWEYzbWtvQlU0cVE?oc=5",
+     "title": "Ipoh Gains International Spotlight As Host Of 13th Malaysia-Singapore ALR - Nga"
     }
    ],
    "new": true
   },
   {
-   "title": "Kertas SPM bocor: MCMC bersedia beri bantuan teknikal kepada PDRM",
+   "title": "Malaysia, Qatar step up defence cooperation",
    "summary": "",
    "scope": "my",
    "category": "政治",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSG1fbFBqZ2pXb0hHeElraFU0OVgwVHNiY2tHb2phcmwyZ25YaFVWYTZfSTltREhBbVo0al91YlNJRE5VMnk5OUFwek9PYmg2YUZOdEZtTFlBWEZubTdJTEZtVWx3UW84SFFvaHZFUHBEbUwyemxYSFFySnlicG5Kc2hKcWdpQTlBakhSYkxWcU1CMnN6bkNlX2tpZXUwY0VfczU5MWRGN1NTZmgydWJmUVVMQ3IyZEprcnM2dVdjY3RBVGJuVXBIczR1NXNaQ0hYeTc00gHGAUFVX3lxTE92X18tVWdpYnlvZFh5STdhazBxZTJ1cUx6NVpFNTZiWUUwUVJJR1lZX09walNjeUwzSzhjS09ZbC1kLUo3TllZZzlpT1d6UjNjdTFNbDZhcElrRmhybWp0YUlJUDNmdE9hN0hBQkdqNmtQQTRWdzV0UGtGeDlFLTFrQy1ZY3IzNmhTR3NlaGREX0tHd3NOdzNPZ2E4Y0RSM3pGSk4ydUU0cEZBQ09SbjNOZjRfWm02OXlLdV9fRzZzOTdoNExYUQ?oc=5",
-     "title": "Kertas SPM bocor: MCMC bersedia beri bantuan teknikal kepada PDRM"
-    },
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15eFZWaFVRQ2k2aW82Yk0xcGdOM3J4b2VRWUtuZk1KVnYxLURjbG1NTzFRSWJ0dXd4OE1UMzdybUdEWHotam5ETFNWbmZxMWxFVUJJRnJTUUdTcTJfblkzbHZR?oc=5",
-     "title": "Tindakan kertas SPM bocor bukti kerajaan akan dedah rasuah, kata Anwar"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPckcwSVJFSWI4NjNiQnZEdElWUllPMVJVMTlxV1ktckNkSG5BRFJEdTU5QTVCcFlLWncxaEZrdExPUzNDTmtXLWJIZG91TDZ2TkpHcElhN2xMejVQNXVma0tDYUE1MDMzVjFQaWxuSlZMR3FzVWRWSVljMEpYQ0ZjZzhrMzZxUQ?oc=5",
-     "title": "SPM Sejarah Kertas 2 tidak bocor – LP"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "ECRL ticket sales hit by website traffic surge, buyers face four-hour queue [WATCH]",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
    "importance": 3,
    "owners": 3,
    "work": false,
    "links": [
     {
      "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2J0c0V1cFRydDV3Nk9wR19ySmZPM0ZMSlZfSTJNMnZVWjRidnUydUpyRUQ1c25QRzBYYmR6RFdaeS0ySE5MZFZMcFpXV0JXR0dWbnVIUzVKa3g3cTVBc3Jkd3FZb29NOTRhdl9fN1V2NmtXbHlsSDdaRngtREdBZU5xdjNKNWlCbmdKay1KcVcyNHdCbnBhV3Q0a09hVXNOcTFUdmZKNVUwY2I3elJzQ2p5eTFNYlJMVTJqbThBTdIBxAFBVV95cUxOMDZtZ1R5RFlJd0swcmhtTm5Mdjg4MlBzTlZHWjRleE1rTlhSdFBNbEhHMW94Y29jaER1RlNEZFY5SWVYOTZmd3BqNVBOZVlnaWI0X3FTc25qWWNxaEV1OXR5dHE0MmRjWG54amFHeXUzYWhVNzhZLXRCbG8ybzl6ajREaUczam5wckhuSDdiU2FLcDE1cWYzQjhyc3JiV01TMnNEWW9LTm40VUtKeDNBU29iOFZSWFZlSUV4cl9LR01tOFNp?oc=5",
-     "title": "ECRL ticket sales hit by website traffic surge, buyers face four-hour queue [WATCH]"
-    },
-    {
-     "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajN3ZnJIbnQwSDE1b3NpRXZ1WVBPUGJ1dXBRY0tMWUJDZkdwanNyNEJGTU1uNGV4b2Q3emhzbDNtaDkzd1A2d0JQT21UUFdyTWc3U3Zoa3otU3JoX1ZiMV9HN1drY05kbV9DMzJVYjI1UDVaMW9SR3pfZGRyQXBNSUtVS0k2bjQ3YTI4QWJXV2VSaHNzNXY2dFJZdDh5S1VGY2ww?oc=5",
-     "title": "ECRL ticket sales hit by online booking disruptions"
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0I3bE11b2VUZzdEaDNkMEN6SzhvcS1mNF8zSkk0SHBDZXNqZEQ1YnA4STZqZmt3WjBqV1RhcG56SlUzTXJ5dU0wSV9TdWdYWllWN1ZxMlRHS1BVTnQzYlEyWks5c21aSTYxX1NXZW9mZ3hyclRoY0daaHFVdnJONXItaUR5UWFlNXFGNWhpbEdQanMxb3BmcUVINkRZbmE4WEVIdFZxY9IBmgFBVV95cUxQaVlYMlZYZDgyNVpma3VnbzJ5VjdvejhhY2VVMy1GeWh3bTh6RTJXMnlEdVY3QVFNVHQzSDZvR2lENklVSzU1cE5wOGxCOUVvZGNaN1RCTF9FT3F3UHA4TWc0NlEza016SW4tSzllS2NUVHQ0ODZSSjBwS0dOUXIxMnZ6MGpoTFJJODdieWx4aUo0MW5OREJ4LTBB?oc=5",
+     "title": "Malaysia, Qatar step up defence cooperation"
     },
     {
      "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UTkdKbmQtWHY0cWRaUkprQTZUcFQ1MTNldG9LZlJrak1lSTlRN1RQQnNCZlhrWGhJZEY0VjhQd1BkSzlNT3ZvbTQyaHFIbDAw?oc=5",
-     "title": "ECRL ticket sales starting Saturday hit by online booking disruptions"
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FQkxNU0xYRjNZZ2Z4Ry1DbFAxTEViY3V6UjRpM1FyY0dQNjRtLUY0WGJSd0tubUpEM1AtSFBiX1RqSm83MmNMWHdmVUIxWGoz?oc=5",
+     "title": "Anwar’s official visit to Thailand to boost bilateral cooperation"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYU5SX1MzbHJYaXlKeU1XelQwU2o4NXVfZmZxUHNtUGlRWVVJTnBwclpzZm9UaURmWnphdURKTkNOY1NOa0VNTzBOREs0Z3d6TlNhSk11eVMxWlIyZnZYMVZrYjBYTzJ3ejFkNlhwMGFiN1Ffd3BMYWc1cnloU3NJekRMemE1c0ZiUkRocGktVUNaVnR4Sng5R0Rn?oc=5",
+     "title": "Malaysia, Qatar seeking to expand defence cooperation"
     }
    ],
    "new": true
   },
   {
-   "title": "State Polls 2026",
+   "title": "Imam assault suspect remanded for four days",
    "summary": "",
    "scope": "my",
-   "category": "政治",
+   "category": "社会",
    "importance": 3,
    "owners": 3,
    "work": false,
    "links": [
     {
      "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQy1PUFBjVXNSbGV0aURJXy1hSk11WndQc2l5aDVZbFpibFM1U1hQZC11bUFmc0RwaXNsYnd5bGwwd01tQWk3azBYcldidkRsMU1kQzE3NnhfbHJ2ZnVfN3JpeVNFWDlPS3g1dG9odWdzTFdCVm83cFA2UmJoQ3JCUUplaHktbmdZc3lDQmtXamRMOWdkajdybE40aEJ6Z293UzMwMGJRUk12OWRJMHJBVE9oeDU5ZVlxNUl6VG5naGZKdw?oc=5",
-     "title": "State Polls 2026"
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmY3TlRiMGNtemhOYVRmOVdpMGxTaDhfckh0VHBDN2JNYURyOWtQNVpJcWoxM19FakdWQklDNlIyMjN4dmFQU19hV2hOMWhuMzFwY05kZW5QeDliTEllWlBxTDFaeXdlTUtERnN3em1Jc1BVS2Vwb1QxbV94ZlU5bC1JeGtHeG52azI0NjZxYWtZTkh1YnJlQg?oc=5",
+     "title": "Imam assault suspect remanded for four days"
     },
     {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RE1wWG4xQUJXOXRYclRia1Iwa2dLbU8xbDhzV2JTN3pRWG1OZzM0cks0VzlZY0tub1NMNzBVZktWeHdLM1hHU21PY21Ec1FFbFMtYzlRZE1hMnN2TzNFd3Vfa1dPLXh4aGdJd2lR?oc=5",
-     "title": "2026 Elections"
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNREF1LXRGRzVtTWQySUo4NWVjaFc4dUlLSHdlNDB3bnRzbE1XaWEzNHRYdHYxa2RObDZqVkZybEJ5N2dHSHhHUVI3NVBZS0pHcDhoMTJxQ2NxNVZOeVRhRmViTDg2SW5KUnVpNi1rQkNtZW5HOFUtbG5SWWQ1U1lmYTYxbzdGWklubFNvaFUtWGJzRmM2UHV4QUo5S2Mtd0xwZkVybURTVDg5Sldva2c?oc=5",
+     "title": "Imam assaulted over recitation of Quranic verses"
     },
     {
-     "source": "证券委员会",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUTdSb2xEak96ZnNhS1BMUHBwczdCcnpHVzRGZU9mcTVvM0hIQkx3NFAya0M2S1JzaS1aWEoxUGJnT1VQYTdyOFNZcXpKb1NZeGJtMHJEUmJ5VkcxRGRfSm5zZFlkQTMwRnRBVzFOZEtneUtNV1JkZUQwamx1VzNzOFBua0hiZmFHTmFwNFdwbmRRZ2RyM3dHam1NaXJ2SUdHTHNvSGtaRGR6Um5HZlhPbmVORmJJY2s4Q2tIN2I5NjZKdnQyN1hlUkc5UVI5ZjZkYTVqVThwTXJYdEhJaEZONg?oc=5",
-     "title": "SC Unveils MCCG 2026 to Reinforce Sustainable Value Creation, Strengthen Governance Expectations"
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EeTFMMzJ0dWFVU1NiQjF4VTlPaDJhVmRlS3VWel9rOVBxRVV6VkI1TXF2R0FJWmtiLVl1SExLNjhtcTg1UVJvc2RheHExblJ2WHQtbkctZmxuOUtZZDhjSlhvUE1ac0VxbDZVU29B?oc=5",
+     "title": "Police Arrest Man Over Alleged Assault On Imam"
     }
    ],
    "new": true
   },
   {
-   "title": "#campaigning",
+   "title": "DAP to draw up 40-week plan for GE16: Teo",
    "summary": "",
    "scope": "my",
    "category": "要闻",
@@ -313,71 +170,105 @@
    "links": [
     {
      "source": "Malaysiakini",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83SUY5bXBaRXJ2OTdaR1lvVjZFYkRZWWFrREEwc2hmRVkyZElXSVl3UTFpeHl4ZkZ4ZURIX2VOLU9LZVFSR1dSTEJ4TWtybzZidFNiVUpMcnNqb3JCX1NkVGlSXzFXWm43blBjbw?oc=5",
-     "title": "#campaigning"
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjdQUk9pbUJKeGM4Y2lBbUxENTJnZmxCcVhyRmM5UlRRRC1LVkhXVG5FR1Q3Y2hEVUc5SzJrTjFkWm1CaE5OTWtBZmw0OEdkd0w2ZGJ4OHUtWXBva3VxZ0Q5X2FTSmFWY0xXNWZ3eDNuQTh1b2NGVDFTem9nb2gySmhnVG1yM3hi?oc=5",
+     "title": "DAP to draw up 40-week plan for GE16: Teo"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV0xldFBlT2k4Y0VBa0thdlRZNnh1a09IVnNPd0I0c1hLem1qWUNuNEVMQWZsdjhBZHZpLXctVklTWXBLRjY2XzlLakw2NjBjdm1sWHB4MThQbm4wYUNGZ3FmV3RibC0z?oc=5",
+     "title": "DAP To Draw Up 40-week Plan For GE16"
     },
     {
      "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RSFdQX1B0Mi1GaHJoVjdXdzRXbzloQkxCajNUbTJnYVlPQ3dYX25WdzNFM2ZfXzc1RXhFaExUNHBOTUVOaVFORGlEY3FObGl2?oc=5",
-     "title": "Seven days into campaigning, Sarawak polls 'lukewarm' on the street, vibrant at grassroots level"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVpMRExUS2ctc0JPVDhDSndpQm9HU2F2UnNBZk82Ujc3R2huYlZickVfN0N6MjFEWFgtQ3REQjJtbVJXUi1UbGtPTm9IU0tMVHRHSmFGTFZWTlhBVDlxbVBPVWZhX0xaRlFzcVdGVWRLUlVqQ1I1c1M2Q1BLb2xtcUdRaF83bUNQTTRTTl9RdDBmWUlOYkNpeTByQnhkN1NOT0sybVVGNzE0ZXZCR2hOalFCZXFEOEI5?oc=5",
-     "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning"
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55eVF6ZlYxMVRhankzU2xoNl9ac2VpSzVpa3Zzc3RZamw1cXlNVkFZYW84SGVqc1VUdmpmMDctQUwzZ2o5eVhQdVIyQkZvZ3Iz?oc=5",
+     "title": "DAP to draw up 40-week plan for GE16"
     }
    ],
    "new": true
   },
   {
-   "title": "Trump says pilot rescued after F-16 reportedly lost near Iran",
+   "title": "Anwar bakal bincang sekatan cip AS dengan Prabowo",
    "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 7,
-   "owners": 7,
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
    "work": false,
    "links": [
-    {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTA3N1hZTWJUZ2M1VFZRcDRCWkdwbV9wUzJDNEZZMHhtQVVGcUVaOTZ0RGJiRXRnN0lKNC1jNWZjNVZTTHh2ZjdqSlR1Z25RN1phWk4tMFFySlNJZ0xYRUlGYV80V1dIaUF1WE1LVnJXVHUwMjhlTmFBOFZBOW8tZ3hQQUlFU2RwUEZSbVRZT0gwTktwN3Q1TXh1a0YzMDF5WUp5U1dSVE1zWFAwd0JRdDhR0gG3AUFVX3lxTE9aTnNqenVLOHNkTGQ2UEVrbS1mZ1RRUWdubHVkSXExN1gtQldVcmUwdF9qcUVLU1lVVk02eTBMaW0tblQyS2h6S1h1TlpUM0JTNV9uT3RTUHVqRGd4WUVYWVFLSjR2WGpzQ2RQSFdrZW0xVFBGV2VDaTNrNE55TWJRNzJOQ1pVQ2pqdUtXb2piZU5rb2RaNXJYUHh1cmMtRGZUUXVXWkFOMVR3LWxCclo0RFFCMDNqNA?oc=5",
-     "title": "Trump says pilot rescued after F-16 reportedly lost near Iran"
-    },
     {
      "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnRabGhyV2V2SUpDb0ktTHVnQ09pNXRKQmhaVkRPTEUyRmo4aS1LWFhBS2J0bU92N2Nzc0c2cURFXzFrREtrN3lrSURXRDRxVW9KVjVMVkhEaE9WaElmOGhtNWM5NW1RbzYwQ1JyMU9UTFpQOExyM3dXdFlxZGJCTWJUOThlQUJRV211MjVOcmRiV1NHVHk2YnNmcTk3TjFuQk1FNkdaTmpDSXV4R3V2R3FfU1lfdzFaWlNidHA5VDFPTm8?oc=5",
-     "title": "US F-16 pilot in good condition after fighter went down near Iran"
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uU3RKSDBYVUh6SnhFODNIQjJTR1pwaWJScWFmRjUtMmd3Z011NzFvZnV3czhaSXhnNE5WSzR6eWZ0aWhQd1VleTB2N0xkYjVDVHN5dS1sYi1iRWUxaC13Y0VB?oc=5",
+     "title": "Anwar bakal bincang sekatan cip AS dengan Prabowo"
     },
     {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0Z2VVFEQnhjWS01LWI0a1ZYSzRtOHZhUHVLMWRvNVZnTkJhcFhyMTJibjBkdjFiWkFVUkprOWlVUEo4YlVKVUVaVzB6U19QZ3BGZFRQY256QVY4dGE4LU4yNVM5WTRqbUZHNzFQTE1BRGFxSUFSekt3d0JOaDc3VFQwRnR2Q2VtX1lUbXVRbHdRb3Q4ZWFvMDZYRDVpTHBneFkwLUNmSS13REV0bXVR?oc=5",
+     "title": "Johari, Amir Hamzah diarah teliti kesan sekatan eksport cip AS - PM Anwar"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-     "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
-     "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3RZVzZ0VTJhWjg5NldEV2xDaFYwd1Noa2duLU5zc1c4SEw5eTZkUUlEWGloRlJpbGwxVjNULUxHcjg2Q1I2UmVMN1ZwUUR2X1ZEbFhIcF9qSFp3LVpVdHlfOTdmTXFGNEZvZFlqV3ZQTFc1NDRQN2lEbG5yYzBoZTR5Sk1DSG1fajVwcXQ3b0ZackxJV3k4QnYzZGhXZ1FUakJYVmU5cEExaEM2LUw4RW50Y9IBuAFBVV95cUxNM2gxdF9GQ2R6c29yVVBFWFJDTHM2STFfVWIwRGN5amREVTFMaDB4OWZ4bmpfWS1PYmpiaWhXVE1QYWdBc2w4UWpoRkVKQmxpaUVEaVRJQjRwNUxTakhENU1WZmswRXhZSUdGNHE3dDR4cGtrNDRLOGctLVhxV29VRjBXa3hjaWQ5RkZ5T3JHRUhOcWIzcDRWcFFPVUUzVGx4M0prUEJWNlRVcUl5cTE1Sk1nY2N0VjRq?oc=5",
-     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3E3VTU0a09WUm5NTTZYVmd2Q3ZvOG9MeVRPdHlybTdKUGJFeGdmeXQ5UW14bktWVGpYNlBQendHUTlGVElvSHliQmJjRGdqdUVVSTFHNTNRaEEzYnZFa3NUbmZMSUlfRjdiUTVMQ2JudV9rTTBHaVlwVG1qWWNKR2JWbUVLQmQwT2R3?oc=5",
-     "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says"
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHBmZHQ4eDk2Q0p1U3lMeEtMTTNEQzBVb2p4SlZ1V09taHQ0YVVpa1h6a0pvVFpQbnVnOHBLNDNzMGR5ZDNqM2NlUGJ3eWJ3bjF3RVZFVzVua05EOXdqSXlXZWxzNFA5Y3J0S3lRNXU4TFBmN0dwUVpGeFN6aURNWmVsYU9JZnNGbVMyM1lLclR5S1VWcldfa1NaWWEwUXpwTlg5YUdwNHpUU1ByZE5MQ2tn?oc=5",
+     "title": "PM arah MITI teliti kesan sekatan AS terhadap pengeluar cip tempatan"
     }
    ],
    "new": true
   },
   {
-   "title": "China tunnel fire kills 26 trapped in vehicles",
+   "title": "Standard Chartered suffers widespread digital banking outage",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObmJNdHZrSnBUbXFuUXJTQ1VlS0I2eUVpWTFRdkt4THBVWEdrOXpDTXBKNXVWTHVuNU54aDJXNzlYUHRYV0syVGo4Sm84TkRxNDNyYTR1c05KZUc0UWR3R3BzWDNIblRYMnJYWThjTnFQUjdIWWV2QTBydDFVWnRJVXlfQmVYVkg1amFHZVNLWEJkUjh1MnNuQk1yQjJTSnNtN0EzZzJhUUFoVFA3TW9LRXN5cUZra0h0Mnp1UzdPc1A?oc=5",
+     "title": "Standard Chartered suffers widespread digital banking outage"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wb2QxWXJJbjZOTXlRRk82VlJWRVJDcEJQZzBGRVFPdXhrZ0NSaFprRjc0ZzFKQmZFNC1FZlRIaTU4NkVRMWdEZ0xMSUhVWjYt?oc=5",
+     "title": "Standard Chartered suffers widespread digital banking outage"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWNlRFh5dTVJblN1ZEt4REY0OWxUa1Z5SFBEZmszeldRbDVjMk9zbG1KVmZ3LVM4N01vSHJncmFaS0thd0hXWWszQ29VVEhPZ1ZXeElKemUxaktMaW1OOG5DUjZ0akhQa3p1ZGxFZTltNGVtdFJ6RzI3aFM2ZVRNa284dHhTSHpQX1JadVUzX2hZcml4eVdHVGpXWDdUUlBqeVp1NEdEbGM?oc=5",
+     "title": "Standard Chartered Singapore's online and mobile banking services being progressively restored after disruption"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Palestinian Question Remains At Heart Of West Asia Instability - UN Chief",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LVU9GZDlYbDJ0MzhxMWlYVFdVelpCUXdWcmdDWmhkaFpRT3AtU090d3pJd2d3QkZXajF2T2stamNOMURnV0lPOTdXMkJYMFpZQy1DNGhoVTlZR3BJN21RZWg1c3c?oc=5",
+     "title": "Palestinian Question Remains At Heart Of West Asia Instability - UN Chief"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3JORFNNS1RMbUlLZVZSaWVKY1VVODg1WThKbkg4Q2hHQmV5OVNoLW1YSnp4WHU3YlhVNm9ySHdObl9UN3FWSk1OQ29VTnlaLXpCLVRSa3ltZ0FpcmV0ZHBqRnBOUldLVnVJUzkwM0pBN1ZiSHBRNmJwYnJFRDhUdkswOFlfYW02NHZRLU9KdjlJcGpkQlFXR09OdWJNckhHYi1wWFllNGN6WE1XYmc?oc=5",
+     "title": "Isu Palestin kekal punca utama ketidakstabilan di Asia Barat - Guterres"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU82T3BWVXhHNUpUaGNKNEdjV21GV2NuYWU3WlRET1pvZ1hiRnFra0hiakw2NXF4LU1fQkdaLVBmX01Oal9sTDVjcFg3dFI4d0tfZnViVUE4S00tcjNJaWNiQll0TTlCWnRlVXdVZ2RUMVVraHZoaVd1aGVBOG8tU3oyZV9MSFFRUkpLX1JtSGlGVWVy0gGaAUFVX3lxTE9EbmFBRWpFQUM5Q2lXSktBNTBwWHZ5MlpjT0YtNUE5UTFJc1ZhQmRPbUVWR2tTNlU1OU11cEU5bXlqdDFlYUpZRk9FZERVRkVMQkZoT2V5eThrLVBHVHIzaXdSZVVLbHkzN1hfSE1wR1pIa1RNM2RzbnZMWjN1MzQ4ck4waDdPcmdJSTNkeDFNcDlOVXY0VDlMT0E?oc=5",
+     "title": "How Google Maps is failing Palestinians"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "US military executes Fort Hood attacker by firing squad",
    "summary": "",
    "scope": "world",
    "category": "要闻",
@@ -386,224 +277,66 @@
    "work": false,
    "links": [
     {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUJxQXJRQW9vdUVpUl8yLWNnMTV5UEdNZmVZYkhHNEdibDQtZHFlQnRiUDlWdHpmRVVvaGN3b2NVSHRXVHdFUXR3NzhJOTF5UlczSWU4RzNJWFVQTnNqMG5zV2hMcmRKa1BLNmpzSmdCc3dEY19QaGgwUmRsT0wyV0lPTXVLRkNvOFhxZFJUVTFkbmNra2drT3NB0gGfAUFVX3lxTE1rQmNNUmtNMi1ZeWtGYXczQmNVLUNGMDFNaE55TWNzOGxRVEMxMEV5bUp0ODJCLW5DVnBpYzZmemFNYTRIWUZfNXdtS3FBV0RhR0taWmxkY3pIR3pLcWRhTjRwTnJYcEMwNWNnY3BqOUJwQ0hDaFBpajBKRjREU0pxLWlvMkstNUtmR2RrRnR1c0NfZ2xHdUo4RUlPYjg0dw?oc=5",
-     "title": "China tunnel fire kills 26 trapped in vehicles"
-    },
-    {
      "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DNEswdFJVcjlOaW55eUFDSEFCdVdpUmdPQWVZOVJIZ0paRUxaajF6UVJUQnR6UWlnQ1NmdFNFSnhkazIzUVJZRTRVUzUzOWV1aHBQc0kySU11OG8?oc=5",
-     "title": "Highway tunnel fire in China kills 26, state media reports"
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWndMc0F4WW9oN0s2ZUZkam1QUmRId2JXM2RtSHJBVkg5dVpMeUo5NVd0NzE3alBRbzVBUDVfaW5iZE05MVNoMHJTSk5vbDdxTWlzUjRlTVVsOXc?oc=5",
+     "title": "US military executes Fort Hood attacker by firing squad"
     },
     {
      "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
-     "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports"
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+     "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
+     "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
-     "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0UzQU02ZHpvNW52VnpvbUpnTWlyOXV6S3NKYTFEc01jVGtCZ3NzQU1oSlp5eHdsRVRuclVTRVJranQ2NXN1Yy1VejA4Y3JObTRFazRNR2tuYlJ5a3A2WHFibFZfeFI3QjdxamVhTzhiTy1oaHFKdk1uQnJGUkJBc1BYZm00US00OHd0SV96U0JmTF80TFlQamE4Z24tZ9IBowFBVV95cUxNVWlzU0xJV3hIT2JRX1AzNkhLa0wyR0VSOWhxeEVOLWl0OWxTOXpCdVhndXhlcGhLUEhud3BQWUNvM005OXR6RmpmTWdkZ1dZVnhlRWpYbm5FbnlhT1pQbHh0dEVad2szazlRM2FQLWhyZ0xXci1HQllubTJBWE84bDJVWEtid0l5R0U0WFo1NDl0X1hrUnJRTFpZWUdOdzhmaEFn?oc=5",
+     "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad"
     },
     {
      "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaVpvYTRJdHQzV1dKYkhENjBnM3BXYUE4aWxubXI4ckFEVnpwRUJBUGl1ZHZlNjZKSU84ZzNjd01DczU1by1XQWhIQ0o5dER1RzkxdWZOWmphVUFpc0VkNkJfSkxPWWhuYlNEbnhMcEFOMjRZc3NwbUM2VjF6UDFZbHRMLXZ5UXFRczhGNQ?oc=5",
-     "title": "China tunnel fire kills 26, world's deadliest in years"
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVBjanZDaDNOTEQ4MFA4d1ZxX0FNcXNjMG5EZDI2dXNzSnlHVHZnVEo5R3o3SmhxY0p4OFZjajNrR3Uwb0hhZFgySHlvTXRpQ2hPNHdpMTJseHNHRV9ERDdiUUQ0NmJKckVVVDZVMG12bWpLekYwM1pvcGtJSGhLQjBTT1dBR1E?oc=5",
+     "title": "US Army firing squad executes convicted military base shooter"
     },
     {
      "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEVyWXRUakU1TWczN2FyMW9kNmxFMGdadWtfZnEtTzlwanh6TnNoRDByYUlrSDBPTW5mX2JRTElkUFRXTDQwSk9QQ3hKazFZZ1RLQmZGMElvb1M3Nnl2czdvVmhqLVV3LU55N1NHNVhydWlpX2NNNkFuQ1R0ZzdxT0J0UXBJRHdIamJJQ0Z1ZTJXb3hZSHRkdmtNSVJPdjhYN0FrNWk2TE1iSWVZanZNMnNYaE9MbzVhTHc?oc=5",
-     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel"
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWMyWWFxR09OUEZ3OG5nQkhVTDRBeTlrcVJBcFQxUVFSMVJERkgwVjhfRDFCdmoyWS0tUWFSbHVpWE91YmpKd0tOUUthWkxZQVpRYzdtNHN1N2dfaEtiM2djMi1fQnRVVEhhRjNyUEhiX3RraktqQTBieGFWRzRqUzFKakR6SmhwSDZQSW8zWFJyZw?oc=5",
+     "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan"
     },
     {
      "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFNTSzRKaDNNalY5cThadDZocl9pejR6NmhzaHZxcGhqZ0Vtb0pWUFQ0N0RtVVhMalVjTS02UVVJUVFOWVhkd3dycXVXcTFSRkk0X3RrMmlyRU4yQ2FBRVJ4VDMycDd4RFRoTi1USnhTT08zbFoyQ3NGa3FpTi1HUTY3OXFYR2wzOXZIcnRNalhIZ9IBkgFBVV95cUxPZHJzNVFhd2ViZ2ZTZVdGcHhGeVc0cDd5aE1MUVRaR0QwalFvdGtPZ3NLOUxzVE52czJxd1RBaDFVMW5PZ3pTcVZzbkVhei1MR0ppbG5faVl6RFdsMXZrUktvMVNNT1BLa3JYUXFwR2pOMVpaT296T29qbGZYZUxPQXlxMm1iR1owS2ZaYk1fTFMyUQ?oc=5",
-     "title": "China: Dozens killed as truck catches fire inside tunnel"
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3BYdE1rSkFUdzJyeHRHRXlFUDducEJyTzBIR190VDNEX2tVY1B3OE1EYTBsX1RzNGkyY0tKZ2hZSkJJaHBta3lxRlpGZEpmcUpKa21WU1NfTWFKUk9oNUE1am0zTWpvdWRDdHBiLTFKSU5RVzVacW1tQmlVdDREN1RKOUZWWHFhdjQ2RG8teDbSAZABQVVfeXFMTVllQ216UFVBMzFOVFNqTk5ON1QxX056ZXVSSGtQanI1Wmo3cUJvTTdMaHFJT2h1dmluLWxURmhNU19HeTNiaWhCUGx1NXZmU1Q5eDJGX1oxNkQwajBIWE5DeGtWRWE1cTNNU2hObzFBWURWS2xPN0h2TTBUVjR3OHhmTDlibHYydXJaS3NNQnlC?oc=5",
+     "title": "US military executes 2009 Fort Hood shooter by firing squad"
     }
    ],
    "new": true
   },
   {
-   "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary",
+   "title": "Three foreigners among eight workers killed in terrorist attack on Pakistan mine",
    "summary": "",
    "scope": "world",
    "category": "要闻",
-   "importance": 6,
-   "owners": 6,
+   "importance": 4,
+   "owners": 4,
    "work": false,
    "links": [
     {
-     "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzE5VHBzNmNqNEhjZG94bzZWTXc5UEsteVd3UkMxZUtFbEk5V1FJcHZiSVJQVVgzN0FJUmhhSTFCdGRVMkRGRVZSVnlyblBNS1ZjdEhDUFhRWTFSbmlKU0dwbWRjYWZweFNTWHdhWmI2MGNHR0ZLVWxWV2dWMGlOemcxaDByQWVoeU1QbWdSVjRwSEk2VDZvdnh6Q2pta0RaRGNJQi1lR2J1YU5hUmsxYV83VUJ5Z9IBuwFBVV95cUxPc1JsckNhMUNXS3J0eGJuVFlRSDZLV3ItWGtCT3puaTh2cGZkb1FnTHJPbnNtc1dUeVkwZDBZSTg5TTEweDg0RDUtWndiQVdsemFLT3hLaFVWUVlBMlF6Z0hUb3lzRDJFVFhrczlFeU01WDUydjgzVndTX3hDQ09nR3UyZi16Z21pTkdiaHRXcWowV2t2V1prcjVQMEFCQ3oxNWtZZUlZeDVrUzZOVkYzemo2SldGbFBEaVQw?oc=5",
-     "title": "Trump names UN ambassador Mike Waltz as White House Press Secretary"
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkVTWEJLS1N6WmNCVUZVZ001NFZMYWU1Y2ZZdzRuNjJwRDREUm55MzlyVjRPeGJ1TWhGUHNNY1psUHFBWkMtT1dqbS0wY2V5SjJmRS10bG9DVVUtSlNwTHA4VjJTbHpsdjltQmo1UDg0aTZVVzVaV2RoYllkVG5ldUtTQkRxWjRuWFVkWnZHYXBDdnpfLVhNR0IyZEFnNnllYWJZTFFSclM5VnZ6QUpWOFlOZERzSlJVVkVtVmFEV09JX1BrN0htdlpxWlVSWU1GamxkT082MlQ1RzQ?oc=5",
+     "title": "Three foreigners among eight workers killed in terrorist attack on Pakistan mine"
     },
     {
      "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DVUg1eHNGbVJ3ZlRGNXZxckhwaVk5dU94eXBwYU1mWGFwdDc3WUJwaDV4Zm1JWVlkMzFPLVE1N01mNm9SV0VsVkJuNUVsdmg5X1BzYTczekV2Sk0?oc=5",
-     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
-     "title": "Trump appoints Michael Waltz as White House press secretary"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5",
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFhVQzBWeElGblotUTdZYmc4RC0tWHhZck4wY3U1dGNEZzJwUGpHcU1uNE1HY0lRZ2xMX3FDUEZ5dnlPRmhYVi02TW1lOFl2VzJZWVJJTUprdDMyNnFEV1RYODZSLUkzY09UbnI2QWU2aXRreEhncTNIbDVCeEljR0hla0lTQVRTbjA2LVU3WUprTnVsQmIwc25KYUNoQ3RscmFud2lndFExTUZu0gGyAUFVX3lxTE4zenBZd3VHQmwxSzhOUFVUQkg0dGZ6aHZlb25DTTdrekhHSTFIQWt0S2otOVFQX3Bwb3R6RzNHUDVLRWc4WlBzUGNzZmp6SWowUnJhUm5JSHowQ2MxbUxzTTZpX29IZE9sYzdIZlRVTFJhOTZzbUJTRmNBbVNYbHZuRDRMQkx1NmF5czlVdDFjWjNfNUdPajRRYzU0RTUzYUtXUUloSnMzLUstbW9zRmJLR3c?oc=5",
-     "title": "Trump names UN envoy Mike Waltz as White House press secretary"
-    },
-    {
-     "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjkwWlJzSEI4S2l3V25HRHpJbXFkZVcyYmRua2JJekVFV3F6ZlZYMlRWNVJrdFdaUXcyZXV4dGxMS2tvZk96TGpaSkFKWVRsa0k1eWlfeUtkZWNRX0VXaU5YaFFSVGU1T2dDemlIQV9uUlk2akVIUW02UUllVG5NcjNQeUl6cHRYb3NPa0piWjZGazA0OU90YU1n0gGaAUFVX3lxTE5CUEJPVTZJeXRLWkhQZHhVWU52R1BCY01QcTJJLWdjdGNxbjg2Z21DRl9oSUNZZEJGbHVFSTltZ0tRUTRMVTdtMDh6YjdVajVlSkM4SllNaTVzb2xWYjFDRE9iV3JEWDVRQldmdlA4MnNzS2lqbHJlMFZKTEliRTB6ckc1MnNEMThhZzM5cHF5SDdRUWdWVDN6YWc?oc=5",
-     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Key takeaways from Jensen Huang’s 11-hour hearing transcript",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vQ3p1dlZYaDZ3U1dHQlR2TzhoMk9HMGpKWmhiRlBkWVNMT011ZGlIdGVJYkcxcFNYSGF2c2JIZkt0b2hHQTZ6dlFhYzBGcG90?oc=5",
-     "title": "Key takeaways from Jensen Huang’s 11-hour hearing transcript"
-    },
-    {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBheDRfSGtXWTRYM3RYZlJTcHNCZ1Y1RHFmZmgybXJoSE1fYVRhQm5KeXotTGx4Y3gyQmNtV2t5eU44TGFUM1VxR2JscmVBdzNYeEZzY1liSnUxajQ?oc=5",
-     "title": "Jensen Huang said 'I do not recall' 138 times in closed-door testimony"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlY4cDloNEtnc2Y2WElGbnhndDhCSHlOZV9Gb3dSRU50SjFUcG1LdGdRdWJFSVVKemNzMThyRU1qcmcwZGJqM3dfOVJLRjJmWWZreGNuaUpJa3F0LXhkc0lwOHhldjNfUmtyY2Z6Ynk1TUh3YlRfbFBpTjJHOGNqRmZHSFpZMEtEMkh4MkpNNEJEYnFocTJGWkdB?oc=5",
-     "title": "Takeaways from Nvidia CEO Huang's US House testimony"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB?oc=5",
-     "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnc4UTJmNnhzeUt2UUJPVllKSFZGYzFadXlQOS16N2J1Z29qOXlIOWtpNVZzWlFrQXNpNm9BOUFGTHBDOFhTOE16UHk3MWNienF0a1F2OHZ4NGdSUlZDcV9YNWZUY1ZoaWhHdDk1MHhOSmxoWG9fX29iQ3JsaHdzdnZhaXpLbG1qeWZQY0g2aE5zYkRMcVNfWjRQREQ4RFcySzdHdGFqYTB1MFE?oc=5",
-     "title": "Jensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Wall Street slips on Nvidia filing delay",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwdGxSSTc1SkVvLXA5Mk9ickczeUVWQUN0RUdsSDdnd1FMLWE2ZF9CcGtZRmV1b0VZMktSOWlQbE5SSm9JZFoxZE1ZRFQwWU5U?oc=5",
-     "title": "Wall Street slips on Nvidia filing delay"
-    },
-    {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5",
-     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
-     "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
-     "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWpjSlJnQjZFajJqM3gzOHdGekR0WUEtdlFEbV9vd3lydFhrTTFfNmp1c1pELTVDazZBYWVQV2NSZU5HdXVzQTEzZ29sT2kxbzN2YUlXMkpDNVZjT1NUNTdJWU5RYU5NNjV1bHZBeGdPR0xSU09rU3p5aXZjWXBCeUk3Rm5KaXUyMEE?oc=5",
-     "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
-     "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZJQ1NvQTdYUWdoZklxVXJaTUhpWkM1RDlOZ25rUlNQTzFCdjdMOGxETDVDN2o1bUV6aGtTcHpUZmZXTUJ6WHRScDFUVnhjZnFjelpJSTFDUnktMlZ0a1RuWGpYTDBrZmI2Y0xFcVUxZ0FHX29jV19sS0V2dy1pSVdqc0NDU3NwZ2F5VV9jYnZkN0N0MjFJY3FoUFdHbV9o?oc=5",
-     "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0NldldPRmNoYjdHRUs5TS1GS0ZkQU84Q2NwRlNXdGNWeFFGMDY3V0hXNVVzN0p1MHpmek5penFRR01vZVp6bFdyejhHdDY4bTNNWGxiWVNwMVY1Y21QUE5xX250VldWZk02NlhnQnNnOHdnMlNWWXhrLTNNZFE3cVNnbVFfU3FsWmc?oc=5",
-     "title": "Nvidia admits control failures as Trump defends Jensen Huang"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTZzNkoyWUpJLVZEbnp5S0xkWm9yUnV3MHdnc0JHLTZTekFTamxxbnJFelpCUFl3eWs4NXlfeEMwME9XYkpnanc5SHZCOW1GUnhqQlJDYUxqaE81c3ptYkhDQm4zWDZuMk11VG1QZzFNZk96emNMc1c2UzJNQ2FMMldB?oc=5",
-     "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 5,
-   "owners": 5,
-   "work": false,
-   "links": [
-    {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
-     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
-     "title": "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died"
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40SEVoTFZadGRPaHhjVHVaOW84YkU3QjZDTDJtbU51RkVpTjZ4VzExaXg0eE9hRi1VZWRzT2kxZk1EYUcxV0M1QVZzUnIyeld3VElqSXVCZnI?oc=5",
+     "title": "Watch: What we know about attack on Pakistan mine"
     },
     {
      "source": "Al Jazeera",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSlFxc29nc3p6YzhyNGMzVGVyZGhCQkVERXdUdjlKX1Rrbl9XTmpPd3VPZjdxWEdlb2RTUzhMMEdFOHc2X2NYdm9ScENaWkNSdnVCYjl4ajFjRVZ6aDlJcER6MzJaSVprbXhNcjhzNG1HREpIaVNxbkdia010Q0RHbGFMZkNfUl9hamZxZkFLMzdtVnpySV9WRnV5VV9HWVlWbE1ZLUJLTmFyaW9HVEHSAbMBQVVfeXFMTUt4cWtWYnZJZ0ZOMTliOGZVTU9uQ1g1eUk3YTY2V0FvX1RkbkVab0djVTlZWTBxLXhJYWlMMXNqUHZzWC1laFIzMWlIcElIVG5GN3BZUnR4a01uRGFydjlYM0hpQWdqSjlla0hiME84TUdPZ2lzY2dZa2gtdDVCVUQ1YUNvcXVUWTZwUjdjbXRDaWVzbEtaQ1Etd3pjRXZtRk1IZWlqdFVzZERTLUF0QS1xRXM?oc=5",
-     "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVl9FRTl1ZGNVbmUybGNDQ0x2V2JDMHJESWxmRUpXeUQwN05nRWNrVEp1ai1uRzczMjV4VHpseTJMRkRRbFBodGlhczA2T1FzOHpfOXYzVFVNSHk3NlZpX0ZNSDd5UDlMeWNxY3ZCSmN4dGpWcVR1ZDRfdmVXa25DMWp4d0NWTm1rNGFFZDVoNDBIcGpFUmZTajduR1BaUGhlbTB4V0VZMmtta3VrUDE1Nnpkcjd5T0hRUTBsQVMtT2s2UDF6SmFaQVgtQ2s4QQ?oc=5",
-     "title": "At least two Australians among miners taken hostage in Pakistan"
+     "title": "Eight killed including three foreigners: Can Pakistan protect its mines?"
     },
     {
      "source": "DW",
@@ -614,7 +347,7 @@
    "new": true
   },
   {
-   "title": "New Straits Times (NST Online) | Malaysia News & World Updates",
+   "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
    "summary": "",
    "scope": "world",
    "category": "要闻",
@@ -623,88 +356,213 @@
    "work": false,
    "links": [
     {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlltTllUdWQ3OWk2VU1IaTN3Q0V3MmphQ05MdWJqWG5YNUViMVBBSTNDcVRpMHcyYTJfcEoyeG9GSW9lOW4xMERoZG1Uc2hpdGxoMFllbW5ucU1aeG5qeGl3bEU2VzVwX3Ntdmo2SHpSZklUQ1FzOGZpNFU2UjVXUDFCNU0tYjZlaTBXeWtoQk1NWklNT3lEalduV1JrRWl3M3JhWmVYbm5BaURQY1V3cE12UXJ4S19sMGFNTGZ5TmEzbl9rNzRWbw?oc=5",
+     "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSGVaOVdMQ1JabnRLU2xWUmNUWnprb0ZXV1E5XzBsSjktTHgxZ0MxRjhFZEpPUTl3QklUS25rNXhFMXF1MjZLNldUMTF0cXpzRGtKMjNRTlhWVlE?oc=5",
+     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+     "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+     "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Man United supporters protest at Carrington ahead of Coventry game",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
      "source": "New Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hUmpGZXlyY0NPd0IzSFFnNENjY2NEX3hxQnVVeDNwZ2dpSDVtQVF1ZlpxQTBDOFNZQnk5eDJVSC1tSG8zWG5qUVJiMWpjUU8xbnVqR2ZmMTFxR19aVHVZZi1XQjJLdw?oc=5",
-     "title": "New Straits Times (NST Online) | Malaysia News & World Updates"
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVZ0SFRMdDIyUEkwVWZOSkJrNDkzMktpVHpPWk1rYW1OY0JaMDlrMnVTdFkwNk5jcUlUSFlfUnhybE81UXMxU2tUSUVmcTBFdGRoeHJuQ0JQUjVCdjYwNkRHUElheGdfalhsRVhlWnVvVDlsWHY1bHE1U0IyQTUtQ0FBREswUElvOUxHYi02dTlkcEpyV3ZHVDdGdWhXbWlyNUZaMktYbXlKUm0wVjI2RTNsS1dJZ0xpX1Nyd3NQcjFuZkRwNGVaQtIBuwFBVV95cUxNVE9qckxiQXNhdzJQRVFwb3RsNC13SG1PNzlrbjUtVGFZSVFQU3BpaklwUXlSQXlRUGdid3ZsU2FKT0NBWkRaRUcyWGxXTElVUm0wbjFfRmhpWVNoTElwLUlrcTkxYldKLVZTanJvR3FEamFwZXB6UUxRUWFiYTdwQ2FBU0w3MmtVSm5rdUMzdXlaYTliNUp4UjhyeUJCQk94Q0Itc29PTndSUWRnNGMyN1dlUjBnNFRCbHVB?oc=5",
+     "title": "Man United supporters protest at Carrington ahead of Coventry game"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR09vWjVZWlVpd3lYY0ZyTHVzVllST25iUDdVRi1FblY1eHY0UnZ6Yms4dHpwSGFZSURPTmJ3a0J5TThSbzNIb2JadHFNbThadl9UZFBsaGhEcjhHNFNHMUVSWGhlMFRybXhhc2NmOW1Yc01CWnFaN1pSbjQwNkgxWDdIazFUUjhmdHYzRDlVa3NsVW5SYlJxRWhFWHF1OXFFU2JUOWdVTzVEaGRHbFNpb0VpdTdhUVRyMjZTeTVwVm8xblpsYWYyRHR3?oc=5",
+     "title": "Man Utd v Coventry delayed after protesters stop United team bus at training ground"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUFGNjFMQ3JCeHVER3VZbU9SMGZYbnZ3Z2sxdWZCM2trLXBoQ05NM2hOMTY2Q2RKYzdZWk04eGk5b0hkc3c3aTA1cFQ0cjdQZUttZ0N0bjNwUXhrUGtTYzQyOGswSDQ5ZGlDU3EwMzFwWVdUN2luSm1zbWozNzRkLTFqeXphdXJMWm1DdFp1LUUzSUpFX1V0ZEhFX3FtSUxYWDZIVHV3?oc=5",
+     "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
+     "title": "Hamas military chief killed in overnight Gaza strike, says IDF"
     },
     {
      "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFppRGEydFpESHNSTnAxcHFtcndsUzBDX3NUbEZiMmNFanpORjZ2RnJrLWhyZU9qUXpadUN4T2s1bGRPYXdVVXhvYzZHTFczMEE1bnp5cDgxUlFtbENnTXZjRkFTWDBpakg0eFF4YXdXNG1jVDFMakZmVG9fR2VqVVhldDlxel9YZFM0b3l6T0dueE1YbjNKSQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
+     "title": "Israeli strike kills Hamas’ military chief in Gaza"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRFdZcnFlWmFVOC05ZGFOeW1YV2pCRzJiZS15eV9WbDhYMjF3c3hoR2NfV2o2aHQ1cjRYcExaalVfQTE5SUFIRkU4ZDI1WFpYU21Dalc3VVNQUU4zQ2NkcU9rZ2x2Ulh5NlB5dFF2QjZCVjJ1TVU0VUJpUWVsT1JQQXJRa3o3OHg2SjlEZ2JoWUNvd1l6dm5kbkVYY0ZjYnZmUUlaSVEtWjfSAa4BQVVfeXFMUHc0MGRlclpaeVR4MDM0M25RdV9GU0tBMHdSaXUyc0E4cGpsaXBZQ0pWRkRBcVlGQ0pFZ2hid1VDbkNva0dKM0RvZE9ZWVlPR040T1BST0t6M18yMFVtNm1ocHhBQVl0aW8tcjRxa0p3QkJuSzFnQ2lfV1FGREl2eGtDQjRGcS1zOVd0VlN2Ti1CWS1CaldzLUlMUmtDOXROZzk5SWt0d1hGMnRKTkdn?oc=5",
+     "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FXzB0UC1ONGhxX2hVTDlmajJycmpIeUd4a092eE54RklDZjg1clpTNlNvSlMxd3pZOExNU09tLU5EVzJTcnI5T2VhRFRZOXRhRGRPcHF2UXJQREE?oc=5",
+     "title": "Surfer dies in shark attack in eastern Australia"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzBIcnlQc19jNUFPU2owNk9QdWZveVZSZGlYXzNoZkdmYlNzWFdLd0hGUjR2MW1xc3MzNTlURWpoOXBXcHBVTHpOVHMtY3FsX2xsdHc3TGxZQmF5cVl5QTE3Q3kwN3lHVk5TZDB1UVhQN2IzWGR3VzBLTkR2dFpIWjVac0ZLQjFpc04zUGhtN0dzUk15VVJCb0pZOGJkclRNRWhMaHc3RklDVXc1MHJBS2o3RlpkM0d3cWc?oc=5",
+     "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR00ydFhhUnZyNnktUGRCZWo1bEtlYXhRWmYzMnZBaDBQaTNVV3VJYzNxZ2J3MUk3b3BaVEpBTFFiT2ZVX2gzQkxfVHJ1OXQybklHVTQ4UVZyS3Z4UFBGM1Q0UTBTcDJUYVpHbndJM2FJY1ZtdWdNcHJGSk5nSjFPbGhPS2JoRUJiRFZoVHo1akhnbURqNUl4a3pB0gGaAUFVX3lxTE1zRnFTSmtPUTFRbDdmcGcyMjVjMklpbXF3Y1FjNGk0UVlhVk9keEJ1MW9wUkZlRV9MaTZ2ZE1meUdrUU9jb1JSOFM0aTVuVkxVa2pBWWtxMU01M0RmTUtjT3lVZXVOaXVWb0hhRjhERWgxalF1Tk1OWmRGRE9JaWtFOW9jZUUtbW4wSWFSc29GMjIweF92U016REE?oc=5",
+     "title": "Human remains found after shark attack on surfer in Australia"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnX2E0ekliNEtHY1ZXVW5XZWZBLU1lSUpCMTIzTGVsMFJNQnVWSjBveERrWlozbHg5NlF5OGJOME9LWkhSOXRQZzVET3g2U01PNVFNSXRmTzZFZzQ?oc=5",
+     "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUI0bGs1czhVRjRNMm5fRXBKczFjV1QzN05ENC1XTkRIM1g2NktHZk1GRDdFbDYtaVEyZkFRSWUzQ0tlU1cxbUhIZ05Md3AtMXJZbzFtQnIyOE5qZWF3OGMyRGtWYU5WRk1FYlZzRFhxYUk2VkFtaXY0aWtKQ1dXbkt4RjFWTEcxOUg5NnBlVk5iYWxzSUFnNnR3NExFZDc5aHlxOS0xX3Rha0ZIU3lSTTFRbHkybU9nTEZLb0tjcXFsZk5tYkE?oc=5",
+     "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdVNETGpIZ3dLZjlnNDB0eDE1R3ZKTWNQYUJ5cFZ3eDZNN3dyNGlvaXhhNTVTNVlaM0I5akk2cFRhampFdXE1bE5MVWVjamhsS0JHOTY2NHgzejZkdXBqSTB4dmJFV0J6bVpYTWIxYjZMUS02ZUtMbUJrbFRKYlZkY1E3eGdmeUVRWDlfZ3hkWjIyOUZjYmhxdzg5cXB5dWlBNzE5ako0Z3hxMHJFb2t3OC1mcDZNV2c?oc=5",
+     "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+     "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xRWWVXVmdLTHRCblhXRWFXVnlaR2FCcUVuVTFyNVJOWnVnZG0yZ3JZOFJBQURYY3R5ZHF3ZDlJX3JObFQ3RWhUNnVHci1FcnRsMmg0bTY0amlLWFphbkRKZDRiZUJ0cDhXQjhzY245ZURGR1MzdG14cnFBUHFtUEhYMGRyamczSFpYSF8wcDdnMU5laHdCS3ZqckJCVmNGbFMyd3JKbFZzQ0HSAbABQVVfeXFMTVV1RWNZOXFzNm5EcGFvZ1pVa2lqMXNaY2laZFRtYjFlOFFZcDNxSkpVNmQwNFUzUDRQa1lNdVNHZk11WC1HVTRyYkhfOWZyaTh3c0lvazk1T3hNYTJTUjJ1ODY4eVYtX2tuQ1JiMHpTZ0txYkl1Rk5Lek1USjRPbkV0QWRRRFBiOTcyY1pZQjV4d29KMWhjSzhrMHdPV2RsNW9JelZYZGszVnF2OXQtb04?oc=5",
+     "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdLWTlqdzZfam5uVlRLVVJuWGFFQ0ZXcTZqdnBvNnNtTnhQQmlFZzY2RWZ4WmRXQ2RzTlJOdkJyMWNBSUhodF9od0RwckdMUnA2VnprTk8tQkZqREpWY2R0RW1oT3BhNmdILVRHbXExVGVfbi1DYU0tVi1YRjU2d0ptVDlqWEXSAYcBQVVfeXFMT1cxWXp4STJwZFkxb3lqRHVINGlKdXBRSHpzcG1zOTdMRFlDRUNaUTkzdG1Tc0syTXRObl9fZ3BCNlNTejZPYzRQNHpKQ3EzajJSZEZ1ZWV5TkNlNDJoanFsSzY1ZFNLa3FRbDNQcXpVZ0RGc1k2VFlIbmg3OWR6S1ZwemswejJv?oc=5",
+     "title": "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks'"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "600026.shh - | Stock Price & Latest News",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMkdVWmNESm1LanZXTnBmTDJjUzRXUEd3ZUV3ZFM0LU9KSlM1RDFoMldlNmZiM1A0bGhFZnUtaVl1OHNRdlo3eVgtNEJQb09FZVJ6NzFEZGNSQkR3WWFidnRmb1ZyNTdoSWQyMFhTaWkwMlg4Q0EtQ3BUV3ZUdzFBeUpPWGgyQ1hRdVE?oc=5",
+     "title": "600026.shh - | Stock Price & Latest News"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkdqUWM4QTltWnBnTGpQM051QjM4ZnVHc1NyOHFSa2xlX1BTX1JqZ0FhTFY5SXZNTE0wZE1zVXJZWnVVSWs5OXQ4RGdpRElKWmdET2pOQjJZRVZ2RTJ0RW11M2dRS3BJVEFnOUk2cTctbGJMd3JyVTBmSl9nbnMybHNlTEZ6QWRfcXJEVkROYUJYNHA0SHNxdA?oc=5",
      "title": "- AP News"
     },
     {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2dnE1b2gxalA4VHVubkVKRWE2WjNMZzdUV0JMeHIyTl9WQUd2RVBuS2pRQVZ1dk9DbUhpbV80Mk54Wjl1dXg4QXBFTHVzRTd5QUxGZzJ4X3dfdDBxNmRQZWdPUmRzMDk3N0NJOE1B?oc=5",
-     "title": "artificial intelligence latest news & coverage"
-    },
-    {
      "source": "大马交易所",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaWFmMHZETkhWd3plMmU3YjgwUzJGaFdvalBwNFN4dVJsczFpRG9BOFpwNzlDTFFDdF9BMDMxcFNLRkNnRWVDV3BRdGtaeW4tRFh4NG1lNTNTaER4dGdfWUFmQ0lMZlJqUVkxT2dn?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IUDdPQkF3X01tN2hzNWhCQ2VFcjFpRDRZTml0OVRYaTFLa3NFTU9RX2JtV1plVFpraEl5aG83Nk9vSHFtMTExejB2ME5UX0hwdElGX3c1QlZJRFFveWxzNWtoS0RHbW5VMzUySHln?oc=5",
      "title": "News"
     }
    ],
    "new": true
   },
   {
-   "title": "Outgoing ECB president Lagarde offered role of World Economic Forum chair",
+   "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters",
    "summary": "",
    "scope": "world",
    "category": "要闻",
-   "importance": 4,
-   "owners": 4,
+   "importance": 3,
+   "owners": 3,
    "work": false,
    "links": [
     {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Na2QtTFRKcTZSZUpyU0FVS2dTU2c5NU56R3lpdWtaZEZFc2laQW15dldXb3lqOU1QMTRRQnlHMl9Hd2w5WjJHaml0N3hLWmlF?oc=5",
-     "title": "Outgoing ECB president Lagarde offered role of World Economic Forum chair"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjFpSzNxYy1SVGR0MVREZEl4aUlrZzJWMnpyMVNmbTNWMEVuc1lHamVtcmJEdWtuRmp5UndnOGtsMmV1bjk0RFUtVFJrU19vZDAxcUdaOEg2SHdHaVBJZWVoQ1FmTGhSbU9lX3dtZ1VDdG5aTGpiWWxPZUloSzNuRV9SV0twSDd5OVdCZE1kUWhnRTBWbDBZa1hyb2xaUUVYZEN2d25hNk5ENUJHMVYw0gG0AUFVX3lxTE5sNEUySWNoT3pvbWFqd3ZKcEs3aU1WZlB6ZXJ1VnAtUEdBQUI5UFVDOWtkWlZ6QzhnODZnUVhtZ2Rkc0pzSkhkc3RrdldDbDZnUnlzSm4wUEZCdVl0VjVsbEoyRUlhYUE0VUtud2ZoMUUzWnRmQVJ6UTVSeGg4a20wUnB0VXljb3RIREJ0TjhwSUlHa0ZxNGp0QV8xYmZSSzBOMTJZZlJ2a09MY1Y4dU8tMVZiVg?oc=5",
-     "title": "Outgoing ECB President Lagarde picked to head World Economic Forum"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5",
+     "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters"
     },
     {
      "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWxJQTVRbEdxM0lwVDhrdDBXVkdzQzBJSDJWTGFhRzhrQ0JabHllRkFpNVh0RWNPc0VJajJJRUVkVHJRZXpCd0JVRmxXdko4MXNoejJTRVByeWotV0tCeXNGcVk3WkRHQi11Z3JhY0lWT0JuNnhyWTNmTm91bW1rM1NIampXaVhxeGRxUA?oc=5",
-     "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year"
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVEIzUlFEMmtwa0o5NzlwOUQ2NXJ5dDFXX3NFZG9LN2FnbGlVWk9JTjB6QWIzT1lsUWs3anRTbC1FTGdXM3VEbmhNbkp2LVNPMXZwZUlIOTZjc3RKSGlvNjVBLVYwZzV4bjdmUUJfekV1SjU5QndoYzdCdGZlRjM4cw?oc=5",
+     "title": "Hezbollah chief vows more protests against Lebanese government"
     },
     {
      "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1pEWk1zSlM2bnYwbE12ekZxSWRhWlJUODM0bGJyamU1TEhIc2dJTWVGRUJZeWZnc1FUMVZrU1lvYXRkdWJrZ25mWmZYclk1RE9OS3hXd0EteWplSnJFYmYwQkpfZjhIRERSUEtOQU93Z2lNWjBSNzJwSVJMSUo3TlBLMExJbEgtam51TmdHdlp5NEowR09oaVN3V2pFd09vcXVV0gGjAUFVX3lxTE8zME1fUEs2NGl0dnJhRlpXSGZTYlJDTUNiVkVNczgtOWF2Q1NFeVFiRXIzYlZQNHVBZ0JRQ0dBaWgzVTJfVGxyUXlXOHRpMmNWbVFFX1A1Y1EteUlWZDVLTVNLMHFsZHp6TDQ5Vi1wWnl5Q2pJR1loQTZWM25EaTFzZ05zZVBMbzg4NHVEcnQ0WkdfdmFtS1FHSmtmd3lCb3Voa1k?oc=5",
-     "title": "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "summary": "",
-   "scope": "world",
-   "category": "司法",
-   "importance": 4,
-   "owners": 4,
-   "work": false,
-   "links": [
-    {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BaVAxc1hqM095TWZIV21SU29oQjM1MVdfbHhjZEF2N0paVEU2Z1NCYWFMcmdxU3lrQ3dhN3RKQkVITzlFTm5XajNaclk1VDk3Q1daaFpHQnhMMVU?oc=5",
-     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-     "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
-     "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood"
-    },
-    {
-     "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajVCdmVjR25CS3h5STZGM0gzbVl2dEs3akR0eWoxcXRLT1p5U0lQM19Mb1FWNGxycl9TUXZEcU1RWTNTUm5sbUNhT1RncHBYSjZIZmxaX04zU0toT1pvd1FWdjZBNHVQMEZxX1FpcDNodmlURmVqdUhXRlg4eWs2UHcxcTFFcmhBcXJ3Ry1Ea3gxQ0RGeUNkOU1RclprNDVrNm5J0gGjAUFVX3lxTFBGMFdDTm9NSGVtYXk3YnU4SGZ1VHhXT0d5NjV4MUd1MTBPZ1FJSFR4c0tfRW8zZG5uY3JxbldlQ2dRS1d6ZmRodDQ5dndNaE5XOGlrcnVKdTdfSWd2UmhQRTBxcm5lZXhzQW0tWE5VUGhOenl4OXFEUkwzMUZmcVFGcE5iZWtFeWdaUTdFcXJGOUNKTGxNb3hJUlBwWnB2a0ctWk0?oc=5",
-     "title": "US military to execute Nidal Hasan by firing squad for 2009 Fort Hood massacre"
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRE5MeE9lWU9qR1VmdmhOU0QxNU03aHptR25nTVBHYWRDRXdYOS1hQXowQmF3cmxLSkhBTkRhLU9vdl91Y2l5SXFZSmtKMm1FeXdWLTRkMFVQOFhsMkd1RHBnbGduZnJRQzVsOW1IeEtZQk81WTVXQmpEQkNFYUxET0ZvR0VaUXRLTnpYV3Vac1FTa2pja0HSAZYBQVVfeXFMTmVWdnpQeVdCaU82M0xVa0tZWWVCaVNVcFRXV1VfRWo0RTFEbi1GX2RRZG1vY19LMFBxMVduVWt3eE9vNjNlU1pEemczNEJiY1RCcm5majJ1QmxSTG91T1BUVGc5dEZiMEswSm1sY0ZFTnAzNnVMNDNNUkphaktUNDFDZmdNRE05N3BVUGI0XzhUbklaNW5R?oc=5",
+     "title": "Hezbollah threatens Lebanon's government in clashes over disarmament push"
     }
    ],
    "new": true

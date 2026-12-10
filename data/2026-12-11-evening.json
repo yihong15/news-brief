@@ -1,0 +1,648 @@
+{
+ "name": "2026-12-11-evening",
+ "kind": "daily",
+ "slot": "evening",
+ "time": "2026-12-11T02:47:20.213804+08:00",
+ "items": [
+  {
+   "title": "Polis Indonesia tahan suspek utama kes dadah TUDM",
+   "summary": "",
+   "scope": "my",
+   "category": "社会",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU2ItTW5ZSDNLVjR5T0JZeVZQaVloZkdsbmZFcC1IdmNWQ3BaSnN4dy1QQVRfdHVjeGJpV0JIMlZUbERYdzB2Z2UtdHkxUDJVdGJkeXdSM29lWElqY2JncXNqV3J2enprQ3dISTlBV3YzRUUzOWF6VjhvZmtUTURpS1J0RUdhZFRxaFpmbkNBM3p2NzhZRG9wUFBtSURZYnpJMlAyRVJBd3JjUnZp0gGyAUFVX3lxTE10ZDYxbkFnWHhyOVJTTlJrT0JuTVdTVUh4YUEtd0NaZEdkSEdEaFYzeUprQjE3NnhKM3FlWTBFOWhZRkc5ODhTdHRyQmlSdGhPWWE0S2p6U3J2ZWotSW1JaGpmN19yeHk4Vy1GTlhFWVU3cURBbmJzZkxXcXZ1bEtZa2d3Smt6SjVpck1SUW9ERUtHYXhjdXlmVmFIeFdFQlRZa08yajlvaFFxeEIyWHZUclE?oc=5",
+     "title": "Polis Indonesia tahan suspek utama kes dadah TUDM"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0Z6V1RfTUU3Rlh3VEtmbWpncWQ0SUpXR0gwRzdHd2k1aXBRSlJHX3R4OXE2NktBeUI1U2xWM2dGdjU4b2g5RHlFRkxTbG1jcU9aUTdSTHJoMkJIal9Ld3hDUTFZdk9WbFFwZk9kOUh6MUYwSlBBUWFOaXlLRlVLNDNBQnJzRHNKbU53TG1SUDFOd3VBVXUwblgweEZsMlNpc0E?oc=5",
+     "title": "Devid Udin arrested in north Kalimantan"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2I5SW55YUcxZ0NSZmhYZ0ZRMVY5My1SRVFpREQ5ekdZZFBOYmFkNFdlVElHNDdrSHB1MU1Sd0FHVk5LSzIzQ25JVDBQVXVtYmsycHRqRGg4dHFCODUzbGtUWlBxMXRyMWU1Njl1azJfQUIxdVR0Z1dZaTI4VFZwMXMwQzhTN1daNDhoUTJ0QUxjTHF3a09ScXM4bUYxTWM?oc=5",
+     "title": "Devid Udin belum diserah kepada PDRM, masih di Indonesia"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlJJMjBqcXpJWEh1SVlyR2dCVHdwaGlZZGF5dnRJOXpyM21TSXBJazZQVUw2amVXdGZ5cnlqblZsR2c5X1Z4MHJNWFhaQm91bnJIclBWSkU2cXZ3SEdFTjNpYVBXcXNjYWtTdEotUXo5TWFSbndxZ2VhUjY3UWIxa1AzM0hUQjZOdF9za2tTRjZXQ0xW?oc=5",
+     "title": "Devid Udin ditahan di Kalimantan Utara"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Malaysiakini",
+   "summary": "",
+   "scope": "my",
+   "category": "经济",
+   "importance": 4,
+   "owners": 4,
+   "work": true,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9fN0VpY2Z3aENvNkdVNTZBUUdzeFFtOHhBQmxYNGhWNHlCTWY5ZVRESDM5N2pwbjVJZ3EzY0xhdXd2VTg?oc=5",
+     "title": "Malaysiakini"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsenVrSVlhQmdvVWV5bi1fN21HWTVTdExCT1Y2dEhMUVVKajdERjh3alVWS0IwdVhfeG9RZUNFc2xQbDFIRFNIMTJxWWgxZ2R3TDllbGduQ0dtOTNob0UtZjNhQ1U?oc=5",
+     "title": "- The Edge Malaysia"
+    },
+    {
+     "source": "国家银行",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFVS1jQUxoeTUxX1JBMTJhUGxOVV94djN1NGloQ2FOeDBwMjFSWTZERnpTUURINmNKNFBvREZpaUM1VTVKZDBXRDktQ1cwVDdISkUwN2NUcDhWSjcyb1FMMmNTRUZQOW01dE9qQQ?oc=5",
+     "title": "Letter of Undertaking of Confidentiality - Bank Negara Malaysia"
+    },
+    {
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10anl6ZUlWa1ZTVnAzM1ZnV3J0WU41M3IyYXliMXRsa1JFZW5sMU8wM0Vvc0JYUVZ0T1pSSjMxejFEM05kVW9YWllqand2VGNjcjJEQU9BVFlIekFSUDNPMmgxU3Y2Tm9nTHYzdFJUZ2w0OEtvaV9sTw?oc=5",
+     "title": "Market Data Overview - Bursa Malaysia"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Hanya 1.13kg emas ditemui di 29 premis Sri Semantan, polis jejaki lokasi simpanan sebenar emas pelabur",
+   "summary": "",
+   "scope": "my",
+   "category": "社会",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMDQxNU1PSmVOTW9RbnJuNDNLX0FsODd1ZUNNTVRBYU9DQVRLN1ZvOTZ5VHZ6LU9SNXlYUHVoNGNYN3Z3WXZqa3JzeXJ0Nk9wZ25HQUNnVkR0bjE5dlpqbE56cGdzUDlrMDh5R2VhMVdxWDlpVHZCOGNSNlNDWlE4QmVoQkJac21iWWJaU0NYcFhRWGJjT1BaTGVYa1lpNmFtUGM2MHh2RXFZLTVQc3lHOHgwU3lCd29nby1oNkxNWGdLQdIBxwFBVV95cUxPZ2p5cjhoVmpreTR2S3pPS0ZJQzRkX19NQmgyVEowbDFGRDV2OU81TXhRMUlsOHZTLW5vaEJQeHhXRmZPT3BzZ3R2bVBPZmpuTHBzNF9UWUFyQTh6dFVDVGRQNzR4Q3NvYmNqY0hfeHhRdzJXcUNWX3JmQ0p2Qi1seWFNRTZlY2lQemExeFBya2ZzQk9qVHZoUUJGNG9BT3FJSXNjYkhsUTduN3RJdTFybEtpX1dDc0FiZ2Q0UzVQU09XWldCZTZJ?oc=5",
+     "title": "Hanya 1.13kg emas ditemui di 29 premis Sri Semantan, polis jejaki lokasi simpanan sebenar emas pelabur"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSFR6ZDhKa2xnYUNhbHZyOWxmenBDUWNEN0tfNmlWSmozVWdTUjlfTFlYRXpJX2ozUF9vN3hyYW5lR1J1Y0FrODZNcHc0S2V1VVVnWExtbTA1NVFac1dFNUpkQzFSNUJ5ekU0a1JKU1N1QTNfZlliSF9ENEQtbVFCSVZlTGJxUnpNcFA5QXBvNFV1aWRvTVN0enBpbnA4QUQ5aFVuRzhfSVlkeUFmTy0xakdkVEtPc3VPZjdoMk1pV0RvUEtrUDdENlVLam4wZUhlSEhn?oc=5",
+     "title": "Polis siasat kemungkinan entiti syarikat pelaburan emas tidak berlesen diguna sindiket jenayah"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSTJYeHRSRVdvb3ZRbjBoZkZjVW9vMENkMThfYnNucDNOUlVNQWlKTmh3Wnd5TXctQWFiT1N3MUt4RTM0b2NYdmRGQ3B6Ylp3eFhHbjBFY3FLV1dCd0VEcXdwX3RHUktMd0N2V05VQUVvVlZHSTFqY1dfTVR5RmE1TUZvQ2YzaXNkOHctSXRtLXVtZVR1?oc=5",
+     "title": "Syarikat Emas Sri Semantan sahkan disiasat polis"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "3 drivers arrested after testing positive for ketum",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWEs4LWlpNmNQa2FUSmtZZjlxQjVDTXRpc0V1bFVvazN5cGJhZkFraWlOR2p0Mi1oaVl1Wm40YUxSa0wwc202NURNa0ZSY1IzcE9iT0pEUno5S3hWNzZZbnRVVXZXYnZkTk9hN0xsVUxzWi1NYVJ3dlhyU21BUGE5Y2VJWnk1NDJSYy1aWVZMWmc1ZlRhNjBPRzZQc1NTbVnSAaQBQVVfeXFMTWtGUzJscGpGT0JaY2RWb3VMUDJTWGN3YWV6VkRyNXctRGNERnVDWGxYdHVFRlF0WS1nS25iUTNPdWRwMXBOT2ZGTFpDMFNfeVY0WWlYb0RwaGRvTE9rOEtGejJnWEVjZ2dBdmJJQUJJbzltaFJyVlJicE9OUEkyZlk4SFRiYXEtbmx1cnBRTEVJSU5nS2V4N09odHE4V1NnSVV6aUw?oc=5",
+     "title": "3 drivers arrested after testing positive for ketum"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1ZtN1JGVGEwaEY2Qmx0TDhLd1JnLWx4TDZlTGxhX3E1SXcwdE92eHBBaU9VZkNqR3NhVVRvdzY4U192UzZxazQwaEliYmd6MGNid0QwUGFJTGxHeUdJR2lJUUM5SXBlbldrVFJad2RtcjVoY0VoVGo0b0tYQ3o1b24wcEF2aXVsVFM0S3BiV0ZaazJ5alQ5bExlZmo4cDduSzBlVnl0UDQ?oc=5",
+     "title": "Suspected drug mastermind: Sabah politician arrested in Indonesia"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWptVU5EeV9jUUQ5Z1IzYXFzRVFGWFNRbFVUY0xodHJ2UV9tS29qb0pRNlpBWHktZEdxNk15N0ZMcmRWdlU5Unllcng1MEFLUUFoczVtOW5TNEtsVGxuZElmUFlvcmtCdlF2VUlhVnFxWTJjWHRTOHJFSWd5R29wVmxCSUcwcmRZTEpGZGNCa2NxNnc0OTJxeWdBZVVJMTFaOGl2MWZn?oc=5",
+     "title": "Suspected mastermind of Malaysia drug smuggling ring arrested in Indonesia"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Person dies after suspected fall at shopping mall",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGZXU1BBT29iWXhSV0g2VkNIUzMwWlNkR0lqWG1RUmVDb2lpcjRhYUI0MHY2QWZJb1F1dDJHS2RGRjNTSm42bjZIT3VsRUc3N3ctLXFsakpJT0xLWUE2aGdGUUotX3J6ZlVfVmlVbzRvX1E5WFctcXd2c0dHWmlvTDJDTTFnM1J5SEUtQWtTOW9WYThlSGVNZkhzelNjT1Rw0gGmAUFVX3lxTE1PNEdOQVg5RklZY2pmMUtzNU1ac1ZvdUQwa3JDYmFKTXNTYUJaR3cya3pCdFVlMUZCajVJQnRZRmVHWTJUeE1hRWp5R3c3QXh5X1VNczZJMkNvV1RvaDhSTkRicC1fU0JBQWxmOTJZMmdIbm5jN3daY2pCdndYdllPT1pXdWJNdWRUVTN1N0pqLWZuSjhkdHJ1R2V6RW8yTW4zbVYxRlE?oc=5",
+     "title": "Person dies after suspected fall at shopping mall"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzFzdFJTdWJXRU9RNnNjb1loeGdfYXhORkx0TTNuRGJtNlhubVdxOFUyVVh6SlhYNWpPa2EzcHJoT0JzcmNBandlTWFkUjFzT3dnajRoSWNNOUZKWFVEX2E0WFA4ZkRFTTNRZlZJU0E3aXl5UkVkMm5IdXVmTndQMktGTkhWRVJyMDlENTBndmlWX2x5NklZcGI1NG5NZUUxTVlaS0k3LTJoTHNk?oc=5",
+     "title": "Tapir found dead after suspected vehicle collision on LPT2"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ia05RWXk4T3Z0RkE3RzBNUjBqOTVFaWhqejQ5WUtrdjhGRzFhenBkUmEtaUZUTHhtVzA4dlF6eHZmY21rMXJ0UmZSR0pqVWpZTmhjaTJLZG12M1p0MW1z?oc=5",
+     "title": "Tapir Found Dead After Suspected Vehicle Collision On LPT2"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Malaysia's November palm oil stocks hit new peak",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnl3ZWpxMXhKSDlaemFaZ3MxdE5jalI2OUZVS3FHV2pxa3pRTlVKN0hJTHdnNDNYOWQ5VE16RFd6dWVvQmhIRTFWc2VjTzFjS3lGU2ZhUFJ3cHNpdzFqWjE3cjJxTnVnS1RuQTRWRGQ1QUFDY3VOWGxVazFUbkZFbFN6elNGT2ZKMzhDZ0g2WnFPRUFmQ0RiMHZoMFFmeFpkaWFDLVN30gGrAUFVX3lxTE54RVlEUDI5LW9mVmxJMFBNSW9oME50QTJZeF9HNExNMUVPVkdQcEphUjhYSVVDSjR3akl3aVdXcXRESldNYWYwbG1mbGRCZmFTa3A0Y0d1ekZGTW9iajB1VEpEY0ZkZVdWWmJ5MXVTajd0T2J0RmhGS1IxSDV4c2JTR01jMmVtbnNvbUpoQndCQ2lFQkRHbXhhbi1WWkZuR3NYaDd5dTJUWERjQQ?oc=5",
+     "title": "Malaysia's November palm oil stocks hit new peak"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oTWJfbmFUNnpna2VHdUdueU93cG0yOWphVHJ3OS1QN3NGY0t4cHBhVml3OE1KeFVnWm1wYlVBMllmRkdIcGV6a3JhYU1LclRx?oc=5",
+     "title": "Malaysia's November palm oil stocks hit another record as weak exports outweigh output drop"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWY1RVd6UmgwOEI0S1lFdDkyTzRuS2hEcHhRcjZfNGJIMVRNcWstZHZldzRCbld0S2R4enVrMkVDUkJtWnkwOGIxQVRyeVctZ29zUkk5c1JUUGh5SDJsTzlKZGNmT182YkVPNjNabVA3MnUyUEF4RzlYczl2T20xcGsyZTZINXFrdm1qajExblI1bGF5OE5TZzl3cmotemg0OG1fVEJlTEd6aW5oLU9QQ1JOVWhHdW9KUFNKRUZubG9YcXJpZElnMHNIMWUzZEk?oc=5",
+     "title": "Global EV sales hit 2026 high in November as Europe offsets China weakness"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Australia fears China tested missile for 'weapon of mass destruction'",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ0hVelg4bklzUVJkanUtSVZibE1ib2ttTXpQSWRUcFhxSDMwRzcwQzhYLVA2eXVScnpIQ2tPY19jQ0loUkZkb0JWcmotV1I5b0FINzBkVEhXeEFTWnMzM2RvTlpMU1dzNlpqd2Z6NjZ5bENCNnhPZWVoUlFPSy1KLVJCSzk0b0V1YVRlQmZ2anpsbDdjLWRUcDNxN3BpemljUjV4YzI5Mlc0TUpMYXJfcTVUZ0tYblhJeC1NQkdUVTVUcWPSAbYBQVVfeXFMT0JYbFMyMVJBa1BPblVEYTljcHhPOWFBVE1ySUhtM0YyNHF2cmVXRHJTTmI4V21Hd0kxYTlISU9JZUd2OVNMZnVfdWc2aW9DODVSTHM2dEZoZWJtT3hkNDdrUVpWN25fdUNJVnhEcmttbHE4Rzc2SHVtWFBKWEw4MWdnWjlmY0ptbjl4aVZkbmk4T195UU13WGpBeHFVY0NPLXhndm9HSGF1Y0pVZElrbGw0aTVVOEE?oc=5",
+     "title": "Australia fears China tested missile for 'weapon of mass destruction'"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BcDJnb1h5b0VLd0N3cnpudGV0eEFVQy1qS3IzNFRFWTNrX3RURmNpVFlKSlA5b2tiZFluQVVhVGZEQnRlYV9qcGJHaGNmakdu?oc=5",
+     "title": "Deutsche sees Australia home prices dropping by most in 56 years"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlZFaV9nMmpwNFBZMm10UktsdjVsVC1xVzI1bE92RjFjNlFTZTdRZVEwRGNtSXdEWUdnTlJEb2N2Y1h0M0pEcEZwMWFxRXMwSWJZdmpGNlhFRlJJeHRDOElFVUd1cEVvc1RoeGZ5Z1lXcUVfLThYVVFRaHVka3dIN2EtM09wU2pOeDFIcURrZExzdE5WWXNkN29Sak9naFRWZmFfSnNsdVMzV09VbE5zbkd2bnNBM3BNbU80cWlRVnVrdGIxZUlBNHZkN1NzSXFJ?oc=5",
+     "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase | Australia news"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "FBI director made unannounced Moscow visit",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnVHLWxsMGNSTmM2MmplUjJucFc2MldYb1FucnZxRDZqZG13N2FUNkNpTFpmTkNucHpkV3hTd0dWc21aODB3aUk1M0ZfQzV3QUwwR1IxSklNZTZTQlNqYTM1bDhNOFpLanJVbEZBSU5hWV9zenR0Rnp5TG1ibVlwOTVrd2xrNkF3Wm8tWUtEZUl1dlhsQWFQM9IBngFBVV95cUxQb3QzU0g0SThlSVV4ZG5xeFhaTUJFRF9tbVhfdzRocGUxd2l2MlZ3S3dHQmNObmh6R0dRTnBRU1lkOUhYeGRmQmNwY1RXMTE2cEdhX1pYczZDWEhvY1FWNWw4bFU0Z1BUX3JNSk9RSDBSSmJ6RlZrbmM3YkM2dUxCZVZyNlVOX2pVU1F3ay1EMmkxVUNjMnVQeTI3V295Zw?oc=5",
+     "title": "FBI director made unannounced Moscow visit"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFYUREUUlkU3VfQmNQWV9YY2ZwNkN6U1pQbHoyNjR4bmNoTTlTY3haN1BpeXUtVXVGSE1Lclg2cXJRbERScUJ4bzhPRGhaWENZVGxGUjBSam56ZDg?oc=5",
+     "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms"
+    },
+    {
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzh0TS1odXdKZnVBUnFQQTlSVzFlUC1OWklmYlBpbW1GNUwyekFMYjNwRGJ0Vm5HczRIcjJqMWF6T3pfNFpPZWFIazEta2Zua1RKNVo4TUdQQm1DOC01M0lBQzNDX1l1a0h1SnNnTGwtQjQwZ3hPZmpwNFNqQTBWNG43QzdvU00?oc=5",
+     "title": "Company Announcements"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Mukhriz gives statement at Bukit Aman over posts on Perikatan deregistration",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa0hrRkZsdGlVXy03bTFtVFVOYml6NW9Qcl9MSGRBSGh3OTUwVzQ0bXJFN0Fud0U3VkdEd25Rc0lKMkJXSjhCR3dFNGQ2ZmxJY0RkV0wxS3VSSjAtY1gyTE5jUWZQaFpoN3FuOWlTNlRGVWVGc291TE9uUnFSVjB6VWltZlg2YjgteE1weFJhOTE3RXNiNXc0WlNuYTRfMGFYWU1CUThSWnNfMDA5YzBKTmUwSU9DaWxwUVBBOFlMS0FwOFJM?oc=5",
+     "title": "Mukhriz gives statement at Bukit Aman over posts on Perikatan deregistration"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KR2RQZG5LbnRKQlNpZjZrMzNhZFctdmxOREVnTF9HaGViV2F5M21aZWVWajZSUHVLSXc4TlBJY0JTSjA1ZEU2RnVKU1I0bVp4a0V3TGpHUmtyTnZHeGdoZWFn?oc=5",
+     "title": "Mukhriz enggan tarik balik dakwaan PKR rancang batal PN"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbHNqak5jeEJEMmlSVWx1TllYSHZibTFYVkRTak93aTY1QWVUR0wxbG9zY0I0ZXVEOWVFTUZtLUd4bHlGTWd4MEFmNHl3clZMY3lrbzljQkN6ZXlHaVRzelp5aGxnejdibS1Rb254WFM4OXBzc1VzVUFESWNVZTNpTmljbUUwYlVWaVJ1VA?oc=5",
+     "title": "Mukhriz Mahathir disiasat, telefon dirampas"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Kerajaan tak setuju keputusan percubaan ganti SPM, kata Anwar",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81RlVrbE1ON0lTb3RwSUNueEF4dXk5eTBydkNIV0pzT2RxdjRvOU1YTzFWaE5Cd0lmYnVkV08yUy1aR2M2dlNpVnR6cXBNcUpSTFNCbzMwZjhOX3djVVZudkJR?oc=5",
+     "title": "Kerajaan tak setuju keputusan percubaan ganti SPM, kata Anwar"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHRnYktOYjEteldCTlR2UlRmS2c3TEVsN0ZvSThoNDllN2VzcnN4RDFTMFpuOFNRVk1EbzhST1RGN01TVDBHUlkwZ0JFQlZVWElqMFB6Q2hpbzRwV3VlRDNtc2xvTWtIeU8taHo4THNMMVZieHhIODFPSEFOUFRMdzlDSmRVeDl1UHV1dk1GbzRNeGVCbHlDeElTc2dSWk1jclB0UEFnZXdVWXFaMm44U3pnLW1SbHF5OW1uNGtvRXNDd0E2cGNZ?oc=5",
+     "title": "Kerajaan tidak setuju guna keputusan peperiksaan percubaan sebagai ganti SPM - PM Anwar"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2o2T2ZubUs4YXp0ZkxMcjA3cnJGODZSOUtlSGNwaC1PZThuU2VabmdqTklHZDY2bmQ0M2ZuYUtXOG1VYVpPVFJzWG5rNzFNV291eFJFbjZmejBNU013QXV2ekVUZ1JzNVZvTGpxaUV0V2NlYlBQSGZpNlAxaUFzaFZOOUpFTWlnR001RGlqSWtNdk8xS1FV?oc=5",
+     "title": "Kerajaan kekal keputusan peperiksaan ulangan SPM"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "[UPDATED] Nvidia boss Jensen Huang agrees to US$1 salary, forfeits US$189mil in stock | New Straits Times",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 8,
+   "owners": 8,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnM4SExpUXF4MWxDc2Z6WXd0ZkRNNHY2STc5cEFXNXprRC04NEtnaTVSdDdxZDJrTm9hbmYyWVhTRFJ4b3JVSW1zT2lxczhiZDJWMFNJZTlOSlhxUEhPVjVKV2ZSaEhMVUhIVnFuZHJLQ2w3bWVweHUwa3BfM2FiaXlBckxyVzJRNU5QME5tQkdiMkNzN2d5aFV6aFVvVEdJbVhFWHpvNDNGNVNaTkQtLXdGd2NZX3NO?oc=5",
+     "title": "[UPDATED] Nvidia boss Jensen Huang agrees to US$1 salary, forfeits US$189mil in stock | New Straits Times"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XMkZ2UlJhNGxQbks2ck10TVlYaE9NYTVieFU3emZUcHVPRWdVcmIyTE1MTy1NeEJyRjd0RlVhQS1uMUZNN3dSMlY2YUc5cXBXbHlZczU0c2hsUQ?oc=5",
+     "title": "Nvidia Cuts CEO Jensen Huang’s Salary To US$1, Bars New Awards Through Fiscal 2028"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUGJPZUVTSHJyaXhSakd3UkNmdzYyVk4weGYxZVM1X2dvNVd4TGRPSk1qNGdpaVVWVk5uZjI3QWdQT2pwMzQ1LUhtQTQxRUpDNWFERVVidGd3MUd1RGtjYVJLTDhMQ0I0V244TktiamJPUXJ6XzFIeF9jMmdqTTdBSjExTjhzdjFIRHE5aXExLTFiQnFyWjdVY0VwM1gwc3FHOWN4U3dnN2RCcFpTTVBETnJVVXlHQkdwS1FFWnNmTjlNMi1fSlEwMVlGODRnYVlkLUV3?oc=5",
+     "title": "Nvidia potong gaji CEO Jensen Huang kepada AS$1, gantung ganjaran baharu sehingga tahun fiskal 2028"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+     "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkthZURpWnoxdzgtX0YyLWwtS29nQlFHYzlZdDczajloQk5ac3Awa1JJck9ZUURqb1YwUG9lMUZzbHJUUGFPeHVSSDJ0TWNYRXNPRno3aEZiRWJ2QU9ZZl9qNFVIaEJ4LXB6M2pCNWZjNmJJekY2ZjZlUVNsR3lGU3lDRGJhSXJXS0xrTE12aDRwbmc4SDhYcW1hdGpla3PSAaQBQVVfeXFMTnNxdGg4T1BkSW81N3BneFlEY19yemVTNjN4ZXRJajlEaFNLbEk5eTNETjZzbzJPaHV1SDRtek1lNk94eWJDRHFtSWJVRTlKRHFMVGVDaDZvMHF2UHNpcHRwMzMyN3plN3AzaUF5d2d2bDV0M2RycU5zTkdwV2k4NWJhQXpHUlRhOXpINWE3cmoxcHUxc0hUTkxQdkNWQkQ3Mk9oaFc?oc=5",
+     "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWUFYNjV2d2xYcTlqc1dNUG9YdjhTT1RjVG9EZmR4cnZ4SkhNYUN6X2NfbHh2Ukk4ZTZkb1VkYjUwN0c1Q1luZWZsNkhBRDNnUGo4bkpxa0VfdnpXT0RYZ3RXWEJqa0FfSGgtMC1BXzE1blF2dUUzeTR1NFppQk14WWFCam1NZw?oc=5",
+     "title": "Huang to lead Nvidia for nominal US$1 salary, loses US$189 million in unvested equity"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODZWSGhsQmZQMVVDWVNENVRBWDQ4VXlFWmhrOVgxRFJIUHAyZWtqNWlnSVFEd2NhLWMzM0dGRDJQNGUwM1NwVTBmdVVKY3VOWUltNzNDS3dsNTNIemlVRW90MjNyWEJhcFExRi10YW1lWGM2Y05Va3pzS1BONGNGSC0teVJiQdIBhgFBVV95cUxNU1duaVcwRnZkMUVFVzZMS3B4WURNNXpGSDVuR1dzRklPQURzaXdZMm9jLXFQYU8yNkxlcnNEaVE5VDA3QWN0djdOMHJIam0tdGJyc0NkVzlmOXlLbnpWTmo4WlNvV0FSdXh0eGRIb3lhODBnWF9ESzFHX1k0bnZzbFlWMExOUQ?oc=5",
+     "title": "Nvidia chief Jensen Huang's salary slashed to nominal $1"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "US Fed Raises Interest Rates By 25 Points To 4 -4.25 Pct",
+   "summary": "",
+   "scope": "world",
+   "category": "经济",
+   "importance": 8,
+   "owners": 8,
+   "work": true,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrakpJUmdhb1pqVE0xY2ptRFJWOTU3Z0VVYUNqMTZFZ1cyZDNsZks0eUFKa2RUaHNXczRGejRpRXlfWHlMYUJkQkJOY2hWdkwzT0VWTGI3MUlzQQ?oc=5",
+     "title": "US Fed Raises Interest Rates By 25 Points To 4 -4.25 Pct"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yNWQzOHUxQWEzc2hqb2htc09ZTjFZczlSekN0XzFRR1YzS004MlI1Zm41SE5Id3NfR0tQc0xoWmYyNEF4d0ZqSHlDM0dsTEh1?oc=5",
+     "title": "Fed raises interest rates, signals more hikes on the way"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+     "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
+     "title": "US Federal Reserve raises interest rates in final meeting of the year"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLThxMmo2MzVqS1gtZXhoT09vTS1aVVd3YmlIYXlNdXRxelJuS1REdXV4VzA3eGxWVUN1Q2xSSmZoS1A5eThpUGNzVTZ1MGZYekFtU1NIWlVaS0NPMVZMVmJHajNkNWFWUlBWZTU2SzZWVkNkWkpaSnozTEh2RGUxLW83YzVUMnJPRXhULVM2UE1ZTFVXc1dZaWRSU3czV0xV?oc=5",
+     "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRjZ2VXJEX0k5VVBHTnF5ZWV0Wk9CS3RqNTk3aktqb29oeUZrMl9NRjdPTVNpcUhOVldCNzkwd05oa05ZMGpHOUdUdGdzQ0JXd0RLcUwyT0d4UTZXZzlESTFSZTdTZ2tOaVpkbk5iXzVyMkRKOXQ4RWpuT1M3eTIzTG12VVR3M3h1SUItMtIBjAFBVV95cUxNcGdIYU5tMV9HSzEzQTQtVjUyU0V1MUtzUTh0WkZyN1NqaDF2WUJ1QUNmWXI4alNMeGx1LS1DWUljaXBTX0d1X29NWlJab2hNUlZaa1RjTmxIem80NmVvU09JcTZmSDhjdWRTSndxdTZMRU1KYWxDWjJFZ1ZIenNqNHAtUkxJdVhFS0V1TQ?oc=5",
+     "title": "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Knesset arah Netanyahu kosongkan pejabat menjelang undian kepercayaan Eisenkot",
+   "summary": "",
+   "scope": "world",
+   "category": "政治",
+   "importance": 7,
+   "owners": 7,
+   "work": false,
+   "links": [
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmNaWENkTzNXUnpIbXJnQVpwUWhqZjFWSnpXNy1Wa3J2VE9qdWxCWWRqWUVjM0dhVEk4blV2VjdMWFpTU09uLXNFb25ycUdSRDJoYlVKTEh1UHo2QlFjNHpPa2VQaEttaElPUmpjVmo4UjBBMVI0ZVdyTWxyYXN2MUFLcjE2SnlwY0MwNzVaN19zOTNsMGRKZm9qdWEyWC1BY2lJNHF3MHNUYUNNSTRXZE55SDJoT1YwRWc?oc=5",
+     "title": "Knesset arah Netanyahu kosongkan pejabat menjelang undian kepercayaan Eisenkot"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFeWR1R2pSVXE3RWpMYThkUVQxQ1Vwck5GeGd5M2ZZSkhDUndHY0VwZ0RsVm1SQ0hUQkl4ajdqSmVqWGJMWWJzV282Zkx2VlFWbkVwMTZScFNxb1E?oc=5",
+     "title": "Israel's parliament to vote on new government as Eisenkot hopes to replace Netanyahu"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+     "title": "Netanyahu on brink as parliament meets for vote on new government"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+     "title": "Israel will have a new prime minister if parliament backs Eisenkot’s government"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT016VXdsRDIta3p2WTNrYndscDVHaUNlUFNNV05HTXJrSEN0QVRCQjNEVmNGUDlvLWR3c2FLcW9PalN6b3licWlFU0tTX0xETlE1Z3ZuRlNpT093blRidzlXQS1GazhwQzRDOFRUME5NUFdoa3RJWEZvSmVRLVFQR21PaEk0eTdLSTNHeHNCVlVVVlpxMDRZT0pGSW5VSnVXY0tEQk00MHA4VEnSAbABQVVfeXFMTzJNdkdYWFB0LVdRT0dWdzZMaHY5QVlBSnFUeE1hSVQydjJfT01fdUNYMngwV3ZXakxzbFBJcktacHd2ejNvczZsbUVSWlJrRzhOb29hRHh2UGN0dkxkbDJkSk54X0Y4MXYwYmhxbVd0ZmxsVDNDOEFOMjhSX2dpRnNhTFh1cWxCNEZUNm1aWGNleGVvcVp5eXJxb2ZOYlZwSWQ1ZEFfdUp4aFRTeGF5UVk?oc=5",
+     "title": "Israel’s Eisenkot seeks Knesset approval for his government on Thursday"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHMtZWJoRk1zWFAwMGJLbTNpUDh0Z3BJYy1fMjNDWk1wc1FxVDFDZGtVajVKbXdPSG9LaGVIS1VZNFpyRS1tRzFJUDZyQzBhbEJWaklTWEduOUxyRS1yRkVzZnNYeGUwcHdKQVp2LVBqREJVTndGM0hYTWxLWklxd0tKQ1puaGg0TEZibXpBYUdzZVFpdm9QRlBLQUtBN1R3dzNkQTdVNA?oc=5",
+     "title": "Knesset to vote on installing new Israeli government on Thursday"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOGo3TG1LRHJSejJFQmxCMWxaVHA4YXFSNDVZTE82UC1kb2NuUmVZU3otQnFrekd0b0t2dXM3cm42ZWl2ZEl5NEl5bk12bWgxRUpXam9vMWtLaEpvQTFxM2lldHlRWVp1LXNQYmlfQ1JMc3g4SmtMTU9USklpN0ZFdEE0aGtEajhrcDdhY2VfcjREMEF6MExDNlJzMTNzRks3VkM5dkhzSEjSAagBQVVfeXFMT0oxU0lrdFF1bXVZVEFIbmdzbzl2bzZpdS0tdDhZbVFyUDA5Z01NbHJSQktnOXZJNFVVVUxqMGZ5SnBhMzZaTi1GMno5X2pQbkRGcTB6MTdjQm1EcDlOY1F5Z2VEbzhmWDBpLW1Jc2ZEemc3QVFlTVVRSFZPMm41Yy1CcjNJOE1NVXFVT3RhRklkb25sVEJHeVZKZlFCTjUtU3FfajZfZDU0?oc=5",
+     "title": "Parlamento de Israel votará el jueves sobre el gobierno de Eisenkot"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Porto malukan Liverpool di Anfield",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRDNDSHl3eExDOWoya083RWdMY3dyT08yXzZVeXBIVm96TzdodGx6OFBJOU1tc2NXcC0wQ3MzTTZWYnNsWXZzNDdtcEMzU0FYSHlEUjFqcC1WT3ZMX2YxZjNDUkcwN2w2Zno3VkI2M2tpcTk2WmdTanU5UFRkZlFPUDc3OE5XdlN1a0FnLWRMVVFyd9IBlwFBVV95cUxQRzd0dWJNN2V2WElheTk5RVFGWklXMzhHQlVWdVJxa2hOUUxrak85Z21wM0JWbllkN0dNcXljZFpyOEkyUEhNekZwbEhsb2tyakllWTFmejNMLVlsay1GV2NDV1hiQjVTT3FFUGJmNXJkbndGTEN2dUdYUDBUcFRsbHd1V2NkU1ZvWkRIRHpmdzg0RVdPRlJv?oc=5",
+     "title": "Porto malukan Liverpool di Anfield"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kYVowaXV3YTdkdHJtaFc1Rjd1SW43SXMwOFdoQ1hsNEdfSmJjWGxBWDZtTndHdmM5UDJvUDZ3NjI0MG5DVzNobmNqLU9zaDgtTHRfX0NKdHQwZUFkNVRKVFltZG9SQQ?oc=5",
+     "title": "Champions League highlights: Liverpool 1-2 Porto"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlJUREt1ZEN2TGhTd3FtWE1MRjEwOWYzMnlEWHN5R2N0eEZsT1lGel82QjZuT1BKRE9kY2RFX2w5S3RWM2Z3VDVPQnpJdFVfWWh2U21BbVZzaHlDLWdwWGxNaXk3M0FKb3JnYXoyZ1FIR2xQS2p0WWZzX2h5UlB5YnlZTmJGSnYydTlaRG9CQnd4RXR1QjdqcTdMUms?oc=5",
+     "title": "Champions League: Real Madrid beats Arsenal in six-goal thriller, Liverpool shocked by Porto"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUU0T3J3eTJXWloyMWQ2VDF5SWNSUXpHT255enVZWlAyc19ZZnV0M3doVDRUWmRHWXZzZUhxczVFMDd2SWJ2cWJQNUZpeThqbUVVUllnSldzTy1nV1EyNW1hOGRCSGc1VDIyOU1lSmVTdkhfZHdTYVR3UjVZQTM2U0p4TUJpR2dJNWxGbDZaNDlNaGp6WkhYNG5kVHl2UDVUMlBmMm5mbHNNeXFaREHSAbMBQVVfeXFMUDRhN1VGbEdQZmsxUm5laEN5ZmY2YmtYakc0NDVqWkd3emdVeUlkdjJyS3BIYm1LbWtqT1p5bjhNLVpmZTJaU2xZd3dvSmdwQmV0TEVEWElSZjJTOTJ6d1oxUUdTWW8zQWhqdzdEdG1YX3ZsRUdpcWxBVXJFNWM5bHRTdzBQRDViNVB5ck41S1NYMzVEVi1CLTEtTm5YZFlqeFVNZGhVelU2QndnU1BGQ3RyNzg?oc=5",
+     "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOUhYWVlETzR2ZGw2bUsxZTN5TzIyUml2XzRxSEhtVGllbjd5WFN5WE9nY0JxWnZnMHlkZG9HS0pHbmJ6TmV0dEd0cVFnMEhxSGdSMTFvNFRvUDVsOTBOMDNrRXVJWGRtS2FVNzNCMGpUa3Nyd1dxZloxSnRoMVdBckJBZXc0NmIxQUdEaWN4ZHR3XzFldy1qcmVNOUZHZXpzcnhfbTVSTzk1Ry1fdS1LMFdPcFRReUZfaExDVlNJa20tdTVNcnpxaA?oc=5",
+     "title": "Champions League: Dortmund come from behind to beat Inter at the death"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "News",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rSHhJQUo4QUVEdVFGNEUyc05BRG9OMDJubkphTHZDOVhQWkczX3hNV1VtQWRUYUFjWmp4QTdLeGwwQmlLRjNXOGhOS3ZBbnNSajJaWWVB?oc=5",
+     "title": "News"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVdsNHJUcVVCZm8ySk5lV3hQczhwR0Rhb1NPZ2pDVzQ4QWlCRnp0NUlrWWdiZU12NXpsTGNjd1phWktLRFJHREdXQnVncEdNdDRRXzJfOTdtc2V4TWN0TEIzUXUyb0pnSW15V2ZadElzZXVVN29tMENaa0tpVUlza2h2V0ZEUlZudU5NRU1mTWd2cEdDNm9keQ?oc=5",
+     "title": "- AP News"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT25xWFpIcFhSdWhNZ3liTnpxbWdFMEdkbHNJLUMzYzdteno4OG41bVc1N1A2d0ZPUmVTZXJvY0NiLWdWZmU5dXlScmI1MlUyU3lJb05nb0ZYYTJheHFJX1haYTVkZFZlNUVKSGlYUTRYYjF0MWZCbHRZdk1zNVVQd3dfaVh1RF9xRWZfNg?oc=5",
+     "title": "DW News Africa with Michael Okwu, 12th Dec, 2026"
+    },
+    {
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2VXanZ2c3NvNDM0azlKa2J6NFRWZ3dobDNabl94NU9QdnU0VnRNOWpGUnRlNzhJUjF6VWJ4U0E3S2JKSXd1T2VhbHFrZUctWXMyRWhycGxJTGFUenhsYUlxUmdzQjd4VmJCMUF6TlE4LWd5cnJFdG1qOUN1Zzl0M1A0Rk9DcnZ3MFdYWFpxU3p2WXFfVHV2WVZ5T3FKNXVGZERnNnF4cWFUYXd1cmNfMURDNE1GWGc?oc=5",
+     "title": "News"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Data peribadi 1.7 juta penumpang bocor dalam insiden siber di Lapangan Terbang Changi, Singapura",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHpKOVZsU3Z2SFBjeElCWWExSzBjSVA5aGFReEJBTWxIMUdTQnhMLVFMNHBVVmttZ2NBZjM5cS13djN4eWtQMDJqQnZRRXF6bjNKZVc1MzNaZ1RkY21vcFM1d3RFck9aSzQzeXp2Zk5HZkhtWGFRNGdQM3MyNFRGZUZPRUFQRkVwUkdfSEZDTURITkQ3SG5MRF9KS2ZwODZ3R01wcmNDSERXeGd3U0p2bEtjeDRGM2lYd3VjQkttOVFHUWZfT3NTVUdMOUlHYnc?oc=5",
+     "title": "Data peribadi 1.7 juta penumpang bocor dalam insiden siber di Lapangan Terbang Changi, Singapura"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53aTRoS0hkcEEwVkwza2oyUHVQdVNYdmFORDhJT1ZaX3RpY0Z5MWxvNFVBYXBiUVFtU2pkdW1Ebk9sY2JOanBrN3BGQkYxZEpUbE1yUkdZaW9zTWc?oc=5",
+     "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmVWV2wtU3hxd0lQUFc5cjBxS1JLZVdTMUR2M3Mtc0Roa3kwQ0d5Zy1Cb2FNZEpTUnFJcGlXOTB4OF9Ba3NJYXNEeXFPWklsVXhIZ3NMd1RYRl91ekZqVU5EUU5wd25qTlQzZEQ1MXpBRlM3Rm1EdzVCbWJjM2k1a2pxNlhUdU8zOVh0cGwwSnJoV2Y3U3oxQ2pNZTlIRndXQnRHN0xoczFxX2xqM3RUMm9rN3FKMkgzQ0E?oc=5",
+     "title": "Singapore's Changi Airport investigates breach of 1.7 million passengers' data"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUMyS2c4S0U4dTZoUER2ZHhTaE5MRGgycmt6TmQ2QXYzMlRzNHNoRG1MRnNzNGxEVDdsVjg5bjdYUjhLbUM3bzB0MXJwS01zN0tQcVBEeVphc2cyVEEyT1N3Y2l3SVdNdWxWektKNjVvNC1kSU9mcGwyLTdWeTl1c2NXd2RDU0tuU1ZET1dGR2tNTkJleTBZ?oc=5",
+     "title": "Changi Airport Group hit by cybersecurity incident; personal data of about 1.7 million passengers stolen"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "NST Leader: Policing social media platforms for abuse",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPXzlHSnYteUNyTlY0a21lVFJrSTlBcVlScVV2YWVIdENKOG9FeG5HaVo2YXVnLWJxWlJEX3h2QkxfUXpnVWY2SjVvSzRXZHdLZlBWV01BZDNVNG9sWU9YWGY2N1lKTnd3UEgtVnQ3TEtaZ1IzbU5pY1pfUm1TRkI3cWNfUjB6dTNIYVdUZDFjYVFURUE2UXdhOWJGME9aVlQxQnVwYUJ30gGrAUFVX3lxTFBTbndMWmw2R0hUank3QTlTTGs1MFl4NWxHMkZyZjB4dEs5c0NpeVRKZ2xyVDJMSnZOSDUzME56cUZLME1hQU1ONS1jeU40NzUtRzRETmozZjNyZHFVSXJIZGJpLUxZQWhaMHZ4eUVfQTBuU3VoUFJvLW41N0JLV2RjU0w1UUhZbUlWUXRXeEwzeUh4eEtIeVhrd3lVdmt2ZENmcXM0V09DWXRTaw?oc=5",
+     "title": "NST Leader: Policing social media platforms for abuse"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemlQSUF0T2k4LThNRHlzTFduWHh0WFFJRFI3QV81bTVvNUpRUXVSNURJZ2JnelJ6a2J5Q2IxNl9Pd3o5TjBtakNDa2pySXpKUFhpZHZTSGNTZ0tTQWQxU3FzNlFMQko3cGRyMjdTZk9fcE44OWxyRWtTWmdHZmcyZ3ViWUpseWp1ME1vWG1pVVNCUEstdUpIWEQ0b2Faa010M1hhV0ZxSkLSAa4BQVVfeXFMUEo3aWFjdFAxaGplTHQ0SjVmQWNXbDJDUzM0R2EtQm1Dc05VRU1EY2dUYXh2VGpZbzFXR3NuM0E1SXdvaGphejlpOFctZlJDU2czTFAyUUY3bW1wdUxsR0ozeDVoYmZVbklzR0hyUkJ6N29tUUFiSUZKbWVzX3lxN052Q1VJa2tyWkhjMjNiRDNsQzFHaFFFaTU1S0xVRDNwR2FDdHpVLXBRN1oyMmln?oc=5",
+     "title": "One year on, has Australia’s social media ban for under-16s worked?"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmJmSmI2TlAtc0xIN1pYVnAtVktHcXFnYVc0UzVBTVVXTkl5amhJdnhidHRUYTBmdFoyUnBkTHpVUlFmNk9nd0N5dXMxSG80cTN0eloxNzJBMnNuODA3aVpuZ1BJeGwxd2tON2lmU1ZSM2pBS09IeGVpQXBWa0hjR1pPNm42SFNsRV9SeWU4LWN2ZzJtMWE5ZVdzeFRobW9EbjlMUw?oc=5",
+     "title": "Ghana: Trainers for content production for social media platforms"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fR205N0dFYjRxNHlhYk1XRnNjUEs2QnNBTnd3M19Eb0FZaGV5cnBxTlN2Nno4U2x1VXR1Unk1dFVEekc1cDN2ZmJjWHZSQ1hX?oc=5",
+     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
+     "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Q3FMRk0zTm1NcC1YQVlkc2pMaVB3RkFUSVlfRlAxUjVYWkxHcnh5VlRTa0VSMHdmZmg2SXFfRl96ZWhmNG56dG5SekhsQndvdVBsQnVSOWlyTXJSTVVfOVJCZkZvMF9XNS1WU2hFNUZlQWdRY1ZOYw?oc=5",
+     "title": "Struggling to catch eight hours’ sleep? Twas ever thus, says new work of history"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "US stock futures rise after Fed hike, Nvidia gains",
+   "summary": "",
+   "scope": "world",
+   "category": "经济",
+   "importance": 3,
+   "owners": 3,
+   "work": true,
+   "links": [
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50cEJZRUliT21RcUQxbFdXN2U0VU05VjJNdmpkQy12Y0d5dnRCM1I3UGxJQXpsa2ZHODVqYWZIenA4OGIxZWJxWUdZVWtKZ1J0?oc=5",
+     "title": "US stock futures rise after Fed hike, Nvidia gains"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+     "title": "US futures fall after hawkish Fed as inflation test looms"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXNnQkVoLWF2VEVjZGVvYVJ4UnY1VDBTZERKMXV2alFDaHdRMlJwWTkwRHpKQUVEbnZuUml2aWkwT1p6QlhqMW1RSE12bWtNdjE4R19GaFlVRUJpWTZ0QzdObTNuNXp0Wmd3dFVVb2pXelJ2WjVpRG1MOE1XQUdXaGJWNVRBRE8ydE1KR1RnNlRhVkthWUZfNFo0bjZKRklXbC00OE1Sa0lFN05FaVpXQlR6V015Zw?oc=5",
+     "title": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVEdvOHlfLXRqZEtrcHlITHppMlRBQ1JGNlJ3bERnWXVhVy1KaEwzdlZmVHRKanFKUFRNWXhQYlRxbFdrX1I4SEVIdG1nLTRydDZBOHdlZ0NyNFE?oc=5",
+     "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS3NJVTh4OGxLek9wVXBkNGh1MXpmSV9KZWo2TEF6NFdxYndoRkJUSWpFc1l3NklhdHRrY1h0MUhVUFFvd29uQnpTT3VnTGs2VFVHUkN3eWVUdG9qS0hjTHBLVlRYZ2dEU0ZiZUVjTUNxcWNzcHNHczM4V2JxTmZFa2RDUTY4ZnFsd3ZJMTVZYldCYUlpSUVCYUx2cVg4R0NBaU9NdkVB?oc=5",
+     "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR2lSSDB1VVZpSUNqYXFXUFE4UllLMWlWZHZWd001WmJGLUFVZ2dmMkRTRjV2Y0lqY29RcUx1NjNsbkNHeEdWNFlUNjA0MGpWLWkza2diRW5DU1NZSnZkbUlvMzVZTUlFbm5yNGdlaHZDSlVqVGdFYWE5YkdGLW1hcklZd1hnY3VNQ1ROOUhmQUE4OGwwcDJYdWxDa9IBmwFBVV95cUxQWDFZSndTbnhmcWRpVDZadUNTUExMN1ZwM3c3R1lLRGlZNUpoa0NxTVlzdjRiY3BiN1JuX2UwcjRsd3o0RVBDVldsY2xHcGpibUlqNm5GMm9kdm1GYWpPYzVCMlFPZjI1UDVtYldNZTFMd2d1X2FDem1LZEJISFNIcGJTZ1o3bmFnTWNmTjBmRWZoRzlSbzZHWEtmSQ?oc=5",
+     "title": "Russia's Putin responds to questions in annual televised press conference"
+    }
+   ],
+   "new": true
+  }
+ ]
+}

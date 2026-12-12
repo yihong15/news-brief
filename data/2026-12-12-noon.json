@@ -1,0 +1,759 @@
+{
+ "name": "2026-12-12-noon",
+ "kind": "daily",
+ "slot": "noon",
+ "time": "2026-12-12T10:39:20.698593+08:00",
+ "items": [
+  {
+   "title": "Thai PM Anutin, 17 ministers survive first no-confidence vote",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 6,
+   "owners": 6,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEl3bkd3aklFb285cDRZek1NRmZROXc1ZXhxMUZYUE1yWU14UTFiOHVoazhIRmIxV1pnc2RLbzhfLXBSWVdEa0tvcHR6OEJ2M1Z6YzByVTM4MHk1dGFPWUVla0tnMHdBTkQ5ZW1wcmJqWVU0TExvbzU5cTcxdDNOZmIwdkF0SDNnWWtubVFYWUp5TFR2cnlfaldsY3RSV0IyakZUZ1hMbDIyS3RxR1p4M2pfSWNHRVROX21xR1VGbWxiMDBy0gG3AUFVX3lxTE5nRG5CSVlLLTBEM0dvNENPdGtPSnM3bTZFNHVhREFaSUhXMmc0U2NKYS1rdWNUVzlIZkh6T2hrQ3ZEYTBMT3ZGQkgzZm0ydTlETE00TzNMdERFY1J6Ri1MSVBJN2dEeUM5R2ViSDdDdEw4Y25UZ1Nua2hSYjdYRlpGNXRyYk1TR0t3S1N3NW01cGdtM2xYUzBUSXpCMFhtb2dmZlBtR1lsSTlXSExnR05BV0twVWhfcw?oc=5",
+     "title": "Thai PM Anutin, 17 ministers survive first no-confidence vote"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTR6MDBnc2s3VGZnTjFNdFdKSGpHS2ZkS0FQa1JuczlmS2xEXzJQcjEtUTZ6SDEyUV9INGJCT3lVMXBHRkNRTjZpQWdNTHAzQ3FLZDFTR244cXZaWkpKbWxBTk94QUZaOWdrd2ppYk5VdnJtUi1nejNWbGs0UF9wcXRkRVhLWklGOU9Jb2RXdEJMZjRxSF9tUmM3bXVveWUteHNhb21GWXctZVJI?oc=5",
+     "title": "PM Thailand Anutin, 17 menteri terselamat daripada undi tidak percaya"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlE5dU81WFFKQmZDbnNidGZ3ME1XWVp1R2JPXzdEZWV2Z3JpT1h0bVVpckh5N3Y3TDBMdV9Wc0NFM0RFYXc0ZVhTMmZjeTVkUmp1OF85cjBldGRUTzhOdWpfTnI5YzVtWjJadFQtV1ZGdHdsZEE4aFlWbWtmYmVNWHdPRWlIRFIzTHkybTd2cl9IQXBDSUcxYk9LQQ?oc=5",
+     "title": "PM Thailand, 17 menteri ‘terselamat’ undi tidak percaya"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jLVZxcG91QlZKLWU5bzctbVBxX3d5emZYNkQwOXFDUDQ1d0F4SXg5dWZ2ZHU5MFFvZnRBZWtwOU9sc0lXN2lycm5vNjNiZ3Y3?oc=5",
+     "title": "Thai PM Anutin, 17 ministers win parliamentary confidence vote"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDBJRjB0N0Z4TWFSWXBPRUVaSnV0RzRBbUMtaWswbGpnQUJ1NzExbXR1VFloTkJKbVJxb3VQRXFncG5LUjZmZVNBZzRKazl5YmZWQlBDNHkwemU5M2UtQ0oyTVVHakxpb0tZc2VpdzVKY1BlRjlMeGowUDFHeFZibzFJUnZ1NHpYN1NXVjNSU1haY1c5aEhBeHE3UnNRQ2R6M2VoNzYtT1RnYlVCb1o2d3lRM01LRlFWMFZIMnVhSThZZEZ1NVE?oc=5",
+     "title": "Thai PM Anutin, 17 ministers win parliamentary confidence vote"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODJGUF83RFNMS3FVcGJ5ZkhpOEd1ZmZVczJFSFlTcWppVHZHSVVZZ2ItUnppMDdjaUJUaEt4cUdrd1dNd0o2dmRNYTNicmFiSUZaLWpKOEtiVHdCeG5Mc1owRlQtOE1Fa2ZCc3lrWDlDSU5reFRYWUdpMGRINDhmUG02RWZyWF9qaW9ONmdTVWQ5LUnSAZgBQVVfeXFMTU9FRDk5cFpxYjZDQWktS3dYWWcyQjhjb3k2NTNrUEMyVUZRRmFFYnlpZUttM3BUVURHdUQ0ZkN4R0JFMUIyc05GcmdELVM5M056NW1OOTNLZHFOZklBbmswSDIzd1JUNC1iX2tPMjhJY1U1cmVRVjB3cXNXWlVNbkFOR1l6MWRqRmVxZmU4VmJnMmpINUc4Vlg?oc=5",
+     "title": "Thai PM Anutin Charnvirakul survives no-confidence vote"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Sarawak polls: Voter turnout key to GPS's push for bigger mandate",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1lTUh3cTBaRmdXNGtpdUZLbDNxcUZ6Qk1OZzd5a0U4T2xUa3lOVTBlcEsyemFEOFFWZWQ2Q1EtY2FRNmpYOG14RnJ4ZE5jQk1WWkpJdHRVM1l3bWtydktOWjMtUkx2UFVvYUxxNEROM0ZGYlE0V0prMi0zMnFDQ1lRNVp5LUw5N0QxWnR2bHdWanpQRGMtaW1Dai1PU3ljY0pJWktpd2NkbVJIaGNOcVVn0gG3AUFVX3lxTE5Rem9Fd2t5VVVqS095UWZibzNnbVNzeXN5UEIxSTdDbXVVTE1jeEVJS2xZOG5FaEtnaFNtRmFyeGhDRFh1YlFjVXRTSVlMdTI1UHVWTTNsUUdHbGpLdFdjYi1Va1g4bE05YU1KbUNnN2Rzd0cyOHdXVnpxZ1hxQkFOQWt5VHJBR2ZXa1I1cXJHV3hscWZGRnRpWmM1bmJUa1liVVNsQ2VFaXBxaFZUQjZFNmlXelYxcw?oc=5",
+     "title": "Sarawak polls: Voter turnout key to GPS's push for bigger mandate"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVRMaDBWZXkzNTVUU1pkZl9hY0tYTTdDVTNBWVA0bFNSSVRSTEtZUlFHcDBhbEMtc3BCVGhBMEtvWkxUNGxQb09UcW1DcW9wRkFBZ1dDRkNuQW1TWWVjcGhTR21sSUlhUmxFVVRjRWZ1LXZUQjBqU2ZVTkVRRVVDR0xzWUNLTmI1RU1TYnlNRHAtczdJWW9PNw?oc=5",
+     "title": "8 hot seats in the Sarawak polls"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCWmFwQm5OcWZkSmJwOV9ON05ITll2NUFmaXNROVAtWHN2cG12bDJEV2RkQVVmMGprMW9vOFZfY3hLdENLSHdWeFZucFRzaE9kaUZJcEVyeDYwYjdIYVh2bWhDWEZyemFs?oc=5",
+     "title": "Sarawak Polls: Candidates Make Final Push, Call On Voters To Fulfil Their Duty"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93b0Y2U1lhLV93cEMwczBQelQ4bXlwSVFWeEJXdUtlemRiajBuZFl5ZzczMVZ3Yk16ZFhnTFRZem1hTnVvOEIwUXdBR1dzWXhr?oc=5",
+     "title": "Sarawak polls: Clean sweep could elude GPS at its strongest possible showing"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWIyS1hkVkJkaGt2V2FSRHpkZHhQZ1VHNHN2ZHExWEpwNWMzNmNONjB0YmprQUtMeVQ0LXdIaTVHcTg4dFVKaU44d1pPTkVFRnFpLW03bTFwSnBSMEp0Z0w0a1NKQkRtSHVFS1R4blBuaVhCcURxZ2VVcTVWM3BYc1ZwRjc2clpzNm45QUVEUWlXYXdR?oc=5",
+     "title": "Sarawak votes in state election with two-thirds of seats up for grabs"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMUhkNUpWbk5WbkhEMnEzYTk2OFctWGtxVjNjMGNtVVA5TGoxeVE4R3J0SU5KT2xpU2I1Nnk1VEM4UEdDQzNJQXhFTERveFNJYVlJVzVNbUJPZGI5VTI3emw1Y1JLVDVCLTUxbFVMN1ZaMnhLaEpqb29mS3Y4MFFlS3pWMFpvbDBYeVZ5TW9QOVV0UzdBdHhGZkJDQ1ZGUXM4VnZDZEZETjE4eDhfc25naTlremxIR1Zram1hR05sUVB1MDJSQ0JqOU9rYVBVT2xzb0E?oc=5",
+     "title": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUEtpcm5fb2h3WFlFNnR6SFZid2JMVDdBdzd2amhCdHZqSy0tWVFwLUd2NkQtcWxzT1V0bWFTS21WNUxlX21XWllheEN3VzU5TXBNSEhDR3o5c0x5OE9ONVFOdmNsTERJZXBpNWZmRjV4aDBSaU5QSnFjNkVxOTV3YUg0N1JQRTdBQldhQS0yaE83c1lQSTg3RkJ4MkVtUnhXblZUZXRKU0duOTJsX0xGS1I4WVNHenBWTXd0Nzd3UmJabV81Q1hMcWlR?oc=5",
+     "title": "US-blacklisted MSFusion not allowed to operate data centres, says govt"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oWERSYW1pZWs5TG9JZVlCd2E4UHIzbG1PYlVrRmdNaHBxUURXbG9kZUkweXhTanFWYnpDbWZUa3pHU2FLR0xEV1lieFVCNE5R?oc=5",
+     "title": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUmlkS0EzY3FGbGt0MzZxMmtvS2JMNUtGOTdFYnFKQjh0UHhBZkFxUlA1a3ZIbzZiVHR3NlphR1R3VXlpek1HSjBNMTB5Z3lSVnZfZ3hsTmNqMGxRSmlQTkxocGxMUF9jYlRlY25FZU8zWlZaUzU2YXF1TVNyLXM1NE1XVVBpNXRXblhEaTJFWUpnQ2R1QUp5azlpNV9ZWUtBN3k5YzVyc3dIcHN2X0JiOEhqdWdteDJhY0wyTkVWcUw0WG1od0tqYw?oc=5",
+     "title": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnFFLV83Z1JUZHRWS3JsT1l4OW50dmpBeXNPUGxyZko4elNmYmVuTk5CemE2UUpQTkgzZl9KbGgzQzlSUlA1MFkzcXdNMEg0TFhPaENDTlhHT1c0cHg4N0Q5Wi12NFN3SmpIQVBRM080VkIyaDFQdW5MMkFLcWNVUU1jM1JfWi1saUJVTEhRUVNwQ1hnanJIWHFvdGE0N1BfUmM4LXA1WTl3aVlZenJiNGxpU0ZOMlU?oc=5",
+     "title": "Malaysia says US-blacklisted MSFusion has no approval to operate data centres"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Lebih 300,000 warga asing pulang ke negara asal",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDh5NDNjSHBCbmFGbDJQamF3QWNSYVd2REd4dTJUSWtobWhMeU1naDEyUFVfTmFvRlRPTFgzU2p6WUFrOUtTNTdjQmtwUk93aWlOMXFlay1BOHJEQy1WOEUzckdnRjhPUVQ0cnVnamRzNGlGOHlLZ3hmSVpJUnJoX3VUbjRyNHBRalBhS29fQjRyZkFLVlh0eUxHLVdlaXJPR1HSAacBQVVfeXFMT1h1WmNhbWtnOXVVQkhjaXdYajRYUWpubk5TMjljSDMxQXJXSERObS0wajducGVXQ1M4TWRXQkV4OVU2OGtXOXJmM3Q0MGJfSjlfMUZ4YmRSeGYwbkZDTFF4Q1B3ck9uNy1sU2R2U1dUMmhrd1dNS1BJTGVTaGNXQ1JxY2JRUlc1aV9tclZuWlM0ZC1ELTdFbXQyZV96aWl3REd1b2M0c28?oc=5",
+     "title": "Lebih 300,000 warga asing pulang ke negara asal"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DSmtBMDAzZW1BckhDWG1OaDRWMlNsRVhEeEhnQldYdTVZYTNST0NoNmRpLVd6bFNSRVR0Sm11SlJOOGwtZDZMT3A3MUNyWHdtbk5jaHJidm01Ykdhc1YzRjRzalZsUVJpME1GWDEtMUs?oc=5",
+     "title": "#dewan negara"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTXVNV0Rva2JzVUh5c0dzQUVCS2k3MUpvbDEwWWZncWY5b0hLMHUzNm1TMWlMa3J5dGV0cXVWQ29fQ1FnSk9yaVl1b0lFWEpVWGdoSHhwNEVwT2ljSGtycmVjdXlVUFl0dkZMbUR1d0gyUmx1Z1VvSXBEZ05EWk5ZOFVyUlcxamZrUjhXUm04MEc5amVTR0lIQQ?oc=5",
+     "title": "Lebih 300,000 warga asing pulang ke negara asal - JIM"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjN4M3lTblJ5UDBXZFdVSW9LM2NHTTh4WUJhN0oyeTZhYzZkU0tFd0hNV1JnaVdSUzZ0QmRnSDNOallyMjFjV0J1STNiNlhUY0xrYjZBUFdDUDg3Wjc0WEM3SDlCZ3MxSmdhQktFNFFzcER6RlBXdlJONEVpaDFNWDM3XzVhTXZ0VXZhekVZdlJxX2NuYVE?oc=5",
+     "title": "Pusara Negara dalam penyelenggaraan hingga esok"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Singaporeans back barring of foreign vehicles with unpaid summonses from leaving Malaysia",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDB4UFEyVjZsYk5nNWdzZ3U2aDVYT1NHY3VqUGxENWxNMUNqcW14LUZRZnZ4RHVFYUd4QzMwNnNzWlpVR1hnZ3dtcDBIQndneDRLZ0l2bmxqMXR0aHlQUVg3ZzRxdUpTTlpGZnJtb01Sc1BFaUZkNFFqM25qTkZiSXlDMHIwUDE5ZHYyR0pqWU1QZzIwZGFjRHZRZ2Z6M2JXNVdBa3JsMWo4ZTFjOWJkMktldHk5T0dDdXfSAb8BQVVfeXFMTllJbHhPVk5hTFdSYUtfZjlLQkJrOUJZeHZ0RXBZRXhzUnZ4UmhOSEdvenB1ZEYyVzZ6aGNKTDFiaFBmVWFWclZ4OU54ZVJPR1FzZG1PcWZyNzU3NGI4Z1c5eGdjVVdoZG9jc0w5aU1KOGRadV9FVXhiMVdOMHR4a1ZXSERWOU1LYllVbmVqTWxjbzB6S3REcHNUMllRMVBDWXZLcEVjaktFeGdzTzNSQTJyYWJydkNvTS1XbFhZV0k?oc=5",
+     "title": "Singaporeans back barring of foreign vehicles with unpaid summonses from leaving Malaysia"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTFVEdmxJZV9Kdm1ERHVCbmF4dHI2azlJcmJDV003U2QxNy1Tdy1RdGN4WmpOcl9QRUEzeTZpWDRCZmI2RldGazlQZjVuRU9aT2R2eGMyZDNWcmhSNE1HNkVNRDlaSmNaVk5KLUV0MXBZcVlpMVRPWHJIOGNvVVRtdWF5cWhRSW95b211cGw5Z2FZUUJKTjJyQy1zdlRUSWlqbFhyRWtfSURFNUNISXhINjFFSHZONkZQSzVmZ2owMC0?oc=5",
+     "title": "JPJ to bar Singapore vehicles with unpaid summonses from leaving Malaysia"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3B2a1pkZndkRG5FSktyQVlsdUNvMmMyMDRlUC1Ia1RaY1psaHRLX3g0dmRqTGw3aFdTbS0wUnF3bVBSZ1JvRGVEcldPTnQ3eGdUdjFPNFdvcFRXM09DMDhaMmk5NDFpMzFCakVCMXZ6MnFta1A0NjctYV9TZ3lUSmdaTGJ3TjRFdVVJLWlFbGdPOFg3T3BOU2NBZTF4b0M0cXBLNU5FbFBIR2tQUWdKVkxkdWV2aEliNnBjQmQySm1odVpR?oc=5",
+     "title": "JPJ to bar S’porean cars with unpaid summonses from leaving M’sia"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWdEVU5NTFM0Qi1kaDZkbWRYZEp1ZC0xN0QtYlBwLWk0bEs5UjJMTVhXN2pIVXl4T0I4NnB4cjZyWVdGUFp6MVczU05ZWXlsS2NIeWIySWM1WGNrUlNvNElXaXBreG9Oa2xlMTZqcnVaWlhEWkltajNmS2Z3QnM0Wm45aTJmeW1mYTNLV0txZHA5bnc4bHdweEMyYlV5bUZDMGV2SDFPS0gyYlJ1MlJteg?oc=5",
+     "title": "52 Singaporeans temporarily barred from leaving Vietnam over outstanding taxes: Reports"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "RMAF drug smuggling case: Only a matter of time before married couple arrested",
+   "summary": "",
+   "scope": "my",
+   "category": "社会",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1haX2JDM3pTYXZ2Njk1NUJyak11Y2dxNDNpMVZEUDNRcVlGVUdaU01UYXAzcmVFX1Z4aV9sVHY4QWVIUWtzdVpuc0M2dGNCUTJ5MGFXMEhWZUxncjJlWjFaRzJjWmdReHNnaUduZUEtTUx6ektIVGUxeFNuOTZJMURSQ3k3R0hCU2J5RkdYZllaRGVxSFhyS1RtR3lXSnlBOVU3Zy1NUFozMEpKazFLbWY1dGlQX0XSAbwBQVVfeXFMTmMxZ3lIUUk2VWhWNVlfU0VPWUY2OFN0b1FJZWNPVDhfU3RCemtIT082X1l6WjhZTHBFZDJQUDhZQk43TW5TRDFHdWlwWVBSbm1WUzJvamJkbDJNajFZRmJLUUxmRlZlYThoUlVRZ29BZ19vSGdnZ0doNmR3Nmh4eXNObU5IUGF0U1NMUDZGUV9EQ0k4NVVKVXVVcDJQdHJ3ZWFNcloyMmRXdDlhcGpxMy14cWtzR2xLcjR2Nkg?oc=5",
+     "title": "RMAF drug smuggling case: Only a matter of time before married couple arrested"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWdMMEUxbk5YSGNNXzVRcXAwWjZWS3RGQUtkYUJpdTQ1WHZuMmJIaHNWS1cycFU1Z1Fpb3RQOGYxSlFQWkZKWTVycmppTG1KbHRadTdCdi1HUlhEb3lBV0RVVjJkZDJGSkJ4ME5uMFhfMUV3SmRrOU1aeWg3M29KM01QLUo1YjhoMW9LM21KZ1UzMkI3OWFPQkF1TnkwN2RJaHpTaGw1SVlZZjVtZnA0Ug?oc=5",
+     "title": "PM calls for all-out war on drug smuggling after RMAF scandal"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3l4ZGJud1dCSElwbEpGVWhCaDFkM0x4a1Vwem9NMXZrQXNwUUxaMXI1bU9WWC1Fdk9Vd2hrNW90VkVOdks2c0kzRl9uUnZjT1ZETkNXVC1HMGo0TjZJUldHdDQ1azF4N240Uy1ESHNQbWhoMnN2MjBwRHowN05iTFB2bUJyLXVPb0xnalFRZUpwUFN6Smp4aXVCeGl3Ty1qSWRjYUpwVnZ4cC0wY2ZmZHYxM0l5RjVK?oc=5",
+     "title": "Najib's lawyers deny photo with RMAF drug smuggling mastermind taken recently"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKblhhS2lpWDNZYTZMOFlwQVlrSkhsUTdjMlNiOEFVV2xOU1diVFFZQjRfTVBBWUdCeEt2WXMxLWtoYmdaYU5PTlU2aEpUYkV4?oc=5",
+     "title": "RMAF drug ring mastermind nabbed in Indonesia"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Tajikistan seeks Malaysian investment in mining, green energy sectors",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNWYyR1V4WEo4clk4NzRWWHFwOFRkOUx3ckJ6aGhkc3dfSTN6Z3Z3NnhRZzZsUnFTQldZakNTTEp6YnB1UXEzLXI0TndaaERVRkRRTTVySk1wNXRqZ2tlU1hSQ2daUHR4QkVLMm4xYkR1N2NtT3lxMTNiNkQzOHNMV083R2Q0QUtwZmFuRkRMYTR3T3hicHplR044Y1V0VTcxNlVzeEZUWjVSaUJ1YkNGRG5MTlZraTTSAbwBQVVfeXFMUHBaaklpTnVqZVRfX0ZnMktpMEpKM2N1a0tlUkdxUVZxQThJVW9YNDh6Wk9oR2ctWjYtTnR3RmgtUkIxYldDaWRCamozNnUyczNwNHoxMGZlRmdidmJfVFloYmZlVk1ucklfUDJXTnhSdGtjc3JNWUVuWWJta1RTMVllbXdFcEZ4T3Jza1VLQkFyNDZ6alBSYm0waWtTU2VBM0JIVVllSmNLQWRiU0hDY19TT2RBT1hMel9TelE?oc=5",
+     "title": "Tajikistan seeks Malaysian investment in mining, green energy sectors"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91NWN0VC1pRnpqS05hV09jQUlSUlBzdU9nS1J1NTVBenlYRlplRWVUVGppSWdfbFBIc1VqQ3dRbGN3OGhTa2RZcTc4a2tPbTZhU3JLbXVjYk9qd0NmS0hsclg2a3I?oc=5",
+     "title": "Tajikistan Invites Malaysian Investment In Mining, Green Energy Sectors"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOG45cUxVbGlBMTlKTVBHcXhqaWFLTmZOTjFpd2o4c3FtczJuZnRTeGFRRTEtX0dzXzVFV2c1amVhbkFEd3hNUXNlRU1IMXM1MnZibEE2MnpyYzF5Qm0wQUpfdG9nWXJKQkFGNHJpZS1SVW1sTjEwdjM4aTB2ODJjWGRQbWhJdWNZamJnbWpVQ3pyOVFaV0xhQXIwRUFOb1hFczIxblBfeG93WU5vOV92Tg?oc=5",
+     "title": "Malaysia, Tajikistan sepakat kecam kekejaman Israel terhadap Palestin"
+    },
+    {
+     "source": "首相署",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORGtaMEVsMUV6UHBkWTNyUGxYUVBfTnlTM1JkTGxjVzFsNTFWeWthSFNTUmRYXzNiTGJPYjZLTG41MlA1NkVVQndGT2xqSXNFdUFKUVZFcHc1c2hMX2NHaHJRUXM3Qk9hNkcza2FnQWk4dDJFRlNIYnFlVGtaUTRveTRiR1RTMHJXX1gtM241UEI0VFl4R2dZQmhPNms0MWJRMzdZaVVtemU4SS04YTRpRlJkS1pHWmZ0cXgzd2gwUXFsbG1FRlJ6MUVEQQ?oc=5",
+     "title": "VERBATIM TEXT : PRIME MINISTER OF MALAYSIA AT THE TAJIKISTAN – MALAYSIA JOINT PRESS CONFERENCE"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Jangan roboh kerangka kewangan negara, pesan Amir Hamzah",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TZDJDdUpuc1VmcTJXODhZLWlHdmN1ek4tV0liMkdxS2FRSXRkMTNUalhDUkJWbE5QSlROT01PZjNKZlZ0MFNoS0h1cVl1akU4bW5aVlhHVkRPYVFxcF9HM3Rn?oc=5",
+     "title": "Jangan roboh kerangka kewangan negara, pesan Amir Hamzah"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wUnNlOXBsUVdvSUhWSnNhbldvcHluZVZRMXhNb1QzNFplMU8xNXJyYXhPMmhLbFQyWE1fcGxxOWU5dkFtN3BvdEhkYzhDdkxoUG1CWTloWl9lTmRB?oc=5",
+     "title": "PM Anwar Expresses Appreciation For Amir Hamzah's Dedicated Service, Contributions To MADANI Govt"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVJTdF9LM0dWMF9OMzA0YWRpaGQ3LUNUQm9lVTB0ZWxMdl9uWVRRdUdaM2l0MlM2clV6Tmg3U0Zob1BjbEdENXYtc2pTb0VtYmd2YjdNRGZvVXFQQlFWWDhqLUdzcHl6QUcwaDc3Mk9DcW5BZ1RMMGFGMWNCckc5dWs0VnhyT2xyeTF5WmJzdzlUZExtcHN5bTYwVVQ1S2xieWpzV3BJZjQ2NDFZcVVYeTg5UXlOam1ESW40UQ?oc=5",
+     "title": "PM Anwar rakam penghargaan bakti, sumbangan Amir Hamzah kepada Kerajaan MADANI"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zaFJYa29weHcwd3Z2WE5zQ0t1Tk5NX2Y4MGRHcW1LRVFvR0p0djVyZFFrdFlDdmFGN2NEZ1YwUmo5TDg5a0tSZWg1Z1haT0xNbkN0OHIxVGladVBxdzc2STloT05OZXpraDFkbVlTS1pFQUZaWkcxNWNEWQ?oc=5",
+     "title": "Terima kasih Amir Hamzah – PM"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "TM ambil alih Menara TM",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGhXZDdNY0JxRE40bGkzUFhIZjItT1JrRkl6Nnl3cDFoN3FiRVo0cWdYWTJocC0xc2tRNzVfbE5OTXhONlV6b1RuZE9HbzBlb21BZ3ZZVFpWbmZIbENKSE9ZNE5vYzV4elFod0tPMEZITGJub25Td25qblVKLXpudXhOR2JBQmx4anfSAY8BQVVfeXFMT29ZS2VselVYVmdlOEJYOHF0RlpGdWtaMkdyLU42VXI4cDd0aDZoYndZS3Izem45VWdFQVo4TmxxdUFyTE9wMTA5TVNlcnZ2ZkVqRWlkdWg1ekFXMFhMRnExQmZ1VUZMMi1lVFVUUWg5ZlZUakVnVGlDczBCS09CSkZzekJaV01BQVU5eTdSNEk?oc=5",
+     "title": "TM ambil alih Menara TM"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGJDRGpDVGdabDNvZTdVYllmOW5vZzJhU1lXS21zYzNpYUJyRlUzRksxMzB4MzFobzlyc3A5RU5LRExFYnV4S1diQzV5ZlQ5ZEZQVzBqdDZ0Mi1abE9zaXR3bFd0MHJUT1E2R0xnMTlXRkFCcE82MFVUODJZOFNjcDBqMVVQY3ZqWjZEOEk0SjBrTzJtcHJxcDc5M0N1TElvTEhKbXExOHhNbEpZMUlHYVc2THQ5WjZPTHhV?oc=5",
+     "title": "Telekom Malaysia to buy back Menara TM for RM365mil"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QNGs4WTlGdWxCWWFxb2dqU19hVS00LV9aQzEtVzJNaW45bHgwOUY3NzNjZE9EaXprdk9Lcm5QX29ScUhFc09CNEtrWVE2QWpj?oc=5",
+     "title": "Telekom Malaysia to buy back Menara TM for RM365m, plans refurbishment"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Cyberattack forces Petron to suspend fleet cards",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVzZxaV90ekdNT2xia3NEeUtCVXo0U0Rxa3lwbzNLc1h5SDRNQlZrbElnSEN6NGZRVEZVdXl4a05ram1qd3k3eWppSXlEcXk3RmNJUTljRjF4eVJZaFVkTU9nSTVnY1ptOVFpYjFFaGMwWnRYYmtudjVycE56WFBLV2pUeFFJVnZfYzNmTW9yRWJCQXhPd0VDOEpoN1rSAaIBQVVfeXFMT1JqeThFc3N6N2JQX0tidEJOczIxaFpqMElvdHhaZTY5WU9ieXhGNk9PQTNRNmQzOVJNMkliRVNoNWhsNW04UC1nVi1oV3hqSk50bmFhVU1ReWlZTTRHaEh3ME5Xakp2NnVMNGVqWDh2STRKdmdfZEJzYXpwWUp3MTM4QmhXV3liaUVZNy1ESjlXb1haWUhZU3BuXy1lRklIVlVR?oc=5",
+     "title": "Cyberattack forces Petron to suspend fleet cards"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2FPVGV6dmx1bHVGb2NxNFBZOGJlcm9ZMFJmM3Z1UVJ0MFFRRDU5NnR5ZnFhTEJNYkdVM19OS1U4VXVKTnFScTJNNTdsbWhvOEV2Wm5Fd3hod3JqMnB0QktsSW9VbkJEaWhVbjhLazlFaThmSnV4MDdaeUoya21nQjFKa2VfY09JdUdJZ2JmbWxuc21KU19BdUNjY1k4cjE5aHlmM045eTZzMGlodm9qNjZsMk4tM0FGM2FJM09KS1dhaVJWblE?oc=5",
+     "title": "New Zealand central bank shuts down website amid cyberattack fears"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
+     "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Is Malaysia prepared for an increase in dementia cases?",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXh1d3dLeXo2MlR5bGx5NFJPbFlPcXp5N0JLLXZzQzU2MV9wN3FCNFVaQ0JyWU54cUN2RWpnMUlnM3M4T2pwM05PQnV1cjl0U3M2Q2dCWDVOYm85ejZPeFZNdlFVeF96UkpFZEhGbnlGMWdLWGZxNFl4aG45YjNKMVV0S0hGUHVIWXZ3UWpGOHl6QmdKc3hZcmdadWxzMjFZQ3JjMTl4em9XS0lXY3c?oc=5",
+     "title": "Is Malaysia prepared for an increase in dementia cases?"
+    },
+    {
+     "source": "国家银行",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdGZxeFJleGR4bEVweDJTSnJPVHk5RlRjYy1zZ09ReHNwQmtYQ1lRQURicHdMY1Ffa2NSR1A1UkFjOWpfYkhaRG9aa1FsX0hKT3pDc3JJSUtiLURoUU9XcUpLWjBGdC1TajJ2TEpIMFl0VnN5MzRGRzQ2dTZLMEtSSWc0eDg0QlVKXy16R2hsTjhPV1BLdExDZ05JWmdpTTQ4VWZPWml0Ml91ekFJUGxZb0hLb1NYV0V2dFJNc3BrX083dENRa0Fud3lQV3J1V0t5TjBXT2s0ZDVoUQ?oc=5",
+     "title": "Distinctively Malaysia"
+    },
+    {
+     "source": "统计局",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYUZUakN5R3JmWmJsd1FOZkVJU3FrQ1hzblZleTZKaXQ3RkJDMTlKb3dqTndsRzJuY0swYTUtQXBjSkV6WUlaWmZKSzdxeWZEVTlvS29GYnJtVG1JdFVfN3ZseWdEbDNOeWlPVjg1cGZ2X3RjR1U1QnN0Sk5jVXZJSld4clc1bXJuQUFhX1JUcEExbFVreVh2ckh5dw?oc=5",
+     "title": "Department of Statistics Malaysia"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Penang Umno rejects offer to retain single exco post, tells rep to quit",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcURsMVdHX1NRNkgyMWI4N2RVUGdFN1dtb19lS05QbGR3Qk13OTVwRzd3WVoxNW1Gc3B0M2FhOFpjbXFIWTdxMklPbDAtLXFfclZjb2otZVlpclZoOWduYUUtcDZQTVVRa054QUYxWGpiaWV2ZW5UcTFWWjRVMUpwa2gzNlpMeDNfN3JZbDBNdk1DM3pIOTJLdFBOT0FSN3pUaTNHLWQzcHBlOWF6dGc5eA?oc=5",
+     "title": "Penang Umno rejects offer to retain single exco post, tells rep to quit"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXVhRFBhR2l2TUNUbE53V2ZMbmh0a043QmMwVG9wQV9pdlVIRi1YbUlsckJ0b2tBQ21wVmpkNGlJOFZFWHlGOGQ3bTYyclBGbWNCel9WcV9TRFMzN2dRcHlvWV9yMXFzX1c3TEVDMHNJWFNMMzFVUVk3dUhSNlUzRzVJN3pwaF80Smg5UC01Si15QWxZYmFlbWJqX29pREtIaUdJMXgyQ1hZdEw3bjhCUHdHR05Kdw?oc=5",
+     "title": "Penang Umno orders state exco member to quit post"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjBRTXplUFJOQy10LXhHa004d29WWG1jbWpDX1hBLUR1YzRFUlNWblVxOHpnTWlYekpyUGlCZ0NVS1JIUE1Md0w5WDdpWW1SWjJ2RU5tanhMUjQwcHlBVXQ4SmllVXNiMWJ2NE96T2ZzN2tlaGRtMl81MVl0ajFNdmhzVUhuOW1aRUh4V2JtaklkVURYMms5VTN2WGgyTjFLVmNPZm13elVtdHpSRnZGYS04b1ZnY0pmcWFUeg?oc=5",
+     "title": "UMNO Pulau Pinang tolak jawatan Exco, minta Rashidi letak jawatan serta-merta"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "'Don't you trust me?': Anwar downplays succession talk over finance minister II post",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1lxd2hMc2FGMXlPM1hWOHBmcDRvakxhSXVCS2YtTm9HRFhOZFV0N2hMNGljVTJ0VFl0MTZwVWVRMEE1bFdSRUJuNjVydFZ1WmdLQ082cGo4OHBiNWVKVTlNMmRrNVZTZk9ucnJldUFXTWZpblpDODB1WFpBcW9sWU9CQ000bWh4ci1tbzVVaEJROWZrTFdDQ1ZXVEdLN2FQUlA5bkd1RmVzMHVkamJiQlo0NGZtMmlkSmVKTw?oc=5",
+     "title": "'Don't you trust me?': Anwar downplays succession talk over finance minister II post"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFl6TnRCUThfcS12eU5BbXRHRUZfTVFQeEx5QWpjbDFxNDhveUt5QmFERzlCYkFHeWlZTWhETWFqeGZad0RmMW1SbG9nejhCNTYxOXNWTDV6U08zbVBDb1NDWkpFLU1rWEp2V2M5d2o3Q0VCTGV5dkxMZmpqcnZZTV9oc2p3aVc5TWc5YjZ5QmRLNnB5ZWhmWGd6bE9uYkVVY3hGV3VwRzFzWXY3ZFFuTUZWMmI2QQ?oc=5",
+     "title": "No successor picked as finance minister II yet, says PM"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NbmwxMDN0VFB4MFN6eWlaN1BmX1ZwVHhBNmJkQ200RXpJQ3BTRHBJUzBFSE5KaS1IaXpSUGhWWGJmVzcxT1JqbEs4Mjd2UXFuLUIyTk9oSjdRVlRK?oc=5",
+     "title": "No Decision Yet On Successor To Finance Minister II Amir Hamzah - Anwar"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "No plans for nationwide Waze ban, says Zahid",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUh2R3VUd2dnOElLR3ppY2hVTDJnV0pmcHBLN083bEU5R0lVRTJUX0QyODZDS3F3blo5MlAxdEtWMmJSeEVrTkhseGRLbUJ4clBJZnliNmpGVzNIMHNuLVkxMl9oeFFXei1wcm1lT0QyLVFXQUwtbC1hMERDajhJamRJUnlPd2ZZOGQ1cg?oc=5",
+     "title": "No plans for nationwide Waze ban, says Zahid"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoOGV2djRWSTZuR19vUUFZRWpGYmJVM28tb0s2T29tbDNBYnY4Si1EXzAxX0pkbkpLb0MyVEFCQVRMUjVnOUJ2NDNCWTBuRF9GMTl4MG9vWEVvVkoyN2NIYjFR?oc=5",
+     "title": "Tiada rancangan larang orang awam guna Waze, kata Zahid"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xUm45TFVFdWFqay1RU3l1NzV2NDV0amo4YTA0c0doc3FDMnRJUUFiSElndk43OXdXdlQyMFJmY19FcDR0dEVYNXpFbHJ1dzVh?oc=5",
+     "title": "Zahid: Waze ban remains limited to civil servants, secure national navigation system in the works"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "News",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rSHhJQUo4QUVEdVFGNEUyc05BRG9OMDJubkphTHZDOVhQWkczX3hNV1VtQWRUYUFjWmp4QTdLeGwwQmlLRjNXOGhOS3ZBbnNSajJaWWVB?oc=5",
+     "title": "News"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0FObFdHZkR0SU44bHVqR19SMWN3UTVXRWNINkJpOERBMFMyZ0Rvd1o0SFRyMXJYZE1iVmRtY0IybzVSNVhuaXdwQlRzT1hUZ2pIQkxnTHZ6U3JYbTczV1RmVGludUhTdnJtam9mRDJoMjF2TTZmamVZbkVjYmVNa0xQQVo4UHRiMFRhZA?oc=5",
+     "title": "Digital Newsstand"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQWtPTmdmZ0JSMEZoNTBFZUxHOEx2MjdZN2FSaDZSMUlrTVBCckZXdXNYejRxUk5zN19nbVZrR0IzbndMTDhrQTlvM2JQV1FodEEySWh0TlpTYjdvMHlIUVFsYlhwdmkxODM1QmlycTluMlFOTGY1T2RnQUNuNTBDcHBSRUJORWtWMEtRbnBTcF8wWEx1aHNRMWJRTU5qeGNiR2c?oc=5",
+     "title": "- AP News"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Russian strikes kill 4 in Ukraine",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 7,
+   "owners": 7,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmhCZTdmaFRBVWRESnRMUDJVdl9IY2hrMU9FUVNNb3NHZjhKREd1X2hOS0lYaXNMYnZxWUhXSHg0b01DZ2NVMVdGbXhuamliZERWOVJlWmlmektOalNFUEk5N05QSU5fMzlNbF9faFRQSm9yeUFlcEZXYnVVbGlLYzJFa01nWVJCMkREbDd4WWtoWDI2czI1QUQ0OA?oc=5",
+     "title": "Russian strikes kill 4 in Ukraine"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yQUM5NDZQbDVxWXR3b2hpQkViN0F2OEt6VGtfeU9QcGZPbVM3dUU2MlZWdzhqdG9MVFBWUlRwUkRTVjU0WjlTcE9NZ3FMUUszM3Z1TDhoR1E?oc=5",
+     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
+     "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF?oc=5",
+     "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9iZ2U1SHY5S3ZQdU9rTWlON3A0X1pZRTFGM3FLcUI1M2lONEJlOG5IdERoN25DUURsUVNHQXBVVlAyUGI2Q1dHczVJU1BGblN1UXV6SmprLWZJdGlSbDlES09qNHhyRWd6LUw4Uk9ZVTZRRUtKSmdUdkYzcmlsZTlKc2ZUZ3RFd1FubkozREJwM3h1QXduUEw0ejVLbVViMFdTSmc2MnNjeXPSAbABQVVfeXFMUFB6S1FwU2VwLUM5YWJ6bWRMZFdBTF9rQWxKczh3d055Q1laWnBONVM0ZEM4MGJkN0I4WkNfdHAyV1hpYmk0N3BCYWk5N0xFTkJRTFdLVl9VRVprOFkwb1ZBTUltM3BfTnBKZXpRbzAyaWcyMDhaYUtrVUVyQk5RSFBvNVpMaFlfMlpVWDdsaUtiYWlPLXVEck9ocUxJYVRqbWxab1BDTVoxOXpxWGE2Skk?oc=5",
+     "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzhQckE4V0lnOWY3UjhNS1dfRzE5U1pObTFyQUpWdEw3UXRYcFU1c1VpTTZOYWJrWkZpLUJNMlY0Y3M5MFhHeEljeHVHVmM4T0Z0bmp0Uy1rQnBOdm5wajc0S2t0ajJsbEkwTmNMRVAzWnR4cERKdFFJUnVveVFCbXBxeVVPalMxanhPNEhnS0kzZ3pPUER4LXZFUQ?oc=5",
+     "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa2R4dGZ2QWdYOXdCRkdRX25GLXcwbGEtV21FaVhFck45Unl0bWV0RUdtMG1WVkd6aGhlS0ZYVmdRdUtTUXBya3dXQUM4RmlKYi10NF8wY2hOSVpRWmNCa1E3VDRpTEdUOWJqTnhKTVhYcXhmSjVJNDJRV0ZORnU1RGI5eWdfWUlYNjMtcVFjdUstRUFW0gGUAUFVX3lxTE9odFlxdHl1QVd3NWxNZDNtUHVMN0swY1l2cWJqOEYxYkNRNUFHRldfb3NndnFKeWw5RDlXNngyMGRzaDgzQVVBSTdvSjhGV2FQVkRKbHBJWld6VUszSld3LV9iVXlqWTR6RGJmblFWaHUxdzZXSlV1S2s0dWF3RnFjNjhkbjVvcUV6Wmo2V3NzZmZ1NFg?oc=5",
+     "title": "Ukrainian general among those killed in car blast in Kyiv"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Dua maut termasuk penyerang dalam insiden tembakan di pusat Islam Milwaukee",
+   "summary": "",
+   "scope": "world",
+   "category": "社会",
+   "importance": 7,
+   "owners": 7,
+   "work": false,
+   "links": [
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaWlKbXdiNExnTVdJT05lNExFMGJQUXg5eWNacVNvR3BEUUx5QUdtdUZGMGZJTC01a3NSbUVLQTdZZmNLamtPd2Z4MWRxam53RFdKZEFjNzc1WjVqSEV0Z0tlejdWNWVwbjFLcm1FaWlFZ01jb2lpOHl1VWRraW9xTGlUYnBwZllUamN1dW83WTRlU0NMQUJBb1hmU25Ua3ZrbzhDRzFuWjhRdnVURUxLUDJDRlRQdw?oc=5",
+     "title": "Dua maut termasuk penyerang dalam insiden tembakan di pusat Islam Milwaukee"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
+     "title": "Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+     "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEIzOFdRUmxNTzk3WXVfd2owN0l6SEktd2RQdlhVR05wV0UtUXNESHE0Q0RHZDFyQXhNZmNTYzlKTGNLNlN3a1dhYUR2MFZKSFdldzRuQnFBbmlZY2lTUlRBTjJTcGNpU3RWUHhfS25GRVAwRzhxWnczSGZCS3hwQ3Y5NUZ3NUY2LVI0S19vRUZZb25zMUUzVl9aeWpJeEl2bUdCRURUdngtZGUz0gGyAUFVX3lxTFBVNnJEWFh2T1daQXEyanYyY0ZWanhBLWVKbndid2k3Zi00eVkyTUxxNGNWWXZvTGxBVUVnSGx4TDVBNEJEWkx6RGw2dG81VE1VMzdleFRQN1ZzcTVGc3Zuc282V0VldGlyLVA0SVZhSzdGUGFDOGp6WkswNEc0TkdsRGVHTmFYNm5oU2JDSHdvR2QwbEFsaFpfZFhNVktCVGRGbWdSTGxGcHpPV3lscU9PM2c?oc=5",
+     "title": "Two dead, including gunman, in shooting at Milwaukee Islamic centre"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3FVLVFqZXNaVXBkc3lRY2hxTlozTVFCcXJ6OUM5V0p3NDQ3ai1ZVlVIaElnd3dvNzBpa3d4N1VoelNieVFFVWJnS0RlUlZRMUlEWFp5QVUzR1F6UnpfYzB1RklTZjlqWFdBWVRxc081dTdobmRhd0RrdWF4X01HNkZ2YVVEX21ydDFoR0h6MHZkUVlYR1BRaUdhSTEtSmVpMnVwaFhQcTF6aTQ3?oc=5",
+     "title": "Two dead as gunman opens fire at Milwaukee Islamic centre, police say"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkVFMDlZU1JiVXU1clltT2xQSnFaenBxVElhdFJTSlRsTnR6SkVjV01HUVl5T1lfOVh6UzlHY0NJNXZLeWJlNW0xczh4N000amNGaHQ2U2FZMXVPRmJnaUpFVnVoUWRWcXlyQXZNaDJZSTV6eDVGRGZYZWdKZGZZNERJSExqb01K?oc=5",
+     "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlo2RDYyclo2U2ZtZVItUXF0Q1ZlZVI3SHk1Y1BndWhESnlyeHRQdTFqTlA5ZkhnMkJadS02V1MxaWdCYkxkOXBSXzRESlg3RThYcjFaYTA4SjM3SlczMEZfSzJNcDdzNGRReEhIcms5X0ZkVEt2V3R4QVd6RGwyZzJNdDRtX05iRWZNTTdvcTJ1XzNmSlHSAZYBQVVfeXFMTmFRMVBpc1R0WHZ4NUtXaTlLSzRYUVNZNHF1TFcxeHN4d3h5VzZkX0lYWTJlc1lzbVNuRTFYRVRjV3ZnaWVheVRDQ0o2ODlMODRFaGZya2NTRlZBN0JOMHlRN1pDam9aaWw0X2RmS3ROUU5FVl9xVGxqTURDODc4VkNfWl9SRFRERjhGdmplYjhfYzJ5Y0x3?oc=5",
+     "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque, in attack that targeted Muslims, police say"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Israeli ex-PM Netanyahu urges demonstrations against new government",
+   "summary": "",
+   "scope": "world",
+   "category": "政治",
+   "importance": 6,
+   "owners": 6,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM25xaUgzSDFrUzJnM2ExMklmTFZCRXhsTUtHaVpyZkh2ckVkNFc1SWQ0NVMzTV9LOEhMUldBcEpoeExabjdKekV3Y1pYX0ZXWWlvSTBnZkh0YlUzZnZ2ZGRLYnhXY3BkcUJCSlVVcTMzX3NjelQ0YmlvT3BGWXVNWkpQNG9Xbzh5R1hpc3Rwd3BzV1ROMUFPVmZwNDhzYWt2VTVhaVlWZ2QycnpjY29GM18wNXJ0Vk5jbWfSAb8BQVVfeXFMT0dKeEN4bDZGejRoWTVkT1o5Z1A1WFdTZXBkU0dPcUl4ZE1HUVlPTWdnWmpZM2d3QmpDTk91X2dZRmQ4cFhUQmNHZ1JhOFdBZ01QOFdFS3pRSjIzWnFFMTRMdC1talNIS0hpOFFsNDVvVGoxbUZhVkRvR002bzFsQXdzZkJnT2lIQUFYejVZV2R5Tko4OHB3c195OHpfa1JlWDV3MDEtRjRSZVRpb1dqanZib05JVDZuN3VLeFN2VTA?oc=5",
+     "title": "Israeli ex-PM Netanyahu urges demonstrations against new government"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5",
+     "title": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+     "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHVKbzNXV1VhNDM1NE1ESHVkajdjeDRnc2J0M2ZHZFZfUDNKOXFfTnV0TGx0ek1vZTkzZlBFd0V4R1pLcFl2MFpJYk5VTGdYaFNubE1uQ0ladXRNT2FCRGtfZUxYWDNvY2hmcjlHa0htYkstNy1NYTRkVzM2ZG4xVnZydDUxckVuc3BtaTdyM3AyQ1ltVzRVZjNNWWJySkY2VFZta2ZaeVHSAa4BQVVfeXFMT0dEWmJEeS1IaTdOXzFlZmJsaDhrU05yU0czYTIwUFl4MWVqQkdXNV9mTGtDMW5TQ2JYYm9ySnJwTU14Y1BtSEM3Y2hOYUNQMFZXd2JPQUlZdTNaQnFfVTlFazNmX04tX29yT19xTktpY21sVkx6S2VIcVpka3J5QTlRX0lZa3NuU2pMQTlkN2ZuRUVjTUJnbHlQemN5RkZxbmNDMElyVmVZMS01UWFn?oc=5",
+     "title": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZTRydFJLaDVJcm5uMmRjRnJMN0JBNHMzMU81YnRtcV9ONG1yYlNyeUtCV19fWkc3T0tjQUlrdWh5LVRNMENkb1JlZGVHR0pHdVBwb1lWamh6dFJUeTdkOGlnYUhQRjJoTXZRZ1M4Nm1OYmJaSFNnREthYThLY2Jra1lDQnBJQ2pidExPWTA3YXlocTAzNlIyUFJ4QTl6LTBkS2hjVF8zd0pOZkwt?oc=5",
+     "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjM5MjZOeDI3c194RXVTQXJRYWUxak5sQ3Z4dXlYZDd3cWhYbktzSFlYc1dTNjcxTFFhTmVtTUd3WE5JSk92aGpQalRITGV0UFhlNU52STRpOGhvOExvd3pUT0hUQURwMWtjQ0l1SXZKa2IxWFprekhHNjZJakNxZFNnX1RSbHp4dGtXNFBpRzJ2a1Jpa2tVd1RtVUVlTFhh0gGgAUFVX3lxTE1XamlPQzRHclhoMzFMMXdrcjZkdGFfSzBaYzQ3MXBMOFQzMElkNjdPN3BmMU1nOUJ2dDhFWEtiejlPSXppNTJwbmdZbnZyaFZ1OWFRZ3c1QXdiYmNJQThxU1F5aHdCdE93Q0tiRHFDVEdhOEFNVHN4b0VwMGxRQ2JpcWZyYjQtMUVaZXMzQkl2QnVwY0ptaXFnRVo3ck83VXY?oc=5",
+     "title": "Gadi Eisenkot sworn in as Israel's new prime minister, in Knesset vote that ousted Benjamin Netanyahu"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Baby monkey Punch, global internet sensation, dies in Japan, says zoo",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jOElvR2NPeE10OXF0N05oU1VTeVNUQTZKWnhhaGpuVDlROXJBUDRZQmQtVXE0RmVqREF6VWwtV29kVUVCV0gwQkVmbllIR1Y1aWtYczVlUlZFVFFHbDFqTlBR?oc=5",
+     "title": "Baby monkey Punch, global internet sensation, dies in Japan, says zoo"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DZldaMXBaeHVlNnV5VVpsMDV2RnZFOFN1R2oyeGNPTGZPZENraDI4X2NJcnVfTjNHZXY2WXFVLTlLWkxPZURKUjVzY204c2xSbHlTSkxPZkE?oc=5",
+     "title": "Viral star Punch, the Japanese baby monkey, dies"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVk4b1pwODNDYXFEVkI4Q0stNmRiLWNmOHpEUUItaXVvV3lzYUNTT3h3NEJZWE5iQVptZDVRRFJzT1BoQVRraUlwYlJGM25udzh1TWZUTFBxLUdjSmhmakdmaEJzUjRESkFicDhVMU5OakVmakFudDZzbXI3aEdmTndKX0dUSmRIVU4w?oc=5",
+     "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEFhSHg1RVdCZlZ2SHpCZmFNZ0dWNGthRUxiZGZfaEZYSVRqN2pEMEhYUjJvTFF3dUFPbTdFeFQ0MXZuVWdQdkxOc2tJTEhPMHdrRWJJSDdUN1pCM3BXZTNnOHB1UVgtc2oxdjlla1JpZFFRbmdJTm9GRlF6OVJRdVF4Z3QwclNSc0E?oc=5",
+     "title": "Baby monkey Punch, global internet sensation, dies in Japan"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ac1Zzbnh4QlVUdjVXQ19LR2t6NHB3aDRqMnk2T01DRW1jbEI0ellaQlNDRjBHTy1RMUlHalNNblFNM2pVUnBOUkhrMVVIaWJ1amlMUnBDQm5kMFcyZVNxQjZvb1ctSmtOQjV4UGUyZzBUTG9DbUVfaTlvbHhiUQ?oc=5",
+     "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HaEJqNW5tM0lGdUl6ZDZoQXpUbWdJd1FCZ3dOTHN4b3RzZFgyM01kUGpvdVpycXJ4V2FpRS1IQWU2YlVkYk1STmZJRzJQbEJFc0V0dVU2TXBtNXM?oc=5",
+     "title": "Anthony Albanese reassures Australians after high profile cyber attacks"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmRyLWJqTWxVY2NlaU82X2hmcno1czlVTFVCbjRKTGtfcVlkSGJlVS1qNmJLS3MySHlsTW9fb3ZkalY5QXJrRW56c3FrRDNSdW5DdmhHWF9MUnUtTDVNS05RMXFUc3EtcUowMHlDTy1lVFRfQko5MnVTV0lfZ0lwUnJscmptaVJTNVh6TlB0M25IMklrS2tXci1EODBkSjZlcGtycURKcmowRlBkbHd5N3gxZExEMTVoZE1lVTZwX2pGMEtmUUhwcA?oc=5",
+     "title": "Australia's David Jones reports cyber leak of customer data"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXpkMmFJQzZOMnkzTWFtOG02MWh6bnpqbnh3THY1YV9fcUo5TDJEUF9SVEQyTjlOclZrc2UtTENyUnVEWVFremhDRDY3Q0o5UVNKYTN0SEI1c2g4YjJrdVBFV056S1ZwVkt1VTZxNVdCV2U0VXRRc0JXM3BsVVBQbjBRRHJ4Qjg1UnYtYU0xWXZadw?oc=5",
+     "title": "Australia warns cybersecurity threats 'accelerated' by AI"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQazBGWmJ4Skw4NFJ0Rk9jT2dFa0lzUF9oQkE1Yjd5alV5cThIY3JpcXY5SV9wZy1oUHQ5ZHZIV25ZRUs3bjRKN1ozYzhqUllJQXp0YVZKWGJRZE5FRUhvYjdsc0pWc1FmNk5TTTkyOTlJRHd2Um84NmRIOXZhNmN5eWRmNlV0NllxdkxmdVNVLTVuclhMdWRmR1FfaHRwWTd4WnVnZGpEXzJCajlSbXlkWjdaNmJXYXhvcHNMUk5VUUYxLW42QnNEeGV2YkF1SUp4Nk52b2VpQUJ6eWNObFQ0Tlhn?oc=5",
+     "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Indonesia to elect new vice-president after Gibran ousted over diploma scandal",
+   "summary": "",
+   "scope": "world",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": true,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2xQV0hvNDZDTVllS0NJcm5HTmJSaDRtTzQ3bk1nYWVnbXpEWWVsaHZsdWJCZjJJMU4xeEhkYjVWU2pla3lJWE1lSXM4bGRLcDlrakdZZTJobWp0WU1lMDNnRUF4bzM4cGVKT2FPMUlRY25VMnBsMV85ZlY4QTZFOTVSWUh4OW5Nak9jS1lHQ2otb2hhNUk0OWNyRlNyb0N2Z0k2NnVfUmMtQzR5aDlwU1dXR0pKb29ZVFE00gHAAUFVX3lxTE1OYnZ5RXNqRHFuVU12ZHlZdTlKZ2xjckd5YVhJbW5SZjdVSUFFbEhIX1I1dnpyM0hPY1RyZjlUZDIwS3RneHFsNFFNZjJrekdpNEhmWlQxMWhYdTU0TWItV3VNaUlzMEJ5OFpGTU1QVDRyWUlpalhmZDZCQ2VtVUMzMVpSMHdKS3lWZ2ctYU1xcTB6bl9LVW1BbUQ2Vm1jZklFM2RWM2JvUG1RLVhaVTNVWnJ3V3ZJbjZLXzRlclE0Vg?oc=5",
+     "title": "Indonesia to elect new vice-president after Gibran ousted over diploma scandal"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnVjRUFtelJQMzdaUVRVbjlWMjNqV1N6SzZBVkRnSGJHTDBiNFU1V2ZVaFM0c1B6X3FCZTJnTEE2d2h4ZThWazZ4TDB6bDVrMVhfbk5SRHZnNG1xZTkxeGJ2RDlVYzQzeDVtMjR4dmV6VkJneGJ2Y0xUcl9YVGR5TWtDdHJNX3pQYTdrY3lUYUFPekUtbWVSb2Y0QzlzbUduUVE?oc=5",
+     "title": "Indonesia’s parliament elects new vice president as authorities probe alleged plot"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDZSZy04Z2t3Z2t6T2lnYjBSeDlObzkzdGZUdGtnckY2bXRjbjR4Yks4MDFHZXo0TktwTUZfei1wNEtMVHhkQjRKWDBIcnAyZHNtczZBR3BhS3hiOG05SGxFU0FieGRKblpreko3dzAwUzhCeXVlX29XWUZvYU5hU25VYXBtNEVuaHZoSENLdlpXZTQ?oc=5",
+     "title": "Agriculture Minister Amran picked as Indonesia’s new vice-president"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Huang apology fails to sway lawmakers who say he acted too late",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwLXNFWnUxbzdxcE80OUx6ODhGYVdVc0RncnJqQ3oyNVBFczVCTzFESmx3dExfemYwYnBVdWtpVnpOeWJ5S0xZcUFKaVl4UGow?oc=5",
+     "title": "Huang apology fails to sway lawmakers who say he acted too late"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
+     "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVBZX2k5MkNScE9yb0NzbzlVTG1VV3RFbUhJUUdXQXpFZkxWeW9iLVJ5WWloQmR4eHFkZXZoV19rSlowcE45V2N2Mm03OXN5VE0xNVpIYUYwbmZ6dXVZbVp1SVk1ejQydkRIVmJtUWtrX1JKNlRMQUh5RFNvTHZRczNqZTRfY0tSekZMWnozVjFiNTJVdkHSAZYBQVVfeXFMUDFuWHNtSjJWZmZIcklNaDE5NFN6ZVZWOTVsR0NjSkJ2anEzc3dhSU1BWDdWOUtIV2MzY2haN084YkRBbkxhMi1MSmZIbklIenZDbDQxM21YcjRyRVA1SGt1QXlPZFBmZUc4d0g3Z3h0Q1lGS0lfN2VwMXFUYjBST1pPUVBqVDliUUFRQnB5X01XZk9NbFJ3?oc=5",
+     "title": "Nvidia plans to keep ownership of some AI systems as US lawmakers press Huang on chip smuggling"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Senate moves closer to averting US government shutdown",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5",
+     "title": "Senate moves closer to averting US government shutdown"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5",
+     "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjhQRUhjSFFKR283Mlg4WDIyWVdzR2lWMlBVQjZhZHRBa2xlZlpGSkdMUVE4MUlyenJTWllfdUU1V0NyVklkX3hnV3EwVVA4SkxPRHR0dlNKVTV5X09sWk11V25faEVIXzNEb0RfdFhmSUFYVWVlTFpkc0ZJTGMxYUkxbzlzWGZ4b25DeFE4QzFFY0pVSHNDYdIBngFBVV95cUxPNmFGb2JOR005dkt4MnJVZ2E1WXZ1ZXhaVG5pbE9mN3liNDRGR2ZydU5ZdGl1bzJCUEVKMGZpeklKME5pTG1lTWdwZVVySUNvLUxDWlZJczBwTDFOaXUtamRfZDFmVU9TbXdlRkdma0pMaUtTMXpWenZ0dTl6LWQ4NGYtb1BLbWJhV1JzV0NuWV9aTEJuRWIwYnh1MXFSQQ?oc=5",
+     "title": "Will the US government shut down? Here’s what to know"
+    }
+   ],
+   "new": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "name": "2026-12-15-evening",
+ "kind": "daily",
+ "slot": "evening",
+ "time": "2026-12-15T03:55:33.650454+08:00",
+ "items": [
+  {
+   "title": "Kes Kedai Emas Sri Semantan: Tiga pengurus kedai emas ditahan di Terengganu",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://www.bharian.com.my/berita/kes/2026/12/1760538/kes-kedai-emas-sri-semantan-tiga-pengurus-kedai-emas-ditahan-di",
+     "title": "Kes Kedai Emas Sri Semantan: Tiga pengurus kedai emas ditahan di Terengganu"
+    },
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/14/promosi-kedai-emas-sri-semantan-pempengaruh-turut-ditahan",
+     "title": "Promosi Kedai Emas Sri Semantan, pempengaruh turut ditahan"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://www.utusan.com.my/berita/2026/12/skim-pelaburan-emas-tiga-pengurus-kedai-ditahan/?utm_source=rss&utm_medium=rss&utm_campaign=skim-pelaburan-emas-tiga-pengurus-kedai-ditahan",
+     "title": "Skim pelaburan emas: Tiga pengurus kedai ditahan"
+    }
+   ],
+   "new": true
+  }
+ ]
+}

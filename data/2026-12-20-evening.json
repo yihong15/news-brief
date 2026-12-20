@@ -2,10 +2,42 @@
  "name": "2026-12-20-evening",
  "kind": "daily",
  "slot": "evening",
- "time": "2026-12-20T17:40:55.789609+08:00",
+ "time": "2026-12-20T23:21:19.810568+08:00",
  "items": [
   {
-   "title": "Serangan siber: Penjawat awam diminta tingkat kewaspadaan, bersedia hadapi sebarang kemungkinan - KSN",
+   "title": "Armed Forces on highest alert around the clock against cyber threats",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1VsQWpMcHkyXzM5NEREVUdtQklsT1h6NnNNVjIyMUxQYkdoM1NTNHByUnV5RXNnZHdCTHRQc2k2WjI4N2lOYjIzc2F5YWtzOHVJX0U3MmVkMWFFN1pDOTNEdzFHMG43YTBTNjdxeUhkRVRYNDYtdFhIOVo0bVhoYldOWmx1SElXdTNpaGZMckxCMVhXOHM5MmdWWUlsdTlRRVhRZDFMYVU5ZlYzcjY3cHpSaTk?oc=5",
+     "title": "Armed Forces on highest alert around the clock against cyber threats"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlUzRmlNeTRhSTFsQ2ZaN3Q1MTJ1TE1VWnoyR0QxSHJucHVpN2loc1U3U1JLcE9uTWQwTy1OdXVobDlSd1k5elNTNmZTVFZ4M1AxaVNFb3lkaEhYNUZzYktHRS1YYjdfem1UOUFyVXplQUlkbzBSMkdCUDhwTXZKUXVvcnNlc19HX2QwRHdIQTRPcU5TREdTLW04SUd0U2lzdXBvYm8wMkFqZG9WNnJoRmJ2QQ?oc=5",
+     "title": "Higher cyber threat level demands more comprehensive preparedness - expert"
+    },
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/armed-forces-monitors-cyber-threats-24-7-says-military-chief",
+     "title": "Armed forces monitors cyber threats 24/7, says military chief"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hNzMtdlhLcENlQlpwelNFNkg3dmdQaW5kS0lEUEdablNaZjZSV3I2ai0xRnoxZXpOLUthRjk1NmJUX0J3dVE2SjR1VGxaQjc0?oc=5",
+     "title": "Cyber threats: Malaysia heightens preparedness, situation under control — chief secretary"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Others",
    "summary": "",
    "scope": "my",
    "category": "要闻",
@@ -14,14 +46,68 @@
    "work": false,
    "links": [
     {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSDZfakxnY0xhQXpSZXNPU2ZGdldMX2tPTFZRRXZmRC0wbGc5QVZwTEFyMHVNd3ZEUEtTS01tZjdzVEo2YWtsU05pRmFabDNXUUU4d3hMaTB1QWF1RDJOdEF5cHN5TG5NaXpIUnlHbFloVEZCZEVZTG5NQ3VWU2FabUtraThWdUwzc1RNNE85cnNFYm5GSmtUMW5wRlVIZVpJNk95U2ZoQ01Tb29WM3g4OFhtWHNiT1Y3eUNONzFuS3Y5QdIBxwFBVV95cUxQTUJzOUNpVjBvX1d6MURSSVctRmhMMU9aVU1jc0dnMzd2NVJfc3J3NjZVa29pOTBPcWIxem9MTXVLNTFaR1duTUUyZ1NkVExUWlNUWU9oSDJDTDFMdk1sQTdQVXN2TldRMWk0QXZld3FHY184cjlMS3AtdlZRRkdBclhMUFRNQU43NWQwLUw1WGF0V1NOZmhjRkZ3dVRQUW5EWWNLMGs3a3h0bzFsYXExbHp5S2FMRFByVERXdXRYTzg1ei1rOGVz?oc=5",
-     "title": "Serangan siber: Penjawat awam diminta tingkat kewaspadaan, bersedia hadapi sebarang kemungkinan - KSN"
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJTGVCZ0dBZmN6NDByeHotNlhDcmozSkZUd2xpUFY4djlQT2c0TkJudDV6OHYxY1NmdndaZS1pNkdBWV8xMmZSTVYxREJ5NHJZWTFNdE1LOEI?oc=5",
+     "title": "Others"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GMVkxdG5iLVE3dXo2Umd3SXk2SXRtNWlrdjB5Z1R0dFFmYUl2SVFQQlhxVmJ6VzhiaDFUcml1aFU2OWhWcHZJbTBZQS1iU0dNUG9kdGhuei1KTTIzTlBBQ1JXaGJhRm5odHAySy0yUG9KTFhn?oc=5",
+     "title": "Other Sports"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWxPakJCTWFGenFOalc0WjdCZjBla1RJTmt4ZHFuR09ySGlEZkJsRHFnWGJneG9QQUxKbmlXTXZMSkFzMGxCckhsenZJSUJmaUFvMTlyQzNMQWRmS19FNEdZSFVFd2c0em9yRlgtamxuOS1iWktwdGFHV19lMTh5SnNINFhvYXZDU3lpOXF3V1E?oc=5",
+     "title": "How do ‘regional’ second chambers work in other countries – and what can they teach the UK?"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Confidence and supply agreement with Federal govt not on Perikatan's agenda, says Ahmad Samsuri",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYXFDQTB1bHdtY09SRUhac2NSU0FiNkliTEdpQUxQc3ViM1g2U0JfWWtlTnlZb0hKSW1VcGRza3Y4bnZWN0dNaW1pZzRPUHhfOWdzZXZYQ0RGMmxqYlZNOWdTVmNEVWtISHR5VWtYZzJkcGJnTlJIbXdEa3p2Um1DNW1vT1JlWnA2ZEZ0dGhVNHVNc1JCbkR4d3pRZlh1X0xKc0MwWmkxMjh0MXgycTBKWTJ1M0Z5dk8xVnk2RThWWHE2bFZGa0RucngwQzdGYVhmMUV1cGdmNlNVOUg5NG1B?oc=5",
+     "title": "Confidence and supply agreement with Federal govt not on Perikatan's agenda, says Ahmad Samsuri"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWF4SkZuNHBJdEQwYzNjV2p2UnNXakZYLWhlcngtd3A5SXBoV2dRNTRfZC1JRGRrQ0VGRkhFS21rWWlDODJxRnUybHkzYVNyc0NmT0k5RmZBVDgzWGpOT2JLdEJKMkEwV2dtb09nRGYxdnpSem16bmxzbWtSN1Ewbzh3RHhqU3FLX3JjcmhuZk1sSi1xNm56SGp0aw?oc=5",
+     "title": "Mere rumour, CSA with PAS or PN will not happen – Samsuri"
+    },
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/pn-not-out-to-oust-federal-govt-before-elections-says-samsuri",
+     "title": "PN not out to oust federal govt before elections, says Samsuri"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Ancaman siber, ATM pada tahap kesiapsiagaan tertinggi",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/20/ancaman-siber-atm-pada-tahap-kesiapsiagaan-tertinggi",
+     "title": "Ancaman siber, ATM pada tahap kesiapsiagaan tertinggi"
     },
     {
      "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGxYSUpKdHFVbmlhZmVmblBUazYzVFZZY2pxNmVpdTY2bC1GbU1zM2VpTTQ5ZnBER3pYZXB6STl0WjNBNDVhWXFTdFBSZVp2RUxpX0NpLU9VOVRhZzBBYzhwbUxPLVVYQkEyQ3hmMVU4TnRvTW9GdGRZNXBzUklsWmpKT25kRFQ5Xy15b2M2NlZ5MVpRejhsVU9SSnprTTgtY0tZUGQ1azBaWTNsU0tsSQ?oc=5",
-     "title": "Ancaman siber: Kesiapsiagaan negara dipertingkat, situasi terkawal - KSN"
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHJyQkZwUHZ1MG43WlVYTWhBZnNicEkxWjB6OEZnNS1RUDBWc0ZuWExqSkpuWW9kWEwwSmFJNHc5dWRxQmdFTHZCM3J4QTJNbVlBeVNYZnBELW02b1JJWmYtZEs0MXN1TW02UXJmbTI3ZDFTQU5xVHJ5eEhwVlRheGN4X0Z6RnJwY0o3b0tSX2hTNGg0aDJFTllFbElOMl84NFBUREFuei0yNVFKbU5vLXVJVQ?oc=5",
+     "title": "Ancaman siber: ATM siap siaga tahap tertinggi, laksana pemantauan 24 jam"
     },
     {
      "source": "Utusan Malaysia",
@@ -32,7 +118,7 @@
    "new": true
   },
   {
-   "title": "2 lemas kereta terbabas, terbalik dalam parit",
+   "title": "BernamaBiz - Business & Finance news from BERNAMA",
    "summary": "",
    "scope": "my",
    "category": "要闻",
@@ -41,73 +127,19 @@
    "work": false,
    "links": [
     {
-     "source": "Berita Harian",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXZuM0tGay1NQ09XVkxYMXVOSnZ6NWhsZTFKNGxYd2VFX01BVTF2eEFiMGptR0JKWnRackN5Ty1jZm5VcGRqa1NxLW5UMG4wM09RcWNzSmFrT3BZVmFhVWV5eTJwWjl2TFdTLTVfcDJxLW41bXZrNU1qMEEwWFNPLU1DTTFsdFpvcVJaLS1RZGxMRm0yZHlhcXVQT09vOWfSAaQBQVVfeXFMT3d6Wi1hSkVpVlp1SzZKSHpSVGJJZ184NGVrYTNDejFUMl9uaHFMSWpiMWxQWWRPbmVDVFJuZndTQnNWUFZnQjZCWHNsNU1qdzRoSVFWVE1NekFjTGh1TTF2ODU4cWkwbHVQQ0JXTjBWYjhqbW1HQWFHRmxlc05Tbk9EUGFRLUJrRzN0eWpUME5lWGswNkdTQVR5ZzNxamhsXzlaQ2I?oc=5",
-     "title": "2 lemas kereta terbabas, terbalik dalam parit"
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXhfdmRHUlNndzJlVFJvVXJKUUZCNEFhS3pWSGg2SFhwRXNzTU1rMThQWFFYVlFWZ1NXZmQwSkR5WjNjY3NXSWRnVzdtYnUzaG5lRElFYlpPTjliU2R1QWF5RnFGbnhDemdzV0lBZW1fMDJqSHVwMjRlS0J4V2Q5TldDb3ZFazdJU25J?oc=5",
+     "title": "BernamaBiz - Business & Finance news from BERNAMA"
     },
     {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDc3eGZ4d1o3UlpDa0JBNUIyQkdPeHJtRjBMalp2TmdyNmRDT3o3ckZTdHRZc3Brc0N1eVdNZHJxemlkVVE1M3p6YUVBOThmLWxSWG9vYm5CekJwUHROc2RoWUVGUE9NY1JUZG1ZQk5IXzhKXzF1ZHZJSmN5SEJHVWJnS0otZlhoRlRtcnBjTzNmQU1EZ2tHeVpWb0tvN19odE1sN1RPdEVXanFINFZnTWZoZDNfdw?oc=5",
-     "title": "Kereta dipandu masuk ke terowong laluan kereta api bawah tanah di Stuttgart"
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHB5Vm9ETnd6Q2NjMXBaaGZPdEpWdGJ0ZjEzSjdGcVBtaXBxQmxtZDBjdzhpbzdxQkc5RFVzZVdMVDUtYWlZWGMzOXhCWHBDaDRmTUE0QUlsNmpOWXMwUGRjZzQ5UGR6QWYyQTF1eDBNWXAwSHV6MlY2b1M3eXlwd2U1b1k5eF8wcF81Um1OazBxdzVuUWhUSzdTeXZud0tTeldUZzlCYw?oc=5",
+     "title": "- AP News"
     },
     {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3NLUWNrTktPUGpzMVZ6bW9DXzZETFVUV0VRcXIyXzVyX3JiSThzLVNYMFowaElpb2RmSWJPWVpfakltQ2NrUERFeG4xTnBzYldWWDczdXZTb2VtZmd3UF9TQ19uR1FsRDQ5b0JjNG1VUHZVUTJCSkloRnZINmRyMUtnTGpOdWJ2eEE5WEdaMA?oc=5",
-     "title": "Dua maut selepas kereta terbabas dalam parit"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Banking system secure, no reports of thefts, says Fahmi",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVozSHg2MTFkRGdNYldmOHMyQ2Q4dTZ6LWRzS3Y0aFhjR0tRNHplRVBnR2JWaWVIZnBWR0FjT1Fib2dQOXFha0FIQ2R3WDlMMl9kU1ZFel85czlJN0ZPM0tIZHA0aWtfSlBVNkF2TzV2TjNQY3ZHeTlCbldrdGotcVRWX0xRNWZJdzBfSExZdE9TTWFIazhUbWFOLUJ2SUNOenB1WjdyOXJiVmhDYkd5SGdvbHc?oc=5",
-     "title": "Banking system secure, no reports of thefts, says Fahmi"
-    },
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nbXdnbnkzaWw2VmlZNDdfVTlNcWxHS0lzMUZWNnNhZThzc2owUGFiWjdGdnhYOG5aMlNRcUszSWUxTzlNcmluSi1fTEdDRi1C?oc=5",
-     "title": "Fahmi: Banking system safe, no theft of savings due to cyberattacks"
-    },
-    {
-     "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa045cDFGQzlvZHFKT0hEeDFjR0RpTW1yVTZGUW00SUVKMm5ybl95SUNTSEx5WmZva2RrUzlYRU50bl8tMWloaEp0YVE0UzdNR29OWnJwMHp0aFhodFIxV2hfaXVNdVU0MW1mNDE5UFY1TWs2c3JOWkdUZWVfNG1FcnZJOTRaelZidEhRLXN0WlpyNVJFejRPSjBmaG0zM19tTkZtX1JPNFZUaHFrTlpjMEk0VUtkOEwzMXVzVk9POTNkbzYzTkE?oc=5",
-     "title": "Malaysia says banking system secure, no reported theft of savings through cyberattacks"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Siasat, dakwa kes rasuah dorong cubaan mahu tumbang kerajaan, kata PM",
-   "summary": "",
-   "scope": "my",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jdWR6d09kcXF4UURyWDR6c2w2UVFZXzNyLU15LXhVUE9VWGF3SWhfUWFvT1NmYl9wLUtDTlV6ODJiVUpsMmN4SjFmeG52SVFiei11UVNfOS1BTHh3OWFiLVhB?oc=5",
-     "title": "Siasat, dakwa kes rasuah dorong cubaan mahu tumbang kerajaan, kata PM"
-    },
-    {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkxmSGtHVVlUVXVfTUZTeDNiTjNqS3BUdHRvLUp0cXVBY0dYYnQ4UUpwQldDaGItcmJJWHBLb0kxZks2cEZyRktJNmFBUmxyNkdlQVE5eWxYMzUyRmNFaDRPYlNjOVB0UlVpVWlNdXJ5X2pvZWlpTnFTQnluLV8zZzR6NjMxZWJiekU0TGtoekRTLUE5S21ZMUpjTlk4RnpkZnkyT3U1aGpfLVU0OHlXSXVEOUZRV01uQTFXUDNR?oc=5",
-     "title": "Netanyahu gesa rakyat Israel turun ke jalanan, tumbangkan kerajaan baharu Eisenkot"
-    },
-    {
-     "source": "Utusan Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzdLemdNVVNlbjZNWnNfWWtqb1JnaDZmTHJQOWNlcF9iZTRNNzYtUWZxQWpGTXdhVF82eDVxVTFSSnREVlVCMTNYQzdyS0k0U1BXdUx3TzhWbjgyWHZRSXoxVU5oWDFPTG9uV283VnRkcG9OZ0JpVV9yR1FCLTRKUU9ORVoxajBmX3FVOFota1F1dw?oc=5",
-     "title": "Kerajaan Eisenkot masih sekat bantuan ke Gaza"
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdHRpcENiRE96WlkyZU1RX2xvaThVWTJramp2WldKcHpnWFdWZUNJR0tVM3pUSTNzQS05T2Exc3BXbzlPWUwzTmhHeFVTdEIwdmRYWTBtTU1aTXI5cnZEblQ1c0VKbklFemZTTzZheHlMVmlHZnNMWlh6QVZwdmdmRW5IRFdKamE4eThyQzZKQ2k3NURuYS1LRkcyMDNVbUIwc0I5NEYyUnltaUxGMjJmOHVrU0FKc0Nwc0M0d19NRVd0NDBjb05kUjl3?oc=5",
+     "title": "News"
     }
    ],
    "new": true
@@ -129,7 +161,7 @@
     {
      "source": "BBC",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MjVMZHYtQmh1cmNxdEF4S1Z5UFBTOXNKN0I2VkpXUWtNM3pKNUZ0TXUtcHhheGlybWZGTS1XdlF5MFU5SUI1azM3UEZKTU82dElkLWVnTXRJOUk?oc=5",
-     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent"
+     "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent"
     },
     {
      "source": "Reuters",
@@ -160,7 +192,7 @@
    "new": true
   },
   {
-   "title": "Melania Trump tuntut ahli Kongres mohon maaf susulan dakwaan berkaitan Epstein",
+   "title": "Malaysia Local & National Latest News & Updates | NST Online",
    "summary": "",
    "scope": "world",
    "category": "要闻",
@@ -169,67 +201,109 @@
    "work": false,
    "links": [
     {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcVZHVnlvbElxZWgtRzR1elZVcGNaM1h0Y1diWUxQYjFrLUZWcU9aeFF0dWs1Ulh6Q1dQOF9OeG5BaDZhTWg1b25SWXI4TVhvanhLcXF1WGdMYjZ2ZUVUaC05dkxFQ1ZsU0NfbzZSTEFiUUpPME9acWZOR1k1R19vZGZhejlvRUVkeDMzSzdjZWtMXy1hYXVwajhqQnU4Qi1vMm90bWloMVBXY2FaSWFZRkVUS2dkbGZrTXc?oc=5",
-     "title": "Melania Trump tuntut ahli Kongres mohon maaf susulan dakwaan berkaitan Epstein"
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWXdLZ3AwbnJRVkJhOVNZUlRpNjIwMkhqZ3BTempsb2NsZ1dtcVVNa0JPWHR5anE3czd4Ykk2RUxMMHJrTGoxRHdTVUx0LVkyZlc0a2YzTEkxQ1ZiYmd6NWUwWXpMZVdLS3lhbHJlYXdLV1ZKbC1wdVRESFIwRTJIRzk1amFvTVN3Qk1laGNveFRETVZDY3FvU3BtdExoa3lCcGdhTTVOVVg4UFRiSXV4SXhPUFRuLUItOWtVZkZSRQ?oc=5",
+     "title": "Malaysia Local & National Latest News & Updates | NST Online"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9waGV4VG5qS0hSdWFVNi0xOUkyTm53VWJlcFpGSG9rVnpUZjJ3Zlh2dXJXdFNyOWhBT1BRcy1hTzZXOHpQVXNTdEVlenFkMzFPZ1dTVERFTU5SVExsSEJZQUJDZnVqTWtT?oc=5",
+     "title": "Latest"
     },
     {
      "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
-     "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files"
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1VCeVBKUmFkSGZ0UlhuX0FZeGtlZW5LcENXZWRYelJaVkNNb3UzYUlnXzRMTXVaUGRnOTRFVUtpV3RsZ2hTUFU2Ri04OFpEaTUteW9SRnB2UVhQZXV5RHRvV0JaWWZGRW1WMXVOYnFzTmFnSUgwWG9LN1NfQkQ2Q250ei1Jd2lP?oc=5",
+     "title": "Largo Inc (LR8.SG) | Stock Price & Latest News"
     },
     {
      "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
-     "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts"
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+     "title": "College football | Latest News & Updates"
     },
     {
-     "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2JPeVdaOG44YWtRMWVTbkpxdTI2Zkh4aFl2VVNQNnNFUC1wQVh0bl85U2RNVV9ycFpGZl9RLTU1WFBvMkx0emtPSE54Z1VQNWt3N3V6eHV3YU92d2NiZzg2dmgzbXlFV1QzbmstNnN1SWdvMnVrNi01cGZKUnkyd09nSHhpZU9m?oc=5",
-     "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party"
-    },
-    {
-     "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjBtZ0RxNzlLUldqdFhsWkh4R3Zvc19pRFJRdzUzcWxFTzFZTGQ2Z0prMUQyQklOOFdyVUxpdzM3TkZrR0NGZEhxd2k1NUNreTM5OGtFTzZ3SVJoM3QwcGVHQXdCTzc2aVhVZFVWRG1wMnlUSENDZUh0ODRvbE1kWXFHUTdRX2ZUdmQyVl9pM3JWNkRqNUHSAZYBQVVfeXFMT2R6bjJlMzJIUFlNMHNmeS1YREFYYU5IS0Y1Wi0yRjVZYUtjTzNGZHJtRlBfTDNMQmVReEd6ZUFhTUh3NFRkWGNPdFIzTjlINjhGb1NqTS1PeWY5UmhrRnJmMjJicjBDcjhUaW1wWlkxd3BmSmpnRWhaOFAweU1hV0lPTTRZZGdLS01hVWJTVUlTeExBU2Fn?oc=5",
-     "title": "Melania Trump accuses Republican lawmaker of 'lies' about Epstein files"
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vNUJaQlFIYlFaakxsdjhYd19VR2VfM3g0ejN2UlIwT2Y4VC0taEhnMFR4Q083RXd0UlR3UXgxM1hZMVJPMEFFVDVmYllCcWttMl9GUjFLSldxdVMyWlhF?oc=5",
+     "title": "Donald Trump latest news & coverage"
     }
    ],
    "new": true
   },
   {
-   "title": "Saudi coalition reports Houthi attack on Jeddah LPG firm",
+   "title": "Cyberattack steals data on police, judges in Swiss region",
    "summary": "",
    "scope": "world",
-   "category": "要闻",
-   "importance": 4,
-   "owners": 4,
+   "category": "社会",
+   "importance": 5,
+   "owners": 5,
    "work": false,
    "links": [
     {
      "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFk4ZFRnb3Zvay1iUjBRVy1hQktpQ2dtbHlLV1RfTktYT25yQWdXQ21rb0V3UHZlaWFNT2tsRGF5d2Q5NVpvT2NfVmlRbHRtRDFIb2hSX0tJbF8yTjhUUHE1b3FvaDdyU196V3dHUXN0ajU5bVJxQmlYMElXTEllNm8xWWVyZmVZSm9WZGlwaFQyaVVrRHdTRmxMU1RJNTR3bDRWYkFHd0FVY1NVdEZpUWhUQTRIOUE?oc=5",
-     "title": "Saudi coalition reports Houthi attack on Jeddah LPG firm"
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/cyberattack-steals-data-on-police-judges-in-swiss-region",
+     "title": "Cyberattack steals data on police, judges in Swiss region"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-     "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah"
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rYjF5V1FpOVlmZ1NqM2FXaVBrWklzVFVQaHFSejh6R25RSDY5TmZMZkl1UTliY1E5UWc5VG96N1RJOUZRWmRqQnZBWUZmTW5KcTQybWNQcVpwN3c?oc=5",
+     "title": "Australia: Home Affairs department hacked in wave of cyberattacks"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations"
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXhXV2FCSTdBVW40NnR4NFIxSm1RV1BaeUt3cmU4RnlwMnJpeFM3cmtHNDNCNXZwOHF2QXpLVUhoY0FnQjNBS001WDRJcWl6Z1ExVEVYaWpWbFJUMjZWY25vVXFCRHZNTzQ1dFJudG9xamlsLXU1N002UFlzRTRaMThBcWxpMTB5bDYyd2VoY1R2dGZHV1YxbnZ1Mkp0dXA3cEcyTFE5cmhGUU9J0gGyAUFVX3lxTFBMZS0xR0l0Z19WekF2VWVCSWpNbVljbkxNNFlhLVVacUJwbzNGM3BRYnNWc3ZzODZQcU8zWGpHb0VtVHJjVkFSM2lIT05ac2w0WVBueDRmaUt5MkRNLWR6TnNHZFI3N1lFb3E0Rm84LVhadDNIbGtYcGQwLTVLdDVBV0J0eTJUaVFIaVV2VlN0REFhdnBKM2dlVDMyejFhdjFtb0c0R19uamplbWwwLXRNWWc?oc=5",
+     "title": "Spain’s rail operator hit by cyberattack, compromising personal data"
     },
     {
      "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWxjQm42X3JsVUY0WEFueHprWWF2dTdieVVtaDdSdUVnXzhWNWZqWWlQWDVUVGQtNnp4WVk3TGJjakZZdTdCeUNnbWdoa2lnNy01TE5nRUhaRlo1Wmh5X0psWloyeDkxV3BpVFBJWlFWVEJNRGRaeUFnLXZfQ2ttWFZ1X21DN1ZjeTRGNDh1QQ?oc=5",
-     "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFFKMS1lMXJZaFVPZGZ4THdTbWc0RXNGdndEVDl5Z1FuUjhvd2dfTlF6OGpnR3BaQlhDV2d0eTIyZUJZLTBGeDN3cmYxSWlUSDRNamkwV1JORW9HMHR1WFZDcXo1QnFpTTZoWFh5WDdUWmM1NkZESEx0cWdOcGwxYkZYeUlCNWhqQjM4Y2U5ZTMzMnNoYldpdS1Od1VKay1VS2ZkRjV5TmlYS1k?oc=5",
+     "title": "Cyberattack hits online services at Australia’s Home Affairs Department"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVlfeVhFVkdJSnF2N3JRd1F6LXJsOENscWRlcTMwWFNPc1pUZ0JDU0IwaDJDMVM3TGFzempyR0x3X0J0R292RDgyeUYxOW5KN0lMSHFseUV4M0ZuSWlxdFVTNkNfT2NhTGExV25xNzhhazlBSlVWOV91VWRPWFNUSml30gGCAUFVX3lxTE5jcU5wTlhLbTdhY2ZzVHNFQVVpV0F5bnpIZ3BuampqcDZ6VEw1em9yS2t1UEQ4VnRHdzd1aWsyU2EyaDlYT3BSTG5hYlo2REZwNUFGQkh6NnFqYm44aG53aXBJY1I1QlBTQUVuQ3FleDI1d0dkZC1iclJhUEVfMXVaWWc?oc=5",
+     "title": "Cyberattack hits Australia's Home Affairs Department"
     }
    ],
    "new": true
   },
   {
-   "title": "Christmas price control scheme to cover 14 items from Dec 23 to 27",
+   "title": "India and Pakistan summon diplomats over border gunfire incident",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
+     "title": "India and Pakistan summon diplomats over border gunfire incident"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjhqRDFsLU8ycW1HWXFMNW5oZ0dQRmlSbjdnODVWRVZJTUEzRVZsc1ZlVzJ2aE82cVU3bEh0NUV0c3l2bkFENUhsbnZRWUtGQjFGcUo4Yi1FNTR2bWRlV0pZT2ZVSUdsVHE1OXpvdDF4Zjl0UHRRSWpoRF9KSlV4dTNDeDhMbksyaWw1NmM0NnV1M2FYXzlLUmlKdkdDSHd1N3ZYVmhEc3lUNllhZUFFelRhVQ?oc=5",
+     "title": "India, Pakistan panggil diplomat susulan insiden tembakan maut di sempadan"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+     "title": "India and Pakistan summon diplomats over border gunfire incident"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5",
+     "title": "Pakistan and India summon diplomats over border incident"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmtnOW5QNkdhNVdlcGJHS0FtZFQ4X2h1TkVncHRwMXpHVlRmaHRBazB0Sm1UbnluZU04RjUzU3pvdkhjOHVKdzE5Sy1KRXplQ2pFVUZidlR3UTJISFRIY1NuS1Y3YVVTWENUNmdjTDFoOWhWU0RQWlRGM2x5OXVBSmhyY1g1b2RjY3l6RTBtQ3lOS01vOWRlTW5DRU9tZkhxUWhkXw?oc=5",
+     "title": "Pakistan and India in diplomatic spat over border killing"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
    "summary": "",
    "scope": "world",
    "category": "要闻",
@@ -239,55 +313,82 @@
    "links": [
     {
      "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXM3k4ZV9RRzkwM2ZjaW5BUmZ5S0EtNDFRS21yZ1lmSDJPZTJfUEFGQkNNM3BKR0ctMUFvS3pXUTJKU01CWWZSQkQxLXhYV3Zs?oc=5",
-     "title": "Christmas price control scheme to cover 14 items from Dec 23 to 27"
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XTy1EWmdVNlV0STlmaWtvZ050TEgxbEk1bE5LUjNSZWc5UWl1cENpY2RZalRzWGo1U0RpckpJYzVDOUZ2SV9DTzRZQ0QtOTB1?oc=5",
+     "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America"
     },
     {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pdjk0UTRpc0dXWlRGQnh2dVpfT3N2cWZaNWY3U21aeTJVRG8yZDNaNTNMdkFtMFhhNWh1TWRrY3h5aGtJd3BUVjdLTWE2c2o4LXlUbkZfTWMzRTQ?oc=5",
-     "title": "King's Christmas message to come from Highgrove for first time"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+     "title": "Vance calls out hecklers at key conservative event"
     },
     {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B?oc=5",
-     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US"
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3BxRGc3UVdrYktiODR1Y21PX2RuS1AzXzdmdHJCU2NvV1dHbV94YTlHNUVUdGN2ZEw0WnFKQmJ4VElBM2xrbU41aUtOc3pHQUYzbFV5N0sxNl9QM05FZVpfWVVyaHNHa3d2QkhYRmZxYi1lZ1plalBuU181djlHeTN5dVlldU9CYzNVMFZnWVM4cGUyellRaW9Lcm1LS0NIZUpXeNIBqgFBVV95cUxPZWJfU1lTZDRIUUcwQnVWWldMaW9zdUR1MHFPUWFNbmYyTzdLbnllTnpCSWRtLTR5UUpXRFdoeG4wcVM4VlU1WGVXV2trWHhTbUVxc0padzNmRGRwR1l6NGc5a18wRU1pX3F4NV9xVnkyQnNuUU5rU0pCcnJhN3BBMW9CbDVnekRJSnhNT0ItQzRYWHVWTHVWMWhRS1Z0aTZ5eUZRdmJQWDJ5QQ?oc=5",
+     "title": "US Vice President JD Vance jeered at conservative convention"
     },
     {
-     "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03MExfZWlobGQ3U1Vzb2gwYzlha3lFeklpRVItSExpeDl1OXBSSnBUeVZqRm4zR2E5UHJYeXdTeHFNd1VoOURsUl93aVVaTVFpMmNLdzctbXlodjNJQjVxVzBCSXdKZFd5R1BLb1dyOA?oc=5",
-     "title": "Christmas, the African way"
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjVjMnRhckh5V0dCQzQ0d2ZMNlhZQVdkal91eFUwS3dHSERoV1lxSTdJTjNiX2pHR1RRN1doWWhFZWZleGRCZTJLaUVadUtZTFdFczh3Q2llLXpqMmh5X3dwRWtvcnp5ZUc1VzdrTHMwOVo4MFN3MEVOdnl4RlVVTUdIUWZVVEdT?oc=5",
+     "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention"
     }
    ],
    "new": true
   },
   {
-   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+   "title": "Jordan executes three men over deadly church shooting",
    "summary": "",
    "scope": "world",
-   "category": "社会",
+   "category": "要闻",
    "importance": 4,
    "owners": 4,
    "work": false,
    "links": [
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-     "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush"
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10eDVaWkZDbjhtOWVaOGxhaWctSVJ0NkhibW0xakFLZnZfRFl1MjNQMjdxdEc5ZkE1aE1DdmZpeGZleUNhMlcwWm5tTXh5UlBYSk85UEluOTVlb28?oc=5",
+     "title": "Jordan executes three men over deadly church shooting"
     },
     {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
-     "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+     "title": "Jordan executes three men over deadly church attack"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGg2YUF1YUhMLTZzWU1Zb05DdTdLZDU0NkJiYkl1NGxnbGVmcGxrb2R0V2FxaUpYelZMTG1jTTBtcFY2QmFoakFSbHpvNHRBcHZKckhxVlc4LUZtS29EYjNPMk1nRVZYQlhMNkpseVJjcVpkNkFMZnZYOF9iV1MyRWZ4RTZkeVRTMHd3REZTUzllY19sUzUyYTE1cVhVcUdhUVBFblh0WDAxNTTSAbABQVVfeXFMTWxsTndGU3o0enYwM0gyRGZyVmIwbURPR0FjMUktbXM1WTFrQzNRQk1LRzFTeDhnZTZKazhJOGl0TUlLdVNTUUxqMG15a2t2SkkxU251MGVUMmZ6RWJqa2wwZjhOVHBRYTBneFJRTVlhU2RESU9OTEMxTU02Vm9xNEVWaUlHV3NQakg0eHhrQUt6WFhjYTZnOXgwQ2lCaXRydGNTcHJ2N3I5eXZwT3BkaXk?oc=5",
-     "title": "French police arrest hundreds as cost-of-living protests sweep country"
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5",
+     "title": "Jordan executes three men for deadly church attack"
     },
     {
-     "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eU15aWN5VHI0MFFsWF9zN2JEV3R0cWRxRGt1MURhTGxGNkdOcDkzT20tX0J1TkJ0ME5GRzdlQThLb1ZEVUNGQl84bnNtUW11RlF4ZXoxb3lfT1Y2TG13bnRyM1NkeXlLUHNjNjZ30gFuQVVfeXFMTzVlcTNTRnVxQS1kRFpJQnBJMy0tZkJDa1N0LWFyUTEzQ0dYSGsxZmVtRXlmVzlYRFFBaHZsNFp2a2YyMmYyQi1nc0JjbTlITEhiTlA0WHlEeWJ4STlsZERhOXpGay1JZzdZYVE5UWc?oc=5",
-     "title": "France: Hundreds arrested in fresh cost-of-living protests before Christmas"
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdE9JWDh4bkhzaG5XM1k2dXIxNmtIZlNDYUpRbEZBWDNhSTkyWUxiR3VNb29KV3dKYjhKQXNPOVYwYXBzV3RkYjF3QllhdGw1N0t5aDFNQ1htT0Q4N3NqQjUtWTdjcDkxOXZ0NUdNdVJsWTF3VGs2eGhiQmVxcURfeVdYbzNSMHNRMTAtektqNW8tWWFsODAxOWlRYnplVXZRLW1wSnFR?oc=5",
+     "title": "Jordan hangs nine over terrorism offences, including deadly church attack"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "US strike on suspected drug-smuggling boat leaves three survivors",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFZqUHRTQlNNRW1TT19GNmhneDJLLS1kcDZPMlc1TmstY0JMMXlwNnZOUXdPV25VZ2JtZEVhMnphdEx3S3ktdzhxMXc2NkdXZnlweUpWZmpLQmpSNHZvOTVoeGZhV2xaXzFtME1NNl9DX0lKYmVKcFl4NzVDZUN5N3I5elJ1akxISFo5Z1hfUXhmblBOUVB6R19zQncwNWM1RFNpQ2Z5UFA4ZGFKOWdGRXlrbjRXaXNiWXpWT3pTcnFiUGo4NUHSAbgBQVVfeXFMTzFjMHk5ZHVocnl6dVd3SExTNHduNHNKcFRxc1pkbXFEVnJVRVc3b09VNlFzUFpQV1pEVk5ydTliQ3pmRlAwQnZFY25JM1pUYkxnVXNNYkFXVGZjUFJndHZGdDB0SDhMSVpBYUoza1VFMkNlbVdVTFZqSkxuVEJlVV93Mnp4dVhqR3N6c285U0pwUDhiTnRDdWRNVF80cW1qMHltR1dvQWg0UnZVbkUycDBuVlBOMVpuVA?oc=5",
+     "title": "US strike on suspected drug-smuggling boat leaves three survivors"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
+     "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnNpSlFzTC1xUHZyNjRXYVg0WUJaMHI3WV93LTF4REEzai1vTGxRM2NQRk9Ja3VabDJfMWxvTU0wSnlQODZnTXZPNHJfYVpUbk1nemo4YkZxMEEwdUxIaXNVNVFaenZhN0tpNFJjWmFILXNYRTNsZUFIOWZKV3BfUnJZWkhOX0JMWWRCRG8zRDk5Wko2NlJmU2xwazdMUdIBowFBVV95cUxNN25qb3Y0cWhrVlI0MmdlZWJHaXl6UElvMEpaSnFOUXBJOUMxTVJqQUI2YURzSTFESVM3RDNfNzJVakNhZDlZYTlCcXphX1piWU42dDFYOWlwZmVTdkFWNG9FY3h3NVY4bkVvRWtmMmVwYlNoaWhEMlQzNVkwRkNGSTlxQlBiNVNNd0U2V3NRQklCN2FEcGtoZG52YmlZSlNDQklJ?oc=5",
+     "title": "US strike on alleged drug boat kills four people in Caribbean"
     }
    ],
    "new": true
@@ -309,45 +410,45 @@
     {
      "source": "BBC",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5",
-     "title": "Serbia seek help to investigate factory explosion near Belgrade"
+     "title": "Serbia seeks international help to investigate factory explosion"
     },
     {
-     "source": "DW",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUxmOWZYbmV1d0MzY21NSDYxNmM3dmhUU2hNbkc5RjRHYi1lOWJwTHFKbFdiYXNFbUNwWWg0M0EtdlJUWjJpdE5IZ0V6dG5pMkU4UlBDYzUtb1BweUxkc0tkSmU3QTNlLUxOSFNlemFDUmxWRUlmTHpFNzFCQTlmR1k3VXIzWUtwQUc5dkpMQnVLVzR1dnpSeS1Yb3VZRTdmZU5KaHlqQUVid3NhcmJnRkFmOE5xQmdUYlBEblp6bkltaERl?oc=5",
-     "title": "Serbian prosecutors probe deadly blast at explosives factory - DW News"
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
+     "title": "Serbia seeks international help to investigate blasts at an explosives factory"
     }
    ],
    "new": true
   },
   {
-   "title": "Latest",
+   "title": "Cable theft suspects crash while trying to flee police",
    "summary": "",
    "scope": "world",
-   "category": "要闻",
+   "category": "社会",
    "importance": 3,
    "owners": 3,
    "work": false,
    "links": [
     {
-     "source": "The Star",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tYTJIOGV6VGdBSnRIeTJ0MktocXZTbldNZHhTNVNHdjNCa2FCUGVzdmhnenRQWTFqMV9KRUs1WENoV2VUbGtQNjhjbWwwS1lYVzdZR2VyeFRrNTJCODJDSEpwakZSVEk?oc=5",
-     "title": "Latest"
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/cable-theft-suspects-crash-while-trying-to-flee-police",
+     "title": "Cable theft suspects crash while trying to flee police"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1VCeVBKUmFkSGZ0UlhuX0FZeGtlZW5LcENXZWRYelJaVkNNb3UzYUlnXzRMTXVaUGRnOTRFVUtpV3RsZ2hTUFU2Ri04OFpEaTUteW9SRnB2UVhQZXV5RHRvV0JaWWZGRW1WMXVOYnFzTmFnSUgwWG9LN1NfQkQ2Q250ei1Jd2lP?oc=5",
-     "title": "Largo Inc (LR8.SG) | Stock Price & Latest News"
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEtXcHRsSFBGRzlHS3dET3c5dHZlMmlOeHJqYmpqXzVnZHJtanU0clZfV1FSbkpyLWdkaklwck5Bc002Z3B2S1RwNUpJdk95bmtWX3d0YmV5SGQtX3Zzc3Jyd0dHM05aSHJ0aGVOX29PX3d5RWl1VXVfM2VLV2xGRFRXOEplRFVvS3Zyd2NsN2JVRXRZZlYtWmV1dmdTUVRhcTJib3pPaTlKNG84dzJUc1BqalpwUElVdVHSAb8BQVVfeXFMTk94NHpxQkhwREpqa0xDT2RHZHEzMXZvbklYS0R6OW5USTBiMmpQa0gyd0dhVmRRSWVFUlpMVW9PMU1KZWYxeW1RdU5ETHJubGRXeWVTZHFuSUVaQi1PdDhFYUdhUE1tR040ZFNHSkthcnVPQm5NUWRJMm51clhlVkIzcEd5T3RHODg0Y0dMMTNvQkZiWGxjOHlhcDl1Z3BQSGtKdF8tLTJKRjYweTFVMC1YNzR3UHAxbzRKSFVodDA?oc=5",
+     "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg"
     },
     {
      "source": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vNUJaQlFIYlFaakxsdjhYd19VR2VfM3g0ejN2UlIwT2Y4VC0taEhnMFR4Q083RXd0UlR3UXgxM1hZMVJPMEFFVDVmYllCcWttMl9GUjFLSldxdVMyWlhF?oc=5",
-     "title": "Donald Trump latest news & coverage"
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFNGTFlQeU9WTG1mNXRZV0M3TWVxMXB1S19nNTFWd3lEVnZZZE9XRHBJWU13RUl2bzBmVEtfWkJJRjhvVWVZcUVwQ3ZaUFpTZllORTU4d3RQWlpNUFVyUjJNVVZlX3UtWnZKT2d6eXQwTWpac3k1OFNHdmhjTUcyS0ZxeUFNWGRINHl6bmJGdkktLTB3NVBxcFN1cjIyNDVYVzEzaFRWelp3dXFuQnBFMGxZdkJRTkpSMTVCWG9tYWlxODg?oc=5",
+     "title": "Police investigating suspected AI-generated image of cyclists protesting along Tanah Merah Coast Road"
     }
    ],
    "new": true
   },
   {
-   "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+   "title": "UK PM says briefings against king over Lords must ‘stop immediately’",
    "summary": "",
    "scope": "world",
    "category": "要闻",
@@ -357,72 +458,18 @@
    "links": [
     {
      "source": "FMT",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd09HSERiTm9YY09RckhCVXZlLV8yZkRKVG1ValY0cklUeFFERXZrMEFlZTFvN253TFJOSzd5OVRsS3JvUlNkZldSOXBvM3lfZkxzSnJEUWFhd0dUb1hSMEduN05ubHRhcjVwOFFYVFQtSEpsdlVzdkVZaVJuc3luX0NNX2Y4XzVkc09LcnNvcHNHaGFQNnpNRkcwWnJUZDVVT0JPOVdCNGZGUG9PaUZWWGo5MUVwNG85RE5PMg?oc=5",
-     "title": "Romania accuses Russia over Black Sea drone attacks on ships"
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately",
+     "title": "UK PM says briefings against king over Lords must ‘stop immediately’"
     },
     {
      "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk?oc=5",
-     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
-    },
-    {
-     "source": "AP",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
-     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "EPL: Dua gol Haaland bantu Manchester City tumbangkan Hull, kesilapan Donnarumma curi tumpuan",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "Astro Awani",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMjMyNUQ0V3RfbzNGa3FkMjRLZVFlQVVhU0padXZudFh3ZDFNSnZVOUxnWTVUdGhkNUpqWGYwVHRsTDFZam9sODNhZUJTVThZeDA5S2hkRnF1eUptcXdDdGxWcmdBNFdSRXROQmZyUXVTVzBMYVIxRUtjYjdhX21BVDB3ZllNVExqOHdJSWt6eG96MDQ4cHlWTzF0SWc5UUQzcDhaZmhzdEtvVy0ycHhOZU5sYXNEUjNxY0VPc3hGN3Zzc0NlTU13dUtEbXllZWthbmdiS0NR?oc=5",
-     "title": "EPL: Dua gol Haaland bantu Manchester City tumbangkan Hull, kesilapan Donnarumma curi tumpuan"
-    },
-    {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUTHN5bElIdTRWU3pSNmZXNTN4Y0ZKcHhiUFY3QXgwRXE0alluS3F5czJmUGtBa0pNbDhOSUxkSzl1LXRtanZ0NjgtWThRWlRGV3N2Ul82TkhRY0VWd2NseHR4dEVMUQ?oc=5",
-     "title": "'He's forcing it' - What went wrong with Donnarumma blunder?"
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55RkU5czc0TTB1ZGhtVmdWejRiTFNjbDY2LUJkVlNObHRuS1FxVzJjSUNWS0xYUlJPVElnTFdxMl9raldPSHM5R1ZLaWNpZ3JmNkF3QnRPMmpaTzQ?oc=5",
+     "title": "Briefings against King over Lords plan must stop, says No 10"
     },
     {
      "source": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0tBc2llMG9LRkRINkJoOG9aX0lDSWhQZy1XSHNJODFYOXhhSjN4NGFCeF85MmxoY3Q0WVpRaVAweTRBVnU5dEZsdVhEVHJMd0hPZlFBUHF6VlYwZUgteV9QU1R5S2pRWGJwcnp5MUtNZ3kyeGxDaF9IRmhhTU51VzJHVjUwc0p1TGN4TjhHNkMwNUlxd3JSVjVsWWFYUQ?oc=5",
-     "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-   "summary": "",
-   "scope": "world",
-   "category": "要闻",
-   "importance": 3,
-   "owners": 3,
-   "work": false,
-   "links": [
-    {
-     "source": "The Edge",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XTy1EWmdVNlV0STlmaWtvZ050TEgxbEk1bE5LUjNSZWc5UWl1cENpY2RZalRzWGo1U0RpckpJYzVDOUZ2SV9DTzRZQ0QtOTB1?oc=5",
-     "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America"
-    },
-    {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-     "title": "Vance calls out hecklers at key conservative event"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3BxRGc3UVdrYktiODR1Y21PX2RuS1AzXzdmdHJCU2NvV1dHbV94YTlHNUVUdGN2ZEw0WnFKQmJ4VElBM2xrbU41aUtOc3pHQUYzbFV5N0sxNl9QM05FZVpfWVVyaHNHa3d2QkhYRmZxYi1lZ1plalBuU181djlHeTN5dVlldU9CYzNVMFZnWVM4cGUyellRaW9Lcm1LS0NIZUpXeNIBqgFBVV95cUxPZWJfU1lTZDRIUUcwQnVWWldMaW9zdUR1MHFPUWFNbmYyTzdLbnllTnpCSWRtLTR5UUpXRFdoeG4wcVM4VlU1WGVXV2trWHhTbUVxc0padzNmRGRwR1l6NGc5a18wRU1pX3F4NV9xVnkyQnNuUU5rU0pCcnJhN3BBMW9CbDVnekRJSnhNT0ItQzRYWHVWTHVWMWhRS1Z0aTZ5eUZRdmJQWDJ5QQ?oc=5",
-     "title": "US Vice President JD Vance jeered at conservative convention"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDFKU1ZnTjlhRl9yUG9KNkNZektzT0lWckZlUzR0ZXlpZkFJR1hCWmNhQ2ZUUXYta2UydnFLTVpVSzhXMlZPeGRxZlB4RktOeFR4d2Z4Ym5GRWVQckNIekpZY1U2eTJKWHQ4cXhVbHRiTXB1bWd5cEZMNVB5VGQ2cDh3cDBfOTZobGxLcDZ4aVFaMDhyWkdNTEROcHdmSXdjTnJodnJVRE9PdWh3aGdha2hqdHU5djYxY0Fzb2QwOA?oc=5",
+     "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’"
     }
    ],
    "new": true

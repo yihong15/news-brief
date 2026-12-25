@@ -1,0 +1,704 @@
+{
+ "name": "2026-12-26-evening",
+ "kind": "daily",
+ "slot": "evening",
+ "time": "2026-12-26T00:43:09.270291+08:00",
+ "items": [
+  {
+   "title": "Malaysiakini Team",
+   "summary": "",
+   "scope": "my",
+   "category": "经济",
+   "importance": 5,
+   "owners": 5,
+   "work": true,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNjhsdklMM1dDdm5WQzRyaFRFUkpZMjRVZG1iS2JaZHJsemloeDFtTEFlZ0N2Y2tyenlVQXdDRXQxOWM5YVhpSEJPZGtZLXpMc0xpWGNTU3g2ajFMcmRoUGEwMEtSOWtUaVE?oc=5",
+     "title": "Malaysiakini Team"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGpTY1hRR2JIci1QZTNMQzd2dmxwZ1cyTE5VM3M2cDcyMjJvbG5fb0xzQmhFdmhqX24xcEtxTkY1UFJmeENmRHpxS19MbGNibE5YZDZGVEpSdzFyd3k5RnRLelVHUkV3V1ctNUFsZ1g2OVBmdUowVnR4YmlmemRCTk0ybFFfUW1DYTNMU1ZGcHZCN0tKMHBrTkZxaU9HVnE3NFZNdU9rWDI4WGN0?oc=5",
+     "title": "17 new airlines to begin operations in Malaysia"
+    },
+    {
+     "source": "首相署",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNWmp1bm1CYU1XakpDV2s2TlA1UmwwY2pjUTNlVjZEdGd5T25WdHRPRU9oTVJ6YWF6NWJvYzRUb0tFaTlXd2tESkwyaU9RYU5FcGZfUjU3ZXpqQ3hBTlRKU3hhV3ZOdU5xdU9ZUFRXa0dnOHE4VVJxOGdrRXM3YmtqalNCMENRMDJxb2RadFltTWlwY2FWZEpfdjdQelRHSTFzQWdXSlRGLTRhcTlzWnA1R0YyNDlyRzQxM0ZkYkl3d2F5TGRyQzhLXzBCTV9qQWY2Mm4wWFN6RDRncllpYTMyLUhVaFB6bEZEbVBTOXl2X3l5SmtYRkV2S0tFdm9yWnJERnliVl9uV1dXUzJ6?oc=5",
+     "title": "VERBATIM TEXT SPEECH BY YAB DATO’ SERI ANWAR BIN IBRAHIM PRIME MINISTER OF MALAYSIA AT THE TAJIKISTAN – MALAYSIA BUSINESS AND INVESTMENT FORUM"
+    },
+    {
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMikw1BVV95cUxPd04yVGt1QXNWMEZKbGF3RXd6eVYwcjdiMENqaUZpX3VlajJraC0zbWROb0loQzh5UlBCVnJCSUxwRlJmT3V3UU9zTnJsRHgwQ2NOUDJoTWV2UFFmWnp5WjlNNHVuc1pOVXN5WGgtenBxWXkzdzZZNC1DeVpNbFp5Z25mNWIwMFBwOUNUdVpRZ2ZoS3ZpUm5kUENCMnVueWo3amQ4d3pIU2xJSy1NSmJVeEpTdHdmdUt6VC11QzRpSWlVZ0plZktWdmxmNGFaaDd6eGx4YlluWDZUX0FLZzQzbkF4ZzRxbEZnOWF2YmVWM2x3REdnSkZnaGRYLVkyNng3dGl0RmhWamVrTGloRWdCdVBxOHc3d1pZQUdZcnZjS3FJbXctZVlqU3pVb19IYVVKWFJ1UGhUQkZUX0RwNjNlVFdkZC1YUzRkeHNXdjl6T1RKSi1iUTFRRXBjU19rbDFuN2RYRG9iN2VvUzJGQ1ZEZVlRaXpMdUFmSDdwMWt6dHI3UERUZU5YMS1pXzJaaFhJNVdqZVp4ajEwanlFOFlKTTRDcERZVWNOaGtUWlRxeHB4ZGxheUJBd201MldjSFZFaWdHNU41T2I5YmFnNjBmQkRVUzRGNmJzMjF3UTNadnI2TENHb0dHd3p3Q1FrNGVSOVBJSmZZdjJuRi1mekZBOVNsTHJNazdXVVE2OUxSdllTcHZLN3JfNndVTHViZkl3d2cwVEJORGRhYlFQUWhjWFdQSHhsMVFJSEtUVDBrN1hUbF9hTFd1SmFvRGwxTFc4VHdfcE95YVgwakZMTUVwRENDT3oyb2p6d0Z2RUFiMGZKbzNuc01vU0FvdkQyS29rMGZxaUhzQmZhQ1oweTNnaHNMdVBhQkFneEJkRzRtOHFHWUtQcHp0VllBVUZIQlVmaGVlcTBNQm1SZ1E4ODNIbmhRZ20ybldPZ1VLSW51WHU1TGgydGNQSGZZNl9QajF4U2NGZEplZDd4emoxdTNpYl8tdU1qMzF2NWJ1NUdTeWpwY1NVWFZCRTBwbUw3d21mMG9DX01HZXlPQ1lMN0tySFh1Qlp1NVExQWlpNVgwZTVQLWVKQWo1YTlRc1UzMVNCUXpkdXZiSHpHaklkUEJ5eGtkNFZTcjJTWFZnaGhYcW5VZFVQeEtKMGdQeHAzU3lBS3hDZHZ2N1l2N0lWdFI2ZjZRb0I1bjF2Tm1INmppQTlYSm50RUpyMEFCcFVENmhfblVQZGk3cVFGRVdMNW9fX0lvZjV2dU9FUTU3RlQzWUlaNkM3STh3X3REcE5GMkRNODdibUVZZTI5LW50VjBkbU90ZzFOb25NM2plelo1UTVYTmZLRHZVTHh0cVJESlJ4YVBrTlVWV3R4OUNYRnMwQmJYVjlrOWZJeVllajk1c3U4V1RMay13cDBEaW50ckZVSnB6SnFVNWVmSlpGVWJWV0JCeGhuOEpHdlJrcVpFQzlxNjBLaFVTQXRpWkZYWEdZN280M1MxRkYzclpYck5OMmxoTUQ2eGktU1pGMGR0ekthaHlKTnhNcUhpTUtrZWNsblNIcERFVEdNazlFYk1iUXA5LTc1eGluc3NNVDJCNEpROVBwSVV0RVFFOVpVMUZwWXlVZWp1aFlnN0Q3S3ZSQll4Y0x5amVxYjAxa0FKajkwZ2pyck1Eb010ZV91TkMyM0JSREZXNkJyQlR0SkpFUE1iM2ZRN1NOd085c3VwbTBhd2otNGNzMU9jTnBDQTVPckxYMTdwdC1iT0JINFdvQ0VSWXdtU2owRHk3MmJGd3VwcXBocm50U3ZUc1FpVFk2blh6a1A1M3JCSGotVENlVXpqLW9nZkFQUWZwU2pKSjlOZ1hYUTQzT3F6MGZkUndLdVBYNk1uNm9sNTZKUFAyU2l6enk2ZVB5UDBBZi1DRTdSVGlSRVJTSVMwVU8wXy12bXRjYlp0Znh5anpOcXZYQWo4T3VkVHNPYm9qVXFuTFJXZDRHYjlkM0FaUHJRNG5PU0ctQjRWWXZWUXJMUm55ZTlZR0ZsZ0loTHhBbDUxSEhob0VwMFpDU2V5MjExdDVZYzktRnVvTUwtcF9LTWh1R1hPbGFud1YwNzZvU2luSU51cmJZTkZPanpfTjFpbGJCVFE0WjZRUklETzhaY3EyRHBrZUJsOFhFbFBGN0hQd1dWZXg4VEVkaG92OTNmbE04SkZLZVBZZHBtdUdPMVRyOV81UzNmMXFmUk0ySjljS3l3Mjg?oc=5",
+     "title": "- Bursa Malaysia"
+    },
+    {
+     "source": "国会",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1N2UUw4MjA2d2ZwTy0yUU9ONDBIT2hNUFY4eHFVY0NkbzZsajc2ZGpzLXNMeFpBdzNXNGZxTTFrQmRxRnd4bUgtQnB6eXJyVHpHMmwtd2J0c2dURkVXOU1RTHVaRVdiYUh5Z3kyeHVQd0RNMWVTTUZIZ0ozOTg0djlweWdfR0pQZXNPZzFNTUo0VnhBa1U3TXN3?oc=5",
+     "title": "maklumat - Parlimen Malaysia - Portal Rasmi Parlimen Malaysia -"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Japan says data of 300,000 people exposed after cyberattack",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQW9oY1Jpd2xNSFVBczEwMThNV2lkaUJoV24tNTdvemg5cENLWGU2R0pjV29sOVdHcUd6VHZpNmVFRDM5b1dwZ1A0cGJqUVVaVUtOTUMxbnJWcm5fdUhmQkthWGFGaHpXSF9Md25Qejc0WURkSk9NYWxrQ2FrX3ZNZUkzWkhfYlNac05fdElTNFVRQkdrR3Z5X3lGZ1l1S21LdzZsekd5Sy10RFpKUy1acFp6M1F4R1hLRlc5QlZhZw?oc=5",
+     "title": "Japan says data of 300,000 people exposed after cyberattack"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FQUM1NmNBZExldUdxeER0N2xxaUs4c3NvWWJGRWpndlJoSEk4S282YlRKTWdPNGhHMlhyaEhfUGFzN29VeGxCNkVPbVN0bGtvLWRzdkdPU0dFQzEyVzE5aTFR?oc=5",
+     "title": "860,000 People’s Data May Have Been Exposed In AI-Assisted Hack Of South Korea’s Customs Site"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSnYxR1VpUjJOamlQVXlPejdjcjlZTk5GLUxCQWpfWWl1RzZRSllCVVhiMXVIbXBlX0FvRGxUQjRkeWpoVFkxb3hJWUd0QnE5QzgwXzZzcjFIamVCTjBDaFFnS3QweUtUTGxGLUV3RFZHOFptUG1fQ09uMkF1OEVUWlhLUTN4NGZVaE8zQjRKR2Q5SElHNURLbVBraWZ1X1U2NWRvRlBoQThfYlFMTXg3U25zVGJjMDljVlJFejRDdmJZWkk0TXg2SWhXYXNtQkJYZF9iNw?oc=5",
+     "title": "Data peribadi 860,000 individu mungkin terdedah susulan serangan siber libatkan AI di Korea Selatan"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+     "title": "South Korea says suspected AI hack exposes data of 860,000 travellers"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVkljQVpicVplSS02QmpnV0dDRWV2MUZVTXZ3TXZwTHhqNHlVUnRzSXJhbTYtRjh5Q2loYmYySC1ab2Y1TWFiSU50V3lEUHV5Sl9NOHRvZEZ3UzZXSU9wazNuQnBidWtGai1Rb3k1TVYweWI2TEZKSm01bW1WazY0U1B2SnpLSng5Tm9QOEstU0hkWTMzd0E?oc=5",
+     "title": "Japan says data of 300,000 people exposed after cyberattack"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "NST TV: News Videos & Reports",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oLTVfbXVuMlQtTW1KRUNkbU5KdXptNXFCNEc5aEZEbjJoWUtpeVBNUDNPcGd0X0MycDMtbzZNN2xkYVFXQ09DUlE4V19EZzJPS1dZMw?oc=5",
+     "title": "NST TV: News Videos & Reports"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41S0MyQngtV0VKd2h5ZVZac3h0ZEFrMVZhVE9STGVqb2U0UHNwamJrOGJ2bFFtQzRNRXBpYzJULXY?oc=5",
+     "title": "The Star | Malaysia News: National, Regional and World News"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rSHhJQUo4QUVEdVFGNEUyc05BRG9OMDJubkphTHZDOVhQWkczX3hNV1VtQWRUYUFjWmp4QTdLeGwwQmlLRjNXOGhOS3ZBbnNSajJaWWVB?oc=5",
+     "title": "News"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2Y5UkxJbS1tU09oWUIyNlVoTGlfTHlDaGozNkpwYk9VakJfUlBkTUVaVmROZzI4aHNvb0RYUkQ1OXpySnRLVExnaE5rLUg5TlNCeUlSUml2UTF3allpanFVU1N4N1RERXYweHJsNmJQUEllT1dJRVVibnJSTmw3YjAwQ1V3MmxuMDNZd2RoYnJQbFhLWGppS0ZsQl9OajZVTlE?oc=5",
+     "title": "- AP News"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "'Kita masih ada setahun, kenapa nak bubar Parlimen? - Anwar",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlhSdWFZY0dkWHlscXc2c1kxeFRXYjRoZjllTVBqdnFhOXpqajc0NEswLTBHUWR0d1pUM3RBaG0xdzAzQnQwNWx3NHNyWGhJb0pETHhXTTk0aHZiUEpTYUFja1hLQm5nQVFMQUxsYkhUTEdJX3NSNVRjNnA5TjFZVXhab3VnWHNHYlY4RFB3RzUyWkdxQzQ5dzZVZngxYzRvWUY3MzJua2VYWVJmcF9JM0hDRdIBuAFBVV95cUxOTHl6ajJ4ODl4TDBBUXYxN2F0Q0t1eS16b1RXUk5DY3dSZGRfOXJWSl9hN2drTlAyRUUzcXFIcE1YVWZlSko5YVJ5U0pFOVRZWkhmblF6MG4yWkxPV1NycC12bnpleFBRZllqZjhHSlprSVhzbEZSUkFsU3N3TkoxN2JrNV9yS0ZFQzdzVWlqLVN1LTVzbTFOdmRGa0hHMnQwQzNHaG5TbV9mVm8xUmdxNUIzOGsydzgy?oc=5",
+     "title": "'Kita masih ada setahun, kenapa nak bubar Parlimen? - Anwar"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS3hUMGRucXdZd2hRUF9ORjRSeVFTTy01Tl9WOExZWU11ckpqRkhQS0hWVmZyckg4WkcwOFJ4c3l2dlctZFU1RGl1UG0wWXdzeGVVcXNzYXh6TDZZMUxwaFRxbHVMdlpZOFp2b3FCeHVvSk1tYXN6bGZrZ2VVNHJTRVBoWVdkS3ZhNlFHTm1IYjRUd2UxVHBHQVdobw?oc=5",
+     "title": "Tiada sebab bubar Parlimen, dukungan masih kuat - Anwar"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWElORk14WEE0NThySjRkQjdnT01hUWtfQTdaOXNGRzB4T2NLZWtFZTVBamYzd2RMU0RGN3c2MkIzZHh4RUNEYVNXcWlMNXp2cmhtMXdmREdpejhCbEtzRFoxTHZBbmhLQnFUcDU0UHRUaGR5bVFIcGdjTUVuckh0UWhNcEtlQWg0eFNUbkd5MGRCQQ?oc=5",
+     "title": "Tiada keperluan bubar Parlimen, dukungan kuat"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Anwar tunai solat Jumaat di Masjid A'ishah Langkawi",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSHNpTlpvdDNMTVNYZTl3V2diMEVFRWo5eEtjb0xpcHFpNGoySG5acWNyU3JrTjhwTU1GdGxZcEdsbUdfbFBEUXVFR0dlNGdBWEQ1ei1Nek8wRTlpcXhxY0xXU2M5a3FsdFhCNkpXRzZmQTY0SGdfUWRUaEdJQTBWdGI1UmdwSGJNSVBLLUs4VzFkNGlncXJxZ1UzOXMwRXEzeTAzXy03d3M1d0FLLWfSAbMBQVVfeXFMTUJqdTI1UkNUYm9lQktINTlqVFR4UUEtUXlrVWc0RGt0cmJmQ0FnWG5Rb19aZ1ZRU25yVEhQQk1IaHl0NThSakt5bVJGRS1sRnhteDc1TUkwYXhRbWF6SzdxWDduZktPSjZZMTRtT2hfaTBIMm16RlJBX0t2eE41Rk53dWRnWXdNRjE0dnpISjVzUlc3YjdtelhzeC01a3lYeTRhdkdjWmZsU0hvOHdObEFMeHM?oc=5",
+     "title": "Anwar tunai solat Jumaat di Masjid A'ishah Langkawi"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSW9ybW9pRXZ3UDhXZWV3SDUyaTlKWDJjRnFwRFJXVkFPTWRsOWxINFpuQXg0czJ0SnMzSDJ0Y0gyQnJIaFFzclYwUjBMMnRsY2taTlAtaGtESlBhaS1SLWpubFJ1SzhaVjI4RktIeElYZFg3RTBraHFlVDJuRUxvS1RvWjd6b1J5QWE5T1NkRmNZdVNXMTNKQzN3U1otbnZKOUJHaWhFUDlsVWEyMXljZzdMQnZrZ1U?oc=5",
+     "title": "Anwar singgah makan tengah hari di medan selera Kuah sebelum solat Jumaat"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVzJLVkZ2UXZsMnBidkhfcmxNQUVEdnpkX1JKeEp1U1NsLTlubTZXNklfS3p0bDU3bFY2Ulo4SWQyLWFGQk1iN1dHYnZLQjdwUW5LRUJQdmRVY2lDc1R0c0ZLbHgwb1A3M0hpbW83bXRGeGNvc3hVWDRJVHI4M1d1TjhpdXVMby1obEtBY3lHZFhZM1dtMjdv?oc=5",
+     "title": "Anwar tunai solat Jumaat di Masjid A’ishah Langkawi"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "'Loading bay' Hospital Putrajaya dinaiki air susulan hujan lebat",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlBhYWFGMDN5NjdVdlBYTUM3VGVLSTM2ZTZWbG9OMFA1LURPRXAteXJKY2tYRllIMTlmVDVoUGhOSjREcFlzUTF4SDFxcV9FakZpdXdTZWpPNC1Landfajhvb3ZnZnA2ZmhBSm11UndONGsxREpIQVJwMGN6U0pOT0JaMjhCYWhHVkp3bjlNdlhNRER2Ull2eWp4VTJOMHkyT1lFQi1ETmdUQlFUYkZvaWNkWnJ6NE3SAbwBQVVfeXFMTlM0Q0NOM2cta29PYmc4SGRHeDd3cVBCb0JJY1FMQXdEbk1fNnUxZmFWUm5XRTFqcVZCTEpDR25CM2xlbFEwVkVidUVKcmEtMXRvOTlmUzJLejEydm1jaC1aRFJ5NHIwQW5hT0Vqay12cWhISHB4ZjZMNnJrZUZjQUYtUklzMlBQLTlCLXdvSS1tdlFNQ0pZaFlicWktUFdHSUh4ZlNCMnUwWm9QWEZiaWJLbDJ3c3prZGNQZGo?oc=5",
+     "title": "'Loading bay' Hospital Putrajaya dinaiki air susulan hujan lebat"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQkJRYUFBX2tTOUJYNzJHLVRSTXE2RXc0VWNxc0NGNzFfUlVwV0dIZERWTW9mQ0E0di1mSDVnbnhhYmJEQzdNMUMwX294QVZPM251RVhQanZIcjJqM21rU0JXVmRORXNTcG43S2ZSc0owQzBSTUhwcTJOWnM5LVhmbUNaV2Z6aXpXNDVxdjQza24xbmhEZ24yelJFRXlsVDJreXU4RVQ3RE10YkQ5RGZkY0pyYw?oc=5",
+     "title": "Public hospital parking rates: Put fairness, compassion first"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHhyZ0pWWGF1UW1KMGVEUnhPd2doVXRaaW04UTNMSW1nZVhOT1l3Q0F2VURGeTNOQXN3N1RBRUFmVjJ2bExReElqVXRUbHB3YUcxeFRGN3dyNFlpWFEzZU90bkZiaGFtWkpldnJ4cWdaTXppTWo1X09wbG9xQWd3MEJiSmo0QUZDQWJuREpZbTBsRC1wWXRjVmRTX3FuTG9vNjdRenhmVQ?oc=5",
+     "title": "‘Loading bay’ Hospital Putrajaya dinaiki air susulan hujan lebat"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "#NSTViral: ECRL passenger showers in train toilet, floods coach floor",
+   "summary": "",
+   "scope": "my",
+   "category": "社会",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVJsTEJ3X29QckIwODV0QktZa3dBZnBUSWx3OGhHdXNINzRveVpMVE9WajkzV3o0Y2pnd3JiZThWcnNwbHRPNFBlR1puQzRhXzlRZ1JQaFd5Rm9Mbm5wS1NLS0hUVDVzWGNxR3o0dFVRa3RYWmFkVm9jU1RwVm9VbmR0Z0xLVzJXVmRQeVlSLUU5bjNlaDl3LVJDUnlValpiVkJnWVZmOEthX1BCNmtKOEw5LUZoR29r0gG-AUFVX3lxTE5jOEtZQWd4WGFPbDNOcHQ2OXkwM3ZTTF9wbGhLLWNnRWM0WXlaU3BTdTBhcXEzT1l6Q0N5VkFScEc4Zm1EeG5FV2t5bVJRRGRVM0ladGVhWE55WnB5X1F0bmNoNTB4QjZULUZZaWJ0eGFYSEI4eWpHWjVBbzlGRFpua0xETWRGRGk4LWJRMmpOZTJodmdyNUpRVC1tbmpuSWFUdXBNN2JCOGJ3bTJjN0xKcnN4dnlkU1djbXFXVWc?oc=5",
+     "title": "#NSTViral: ECRL passenger showers in train toilet, floods coach floor"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEUxbGpSR2JEMnFFMjNhTEJQRTlocGhoOE82aEdwbC1EclBpSzktcVBJOGRudFM1YjhCZlpsQ3V0NUlrVU95aFd3Nk9NLU82cFVrNUcwTHkxYlVNZ3NTcEU3R3Zpa0p4S2hsRkhZNlFDa3JSMU1mZjJ5UjZ5eGJDR1FVRUFBLU44MWZjdU9MeHdBdEgwWmtmaHhqQ0N1emJtOExpVXV1cnVaNVVnYVN1U1cwWVZBNzVlSjJKdFdkVlpNdw?oc=5",
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Nacsa advises public to keep cash as backup amid holiday cyber threats",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbU5mT2s0SkNHeGxXcXJsQUVOTlNFWVhVYnJMTDZJS1MtN1ptTklndjNrYWpwanNCRDJaQ2h2ai0zbDQ1X1ZkWVBkdE5iWHJEbzEzbEkwQUNPdVlkanFzZFV5bVJNTzFNRkFqRzQ1bG1fTExFcWtnOVNGU2VhckNzZWVyc1pERTR3QUNKaVdxYktFUVNtM016ak5zcGNJd2NhVUNDWi1vcFdkVUt4V0kwMmZabmdqd9IBuwFBVV95cUxPcG1KTFJ6b1hrZ25QdE9DSFhYc1RuaF9TYzJWUEhPLUZPUTZGN0F1YUhmQ2d5UFB1cjgwaDVjZnpIMFV6U1hIMTQ5cm05WWdrSjJ0bzA2WEhNWnhTaTRZODgteXc3WmNzTFBqbnNwbExBMURHQ3dlZHU5VkR6TFFlakhTNDFuX0FfYkx3Q05KZF9CUGJKNzZ5WVdfS1p3UkxjZ3pmazU1WDhDVXBrNjBkSjRzdC11MHJxRkx3?oc=5",
+     "title": "Nacsa advises public to keep cash as backup amid holiday cyber threats"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnZyWC1kbENxT2VmNEVKUjkwazYtcC13MFhaXzZtbVEyMnItMDRsekFzTThYaExzczY5ODJKTEtJZEdwYk9NUFdHVUJCLVF3VXo4OTIzZDdiMFlHb0Rrbk1iYVE5WmU0ZEVPcUVRWl9xeURFa2JzZ2k0MzU5NTNaazFoX3hLcTd6RENLREo4QzlxY093TUViWEt5T00?oc=5",
+     "title": "Cyber threats prompt banks to beef up security"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCUE9zWUlieVBUSGJ4SmFDbWxvMUZvbXM3LUJOR05jX0hHcmpad2gzNEF2LUx0WHRMT2pCQWNnSnJtOE1iN0J5UHgyTEh5WVVUVjB3Q3FaQ1RPVXN2LUx0djV3?oc=5",
+     "title": "Cambodia Urges Public Vigilance Against Rising Cybersecurity Threats"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "'Strengthen personal data protection as cyber risk grows'",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV2Q0Q096aFJaN09mdlktd25ETTJuU3JFRWQ2MGVTNG1ESVppSGI2cGJ4RXRqSHFnek8xMDg0SHVJSFRiY2twakVxRkxrT3h2M083ZXl6YTc1dzczOC1oMXZ5b3lNVlJVcmM1eFhhb09RZVl3NUt5VmFoTEd6MkVHMWxOYXJRNXBoRjZqYTdkc01QbC04N3J5WjVpdm9mRHlaVEZmUl9R0gGrAUFVX3lxTE9Yck5zbHFRSWE1R2VLMXFpaG1GUTBWcHhYRm8zNmx0Q05ieGhEOTdUSlFYWC03QnB1bHJXYnJrNllVOFd4QlB2MmpraHNQN3B3bnoyVGhMVW9lTmNsNEFaRllSQ0Nnb3owZmcwODhETnVHcTlxOUJjOFhaNk1SdjV1NDVPam5hYjBqUFlUajF0WmhSZkZ6dUIxdm8xaTdVUlFlS3dEM1hhTi0wUQ?oc=5",
+     "title": "'Strengthen personal data protection as cyber risk grows'"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMU1YdXRNQXNua21uVW55MXpFTUE1Y1lTUU1HQTdGaXloSFpwMDVQTkwyX25PV0c5Q2p4MC0wV2JuUFNGVEZTbGxDeVJVbmo3VkVfM1FROS1XMkZveko3TlcyTXZsMEwzOEdkR3BPei1TdUI4OTdGQWg0cU9aU2RkTk81MTVIY3FzQlczdWVKQXpRM29UX3NBTDZLakwzemdBQjdKdW9RNFJoc1hiWThEYlRWWHUtRjdjTlo4aA?oc=5",
+     "title": "Yinson strengthens order book with RM15.1bil Petrobras deals"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MSi1pVExvLXRGbFVSS01SS2lUOW5wOUNEWlR0Nl9QbDVPQTVyR1hvTjZQeUtsS1ppa0lLZjJyemhzV01GOUhFMGw3blpGRnByWldHbjlUYk9HQQ?oc=5",
+     "title": "Anwar Calls On Malaysians To Strengthen Togetherness This Christmas"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Pope hopes 'peace of Christmas' will 'grow and spread'",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbEp5SWl1SUpTSHF1TDJibjNjTkEzeUpzWHVfR0tDVjBMZjJ0enl1bHdrWTQxT2RwRzh1VXZfdUhQZUJpcjZOV056RnBTUGdiakxqS2tGSWZiVnBzZWF4ODI3Rk82OE1JRVpMMlc1bUE5bDJVZzBTTDdsdjRfWXZObDUtcFhyTlhqV3Noc1VxMmMzMjhEMTdTSFVFTVd1azAxOWpvMWpiN2JzSks3TXhGNm5B0gGkAUFVX3lxTE9jTW14dl9VdGV4SW1OT0Z5VkNOSnYtMmVNczRyWE9IVUVZc2JMLXlXdWgxakFZX1hEaWJtcTNFam5fVzhqTngySnpWd2VKMGhhUHJOS2V6dWMzeXFtTU5RUWptTUY0eVdWTjNpUTFnOERIX2V3V1BONHVmOHV0THJ6MXFDWXBDRVdVaEVPNjdtTEh0UlROeEt5cUdxWHdWRHdSNTVt?oc=5",
+     "title": "Pope hopes 'peace of Christmas' will 'grow and spread'"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTmRzXzVWS2NhVmRNMi01amZJRDJyS1dvN1FwT3A0ZlpHc2Ytb0JfTGQ3Nl8zYUZyaHhMTVc1bnAwMHBKQ0ZyYVN2aGxaTVpuUDFCRmFqY2RGOE1fYXMzdS1Rd3ZMYnVRQ2VmTndMc2ZuNk1uX3A4cTRnSnJKS0pROHBIbVVPdUhlMl85cHV0OXMwSHk4bUVQWWdSNXBxZE9BR2tBc1ViOFJpNzF4YmVHLWR6MGlFS0pmdFhpOGJMRnF6QQ?oc=5",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN0c5TG9oUTR3MUtNOExmNU1jTV9ENXZaRjVacWZZQlh6QkkyOVdFcFpZTF9WMFFZVEk2cjZVV0dvT0Zhek1DQnVyX3M1ZlAwUjdoOF9NY3FjOWdtSDVZQ2p6NlJHcm5sVGJqY0xoanNyWDNzOEVQN2s0R2tGXzV5bG56LXZiYVgzM3lNLVpoclFKemdiaEdLWmtuX1BOQUJIUGxsS1Vn?oc=5",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "I advised King to accept Ahmad Zahid's resignation, says Anwar",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYm5Uc3ptcHFDN1BIR2tDX3R1SnlOaGhHOF9PR2JQazBOWi1yUmEyUGpiekhXQ2ktQ2pJN1YySkdlMkp6NmMzZmpobUd0RUpqekwxRUE0ZkNaZzFkQVVfUTZaczB6c3IteVVlbEtPQXlmc2xMcFJFcGZiWmFnMmdZSUFSZE5xZHpHWUhNeG15b0tiM1NjaVlXMUhpb3B6ZzI4STJ0b3hfc1lxU1ZTUlR2ejdFWQ?oc=5",
+     "title": "I advised King to accept Ahmad Zahid's resignation, says Anwar"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ0RIeHlxUnZoVzdrdzdBYnJBRVV0SWtrX0RGX2RtRERiaGJYUzhrSGt6eVVVYXgxQ21FeVBwWFNIbHFiUEZtcEphZmF2bDVPaWRiMjVyOWxuRVo4NWU0ZkYydlpaS3pZUU12VEJwR3R1dF9mdmM3Z3d1VEV4ZF9Gbml2dFpIeGoyZEdNOFRmSmZBamVZNEdKcG5lQ0djZG9URkxmTUcyZko1andDZUpR?oc=5",
+     "title": "PM: I advised Agong to accept Zahid's resignation, no other choice"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CYU1lYXlKU0hES1pZR3lwdW95RDhNcUlZbm4xYnpLMkIxZklKSHlmTWR4MFFhOUtSaXBLLUFkbndiQ0VzM0lEQWRpRjVHejQy?oc=5",
+     "title": "Anwar: I advised King to accept Zahid's resignation"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Christmas wonderland",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6RFIxMmFaTUtkZVJxLW0zamlqSG10R0N4b0F2UWJiUm9PWWg0TTA0X3NDY0NGSUpqN0dTb1RYY1BwZlZYc0NpaVJNV0hMS2V0RkQyR2hhdUtpc2M1cEc0amRPSTd4Uy1UWnJaN3AzN0JaSzg2WEVhbWJ1aXU?oc=5",
+     "title": "Christmas wonderland"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTYUI5cXpycHVCVDJOdUZOMmRiMU5qd0dhY2EyOFRneWI3N3Rac2ZZWXZjVGhzZUFNcGFFYVBJSncyazNuTHlKcklsakZBNkZJWTJnaXZFcmtYczAyS1dNNC1uYnE?oc=5",
+     "title": "Selangor Sultan, Tengku Permaisuri Wish Christians A Merry Christmas"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcXMzNUs3VkJPZDk1NTdlVjJJQkN5dHNTdkRtLUFwMklDZGcxdWVWXzczdHp6RkRIaG5IRXo4N29sRFAyTDl1UFlKN3pxOHYxaTlrVjhZTEg4OTRCZWNTSlZXWXoxSkJ2UkR3M1oyeVBkZDZNUk1HYXNKdmxEdm9aUnY0UzB2UnViZWxTZg?oc=5",
+     "title": "Germany news: Christmas marked around the country"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "'Even president hasn't said anything', Johari hits back at claims his Umno membership revoked",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOF9HVGQwdnRMbVI2UVhCUjE1S1pzd240dk5Rc00xRHBIbzFzLUdTUVJyWmpnNGY4WXNfSzloVDhBN0ZKOEdHUDlOMzRjRWVLLXBJZ0FVVl9pUXNVUEZSQUZtS0QtLUxkcGNJN1J0SmxCdjd5QjhJRUo2Mm00akxCdExqNzZpUk9CUmNhTjNkZnZ1X0ItZ3FZRUcxLV81RDB2cG9xOVo3dWJPRmZyUTBRS2dPbnJ3bXZtanlpakJ0ejJHZFBoM1p6X2Zn?oc=5",
+     "title": "'Even president hasn't said anything', Johari hits back at claims his Umno membership revoked"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVUp4a2hMU051WnN1a2xZOXZHNHBfcjJ1VFVZNlR4VGl3bG9aUktNbjZYSXJraVpWcF9VN0V0ZmJhYzJaaUJ3OHgxYlpzWm14ek5IVXpFazIyT1cyNmxpVlRwODJydnRnbTZVY01zQzNWVV9XM2JONWNnN0dULWJSSFJLNnhhQkNWMTFST1pZWVdFaHhueEFsdXVzcy13WmlXWVV5SzhUaTEwQUZheWhYNklzS3dQNlVXcXM4RGJTUDVGRFV6UjBPdFh3?oc=5",
+     "title": "Johari brushes off claims of losing Umno membership over Cabinet role"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92X3NMMDVkU2xaTGx0Rjc5QjVqZHp4TUg1Y19qLVVHRWQ4ZFF2MG8tVVVMemlyaDBIVTNmdWowM2Vnc0hiWkc5dHoyWGo5LV9p?oc=5",
+     "title": "Asyraf Wajdi urges Umno members not to attack Johari Ghani over decision to remain in cabinet"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "PM says no need to dissolve Parliament, govt still has majority support",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzYtQVRueDJhVll6alpZdlEwanlTSUt1dnh4R3VxZlJYSFJ2Q2diT0hnTTVFWVFlaV9vQ201MFU1RFpEdlJGbnZFWDM5R3JhbUVEX0JhMjZLNVJ0VWUzcnMzUUlJWGRIVEsyQmNLMzJMTFRKNmJ0NURVcFFma1hud3Z1WDFUYlRJTU5Ic2VpUllFQnpSSGJFLUVGdGxWdDBIWXdONTZreXQ3SC1Jc1EtdW1DVzE?oc=5",
+     "title": "PM says no need to dissolve Parliament, govt still has majority support"
+    },
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmNmX0lUanFKb2Q4X1R0TXM5SHg0VnN1eUUxdlRjbDhGbTJrdF9qM2VvV3RIcFRuWk1CSHFtSzU4c2MzNnFzbEVQU2UzcENkQzZCTEhfbWQ4d3U2RVR1NFJnNEg3VUI0OGlKZHkxT0ZyODF3VlFLNXk2aFB1ZnN3azYyZi0xS3kwVW9VXzExT0lyZFh6WnRzT21Makd4MnNDSXlIRHJjQVFxb0Nla2tUbkFnRWVHbjhlejE2REJDMVZXU01FQ1hnSGotOS1SSmlyWW9DR2Nsaw?oc=5",
+     "title": "Desire for power behind calls to dissolve Parliament, says Anwar"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91Zk5nX3VTTjRXem9XZnlKbFZoVDVKT09NbG1wdnAtRDFsS29CRElLQUV2VERURmZJM1hsVE1CU3Zia1BSMVJnb3VPTnUyR3FL?oc=5",
+     "title": "No reason to dissolve Parliament, Anwar says"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "In Debra’s dream home, her loved ones spend their first Christmas without her",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeGdibjRPd0ttNWt6aFBxSEw5UkFlRXBOZ3k3VG9DRkItNVhNOFFRcHBXRzlINTIyaV9jTkJjT3NZMVdPX25LRndHd2psbVFmZGpHUUJaUElFTll5NS1yQWNFMkpuQlBwVXEybS1EZ0NSTElyQ2dYTGkwdVhCMmVGMlE3WGFDTW1aOV9QSDNhX2FqVWE5YldIOVN6YUU1SmNMMVBJRFRLb19xWmZ1QXlCRkRPU0hkOWhzMUZUR0NLdENlX19jdjRjUV9ab3lrMVg0S3Qw?oc=5",
+     "title": "In Debra’s dream home, her loved ones spend their first Christmas without her"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDcHZUbERpQzg0N3B0bkYwNVZnaWI3bDY0cFRSSHhkSWNyRkxuZG1OTmplaksyNldxMWE0Q2VSQ0ZwR2FjNXQxYkRmb0pkdjNMSG1vTi1BblZ5S1B1eUlkdUFR?oc=5",
+     "title": "Gaza’s Christians Celebrate Christmas Amid War, Pray For Peace"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmk3cE5aeDRadUJ4NFVsNnFqcVZqOU4zaWNPd2NwRS1IblU2MURISmpSSFZqZ1RqN2ZwSHIybk9KTU4tN0htNWpsMGhaVUctX0EwUXlubzY4UnlNUjFZTnd3N1A4UENmOG5HSVlRSFh2VFFEeFRkVW1WOHBFamRPdTd4a1BlOTZXSDZqSmZwSnhCSnZJcUI5UnhLMXhwbzBDd2ppeFIwVFFhWFk?oc=5",
+     "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "China Threatens Retaliation As Trump Says He Will Sign AI Chip Bill",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 6,
+   "owners": 6,
+   "work": false,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44azFYb0lPTFNkR215ZWhGcl9yRmk1SFplbXc1d1dCU0Q0X0pZLUtQaWk3V0Z0V3pUcURfeG1mYURnYWlOalhxemM0M0VJb0U5cXpmWXRmRFM4ZnJvM05PaXB3?oc=5",
+     "title": "China Threatens Retaliation As Trump Says He Will Sign AI Chip Bill"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZUWpOT0JpQ1ZHQ1RuTzcyMlhzdmJ5U3lLSFBKOVFlU3hMUVJYNE9QNnkxNjd5b2FLLUprYU13aXF1c2U1MENfSWJJaEJoZjRF?oc=5",
+     "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS3ZodUJjOFNENlN6V2VPeGhLYTZiaE1VWkxKTDhoLXdzV0NrZnV2S0pUZlFmS2E0ZnpsbndhZlZVR2JHQjVueTR6TkJsa1VUVS1Fc2g4NEpuSFdCSlFsbW1vbWxvbEVKUnNOV29xejhRdmZYQXRRM3dKR2ZuX2RiVWhIa1JSaHJ0QThxWWVsWmd6eE1zaDhSS2NFLW8wOVBTV0g4bDFGSXJlQm5faXVtY2RVbkg3RjdYdllJazlYZkdJNUkt?oc=5",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5",
+     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Australian mainland set for first white Christmas in 20 years",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 5,
+   "owners": 5,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CTXlJeHdEWGV0WmZVdmpxTTM1ZmswRkFrc1NFU05PZ29vQ1pCUFpzaHhRQzVGbFZ3RnlPUGVXeldMcDFKYnpTUngxX3F0VENBcEJGdU5TYUdPaGc?oc=5",
+     "title": "Australian mainland set for first white Christmas in 20 years"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5",
+     "title": "Australia's east coast battered by rare Christmas Day storms"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON3hNUkhoQW0zQXZNNTQtVWZYaHpnUXlIdTFRcy1UdUdHTVk5aUplQVNaaVBBQ19OMVY3SUVhaFpPdHlEQk1IbkU4SmlVck1OamVPd2RfNzdHeVpqZlV6RzN4X0RNODdEMEJvRXBsLTRZRkFkSWRDU1RLMzNTZVBucklTWFNCM05MN1JQdmtONnVyWjNqOUZweEhLTlNTMzRyQkE?oc=5",
+     "title": "Australia's Sydney shivers through coldest Christmas in years"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcThCUlFwSXlnaWxaZVU2VGZ4Zy1xS1dPX290dUx3NWluY3pVellyNUlZbWM2aV9XQnpEd1BaYi1lOEF3Y2lrQnUxZDhnUTdwRTA0bW8wYzdDd1Z4ZEE1UWYtcEktWTVsUFV1U3NJTHNiSjlVTkhBR3gwTnRzSWhVRzR0NkQyMDNKaHJhZEdmRmRYUmtJWjdhaFkzVGlDdmlGTmRHQVBsT3RWWldPeVBFMWN5blViRzhtUGdwSWRtR1RQU0gtMU9yT081bk4wOVllRHlSLWV6QUtBTml6amVz?oc=5",
+     "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGphVWZhZ0VueGFqR21ZRENPcWI1YXJhYWxYczNZSEJyN3RwRFRtUnU4YmF6UnJ0bm5ia1dwRmNkdEJaNGxfS0R4TVhHQ0N0Zl95ZTdfTDhLcU9PXzZpSVZuUno2UFZMQ2dqWGoxZEI2N2E3d3JRdThtTlBFbmhPN1Z5NNIBgwFBVV95cUxQS256SGJDRmg3S3Y2d0J3MFUyVzBPVC1xUTc3V09nOTV1UGh3XzR4SV95dEFtWHo3czBXWVdNcXhTVlVIYURfQ2REc1VpOGp1bWVVZk5Kc1drYzRZX0NTRU5HOV8wMktTQVZUdXF5M1hBVjRBVmNkcGtFVjhJekgwa2JzRQ?oc=5",
+     "title": "Sydney records coldest Christmas in 14 years"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTzhvSzhfaC1yNVRqd2o1aENBMkxTMXItdGpRTTRtWGFpNWVPXzdKMExxd3NzWXI2VF9pb1FxOUhodVJyZzVqMi05NHI5MDNyMlFibHAwcjFxY0lPS3Fkc1V4VUtNZTc4enFFNzUtZ3RHanRZM2VFSy1XMXdCU0NmM2lkU183RkU1ekU2LWNoVzd4MllGWUFMUlN3NkFsdS0xTzl4R3E1UDlBM0tIZTk2aXlQMA?oc=5",
+     "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sa0NpdS1iRE5SQTcxUHNzZW50VTVnQjYzSE1YVjZKc1hfZ01YODR2SHlIRG9CS2x5Mm95a0k2a2ZXUk5TbUxrd2ZrbGVfUFF3Vkx0bXJCbl9MdDA?oc=5",
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+     "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWDNjRmNyd2YtbUNnWGZadVZuM0JLU0hGa2swdDRjV05mUzNUTzBlSURwSjVDZjZBNWp1eDZrS0w2a2htU0dBNy1jb053SUlLUC1TdWozRy16RF95Wm1OeXN3WVZNbGFpRlZUVzRpbURzWkZ4bURBVmJmUXR5NTIzUnlJZG5NeGVTSzVOT0JsbldNNjdsalVVa9IBmAFBVV95cUxPQ0kyRWhWR1Z5X1RMNDlkUHhFUTlnVkdpNXpmRnRMbERmMFJ0TnNnUlRCYjZsLTNaSllkMnNqUmUta21HY3BZZDlWdHk2XzNVbzZwRldxMDN4YnJBLTRIekdQT0J3LU5FUElDbFQ2QnYtZkJHUXZsVkJjRDRjUWNWbmhnazlTLXZQOGk4enRDclVUU28zRlRHUw?oc=5",
+     "title": "Bangladesh braces for ex-PM Sheikh Hasina's possible return"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYX2oxVkZEUmxVMjZGc0E3SW5FOWtRVndGRWxqZ0JDSG1mWjZOYlNPVFRnUTJ1UldxV2huMlBfR0EtOHBBSnlrclc1SnFObnM3c3diYmJnbU1RN0E?oc=5",
+     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+     "title": "Russia and Ukraine swap accusations over Christmas ceasefire"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnhHbWZFNURpVFdiWG1teUZ0RU9ta1FPMGJZdjZEUXg4NjlPNndqNjBCb0FLcGVEejFKTEx6N01veW5KdEV1YmthSGMyU1Bjc1puTG1lM0RQYTBuVjZUckt6T0RQVWZTYzB1UG5NOENLdVNHYTJoR2RUWDdDbGlaSjljZTFMRnBHTjZidFJFOTNKckh5c0VhV01NMkQxR25nRlk0VzM3c3E2WUZBNzdqWUtuWTRxZw?oc=5",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXp1YkNtSXdzNENaYnRYZ01nRFkwQ0R3eTVJVExyU2tQUldUSkJBNkl0NWZCbk1HMlZFbl9DZDNQNzNOYWFrYmxSTkhBSWJXYzFCRlpvNFlBTUIySVcyallMb01rRjVfeXJaRHE1UDAzSUtiZmgtcnlqTWlVbGZVN29Ecy01TnVPNTN3N2hKZTNPdXJRVnhmSEFYZkV3dVV0TkQ2d1oxUm56c0xOWDN2VGdJTmV0QzBBcy1Cc3BoMA?oc=5",
+     "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding - DW.com"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Watch: Why talk of US military action against Cuba is growing",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uQmtZM2ZDNXc0Wmd4ZGRTZWlJN0k1ZkFWbHduNGZrLXhQLWd0QWVhVnF1WWpwUkRmcW9jTzNwdENaVjVXU3JoaGYxM1BYeVlPclFCaHFTemg?oc=5",
+     "title": "Watch: Why talk of US military action against Cuba is growing"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+     "title": "Cuba on edge as rumors of potential US military action rattle island"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeGVuUjlGTmxCRU0wU2dkenBqaDJmUHlUX3FodHRNY01aX2RNS21mcHhoYWE2czBEOXhjTS15em82QWR2YXhpWWNKV18zdnZEODZBSDRUZ3BRSzFJWGZZazBpNVU2eHRHY3VFa0JTTGNDRDFOd3VNNWF6aEN0SUZPQXVXNTdsM0x4ME10OVEzZTZXbF9Sd3NDdGZld2lFdzdRbXE1MA?oc=5",
+     "title": "Trump says weighing whether Cuba military action necessary: NBC"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3kyNEp4SlJ1RHVaaVJEM0JaeWxsMU80VGp1TTBSejhnWm93cEtmakVmTWFBVEV3LTlHbElTNmF1VmNqakp3SWFGRGctOE1senZsOWU5ZnMzTlc1TGZCQ0pVR0QzVWJHSWM0QnVna0VZSjNPdDl0eVB0S1JOUGVDejd1N1NWejQ4QWsxc1lIQdIBjwFBVV95cUxOSkozQ3gteV81eVlYVy1WampMLTNKVS10aWdXQTVJVjdYMS1iM0pDbU5WaFhoZzRwQ0tqczlINHJOM1BZQ19NRlVlbTZ4YjVaT0ZfR291My1zU3hJbTFWLUhkdE9fSHJKalpCY0wxNmNOSlZ5LTY2cloyT2JlTzBKTlZVUjFnSDhCbjFwM3FIZw?oc=5",
+     "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+     "title": "Finland says object it shot down was likely to have been a Russian cruise missile"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+     "title": "Finnish president says downed object was likely a Russian cruise missile"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
+     "title": "Finland says it likely shot down an armed Russian cruise missile"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMGpnX200eV9zSWlDTHM3Tk44amhYbzNSWFk3UTluNEdWRHhaXzh0WG8ydnNrNUNNVmdFajc1S3NibldwR3BJenNPS2V5VWVvZmg3d1lhRlpmNEFpS29jd0tfS01GbXBOSWpyMHdYeWQ2UXNWM3hCeUEtNmtiVV81ZHgxS3M5VFNEYXNMOXpuMEZ4aXRXS3fSAZYBQVVfeXFMTm9PeklBOHJzczdyQ19pYjdRMU82cU01RzczUVVaVnZ5bWV5cVVhR2Fsb0ZaUnJ1blBjaTUtMHBVQ0hYeENLbXJkTUE0TDJheENMTFNtUi16UkRyWXZXd1NaUUhQdXVab2Q4cXRWdmxSZEhTNWFUc0c2YVE3QU1ReHJmVXc2T3BiNzZ2Z2JFR3R1S2hCcWtR?oc=5",
+     "title": "Finland downed suspected Russian cruise missile, Stubb says"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+   "summary": "",
+   "scope": "world",
+   "category": "司法",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+     "title": "Meta ordered to halt sales of smart glasses in the Netherlands"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUFTR2Njci1LOWZLMEp5eWRuOFpPR1JSTFhIOWJkWUhnbmxJNE1kWkJVdG9vek9UdElwaTNuSTFqdjdXR1UtTU5JbGZ6dE1HNC13R3dUdGlCMnU3QUFmZnc2ZmFWUklrZkZCcG9ibktlcEQ4YlpvRW1FMFR0dXlkVkNHcm9UeW1oY0xvMm9jTDNTakZaMGpqUTZTSWN1U0VMZTAySzctV0lzYmg2YUNBelJVX29HQdIBuwFBVV95cUxQUzFkdVBFUGRBUEVWTjBheFc4MGJMeHdLVXhkdE9wTXFrdW1nOENvdkxTcHJiSEhheVhoSDBiOWJERU1PYklrZUdZemVvdVpnLWNLY2JCbnVMazlLVm1vSkF3aGFWRTZ1MEl5bkNUakRvOWgzWUtxbnVDcDVBN1BQMmFCaDdsTi1zMUxadXdrWXRYNE5RX25Wdmdoc1VuMHJpdTE3TFZzWm16U1Y0NTN3WEVQQkhadmtLUE9V?oc=5",
+     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWpRMUoxMmstdTlBYlpWUVp4NGF5bVBtYi0ycU9EbktUSDRocHB3Tzk4OGNlN0RCbGRxYmNxU1l2UzZMTDA3Y0UzN3R4VS1FLUozdkJmM19LYnFFd0JKNHVldDV1SzF0OXE3Vk5TQk1pZk1DM2Jid0VYRl82SUdZeng2R3g0dUoteks4Zll6T0hNdkxsdGsza3dVWVJHWUhGNkY5Y21nNXZQaENiQUE?oc=5",
+     "title": "Most Britons uncomfortable over use of smart glasses, poll finds"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFRLeUc2VXRxSGs1YWtvRzZmN0NtMG1sZkJmakZkaWM3cHplbEFOTXE2alBvREw3VjZjT3dwWVVUNUtpSDRBTnVLdW1fNzhkNTJsRFZUWkVnaXprNWY4aWUzLTRrQUZObGFWVlhpemhSTnB2TFBCMENJX3lnOTBFcV9Wc2xFQzM5eGNOVDJENGdfWGJqSEgzTmJB0gGaAUFVX3lxTE5CQkJfNXhjUk45dkZ3QXNjWm9sVE02c2p0blJVS294MnlhMHJoOGsxaGJscnJqNGxnZGdfcDdDcy1KMXM5X1hWWVhqWmVDLWtEMnJHa0JfQXpLZEhGN1ZGS3FpdWJ0V1dBY2p0Nm1lV2VZR0duZzlEM3cxVjVSaG84TTN6YUpaUktOOVNhS2Rnbmx4NXE1djA1aGc?oc=5",
+     "title": "Meta ordered to stop selling smart glasses in the Netherlands"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Latest",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXUyd0hoUE1YV05OalkyZU5ySkg1YzZ1Z2NweHFOdHdQNDkwU3FTU05FdFhWWTVjX243eDN6TldyaEhucldydlRIcW1FLW95OGdhSkx5d2E5MGU4dUdWQXNudkIycEZHRy1ZVWR4ZVFxMkpES1JHYUVjWS0wZUJ1a3daS0V3QQ?oc=5",
+     "title": "Latest"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUxfenhaSTFjNHRJNWFGMWFFYWxiN3BjYnRGdURGQkZpZWxvUW5KSVZGVHpGYURQTTc2Nmw1WDVPRmlJcFFqRF9XendyYnJGdWRCMEFEYW1WZUt2Nm51SzExWG9KdDAwWHB3bC1iWkdaWlhKNTFQQUF4Tnh4b3hneDk5Qk8?oc=5",
+     "title": "CYME.DE%5EE11 - | Stock Price & Latest News"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5dFRKenVYaC1OY1dpVjVHRUtYT0ZYdzY3T2k0TjdmaGxDNG1SamUwV2ZrVF9UQjlyRVV5UW5RckpnWkNwQmR3SWlaSkVLV2Q0TVFPTGpB?oc=5",
+     "title": "China latest news & coverage"
+    }
+   ],
+   "new": true
+  }
+ ]
+}

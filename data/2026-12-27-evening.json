@@ -1,0 +1,35 @@
+{
+ "name": "2026-12-27-evening",
+ "kind": "daily",
+ "slot": "evening",
+ "time": "2026-12-27T18:39:31.688012+08:00",
+ "items": [
+  {
+   "title": "Anwar menghadap Agong esok",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://www.bharian.com.my/berita/nasional/2026/12/1778002/anwar-menghadap-agong-esok",
+     "title": "Anwar menghadap Agong esok"
+    },
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/27/anwar-menghadap-sultan-selangor-bincang-perkembangan-semasa-mb-baharu",
+     "title": "Anwar menghadap Sultan Selangor bincang perkembangan semasa, MB baharu"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://www.utusan.com.my/nasional/2026/12/anwar-menghadap-agong-esok/?utm_source=rss&utm_medium=rss&utm_campaign=anwar-menghadap-agong-esok",
+     "title": "Anwar menghadap Agong esok"
+    }
+   ],
+   "new": true
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "name": "2026-12-30-evening",
+ "kind": "daily",
+ "slot": "evening",
+ "time": "2026-12-30T01:27:10.556471+08:00",
+ "items": [
+  {
+   "title": "Labuan MP appointed deputy minister in Prime Minister's Department",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 8,
+   "owners": 8,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUMwdFRKVG9NbndSSGhGVE1GODJJeUJXZVh3OHhiWlk1VFJ6bjhuQ1R0SjRwOUF3WGtXTnVKU3AwWjVqZ2kxalQ0REtvYzBZUElZNnRXTEIxZ252MVQ2Y09meWItdUVxVU5qbGxKNmJ2cERfTVc4NnpfOWYxY0VYX1pKbktONlVTMnYtSXJLRkVpTEZyZHdnWFRlcFJYQV9yNXMyWnZkS2RKQnhpTXY5NzNUQdIBuAFBVV95cUxPN1ZBXzZ3WkZiQWpRaGFnakxaQmdrVm5JRVJOdU9pV3RkRE1XSnVmdWl6elBzOEdMeldYbFh2SGxXR2hBTEwxM3pIUkhRUWV0Qkk4UjhLUndqajdMLWpWZ3B1RXU3aExkX0tRWS1tXzJ1elUwY0hEOEkxb3lNU1BYdjhUTXdYTzhaeUw1UmRsYnMxZVQxUkdoZnNFN21iNDZnVE1pMVVva09IVHdfQS1TYXJraVNKYUxD?oc=5",
+     "title": "Labuan MP appointed deputy minister in Prime Minister's Department"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSFpCLTkzTGJ2c2pyWGVSR0NLUW9DV0k5TlcwejJOUjhDQUNHRENfZElMTUFlaEJUXzhvVjZuRjY2azJIc2JiM0tpSHZxUmhuUGpkVGg1cXY3VERXOWpEckNsN0gwVGpMZzhoNUJqRmp1T2ZLaURQcGVFTElITjdfTzhZeXk0RExxV203ZWl1UnRrMlhpZHlkRHI0aFRSME10X2o1ZmMtRGRwckVIV2o5SGxTQzFsYTREZ0EzVV8yejBQb1FGallYbkRSV05HUlRYQWVqLVVTemdNQ3c?oc=5",
+     "title": "Zahid offered post as Minister in the Prime Minister’s Department (Special Functions), says Anwar"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTAyQndqSFhtaWhNRF9HY0xfc1FlQXREQkFjeC01TWVjOXR5Nldwa0c4TU5rWWdaRXhQaVdVRmhkejdYWkpCajZ5cHF0RjR4d3JSWEIxd29EVWFFT25ZSzlPM1AxcXdwZ3lGYzR5cUJ5TExETGFfWkF4Y0xNQkZqb1Npa0REWm9ZMDRFSkphdzE5RXU3OVZieWpYblJiVE5PcG9UMm94VnNIdF9YUTE0UkY0Yw?oc=5",
+     "title": "Cabinet reshuffle: No DPM post for Umno, Zahid offered job as minister in PM's Dept"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNRWp0YVVjRUpvY0NoY1owR0p1UG56YVpoaDEwT3R3Q1NXcU5HQTVuc3VBTTZNUEotXzNseWdZQkc5VzJkVGkwbnBEVjZEeE9rQjAwbg?oc=5",
+     "title": "Fadillah Sole Deputy PM As Zahid Exits Cabinet - PM Anwar"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jN2FoTGlpbFdPaDBtbHJibXhqdmZJTDRWLXVac2U1ZS1iLTI3S2tjcXVfTV9UdmNzeWFHaEJqaGFvYk1nV2QzX1Q4UjNjWlQ4?oc=5",
+     "title": "Fadillah to be sole DPM as Zahid offered post in PM's Department"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5",
+     "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0x0VnhwZzNfQ2VSd2dRazByWEZiV2ZyNU9jdzloOUtwX0NMNFlUMkZMRXBMVFhYcVRzWGp5X0lEWmJlazVKc1VxUXYzQ0hsNXRydXNRYWFkaFNENDZnMjlTVHk2aVJVYW1rUzZNbENZS0UwdXpQOE0tckc0X29nX0FIQVRHSjFpX2hRSmtqUzVya3RGTnZxdTkyc3JTVDBVamt3TXdadWxPSW5CR2fSAbMBQVVfeXFMTWxWWkQ4YTZBYkpFTGxIVlpiTGpjY0pqYU83eTQ2OWVhREEtSEdOTG1iREY2djlaeXZzMERXaXNxTTZ4WEk4TDdnWVdpcU01V1JWZVI2elhOeExfTkxWQ0hBWDdiYkhSQnBOVlRXVFBadXNkTWxzMnNyTTFUdjNiZnJrQ1VvSmtjZHpMN1J2ZElDcXVvUC1uS0kxdnN2Rmg5Vmc1MEVhck50b2tyMldkeEdWSU0?oc=5",
+     "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12THRYZ0R4dGJabGlxcUdMakVQUFBsWXFmWmVmZkcxeWR3dDhpV2FPVkZxbVh4bE05YUZ0bE5OUTJlUTZDekM5SllIQ2liLWNLdnhhenhPeXhtQTN2YXNXVVRnN0pGd1Q3V0FJdmlTbm5oTlU1MTNTSFZGTUlEbWM?oc=5",
+     "title": "UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister’s Department: Anwar"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "[UPDATED] Zambry dropped, replaced by Lukanisman as higher education minister [WATCH]",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcHEtbi1JTEtQQlZ5alltREJYVXAzcm1Hc0plblZwVzRQcWtTMmZrcGVaZVFrZWV1ektTSGNEdzJVOV8xTkl4eC1YSHJJeFRRbnpTMjJpRWU1bGgwc2tJdFhURWJVa05VWmJzU1Q5ZExyS1ZxanVvTHA2eWRleXlDbzlEdUxsNEZkNjdHcTN3MWJUelc1OG1BY0k2NTB1TWZpbjB1dUZ1WmFBN2V3M1BodnJnUGpOa0dLQUI00gHAAUFVX3lxTFBFNGUwRTR4MEJYTGlNcWhmMmdqVGpwT2V6S0QzV1lsdkxPTlR6UTFYeGUzb0pRdXlYVHZvR1RiUUk2Y2s3WG93RzdkZUtBRnd1YmM4QWlSblI2NVdaNkRMVUpFeXdFckJmdzNyV0lMNjkzMXVrTDlFcEVoTmxxQnZkODNHZVlfUHZaZ19tYzhpTnFPVlpvOURDcS1WdTFEZVkyNTY5X3d2Qkh5MWQ2WjNZbl9qMHJraXZWV3ZsX2dLVQ?oc=5",
+     "title": "[UPDATED] Zambry dropped, replaced by Lukanisman as higher education minister [WATCH]"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMEZJTmJNVlNzcXFQbElsenVVSzllR2hxMVhCS2syOERaS1MwWHRtRXVBQ1ZKb2VYYTNoMXE2dkRvNXdvdzlXdTdwUlZyZm9aZHA4NTRRS09jZzhLSlh3bHpLLU5JTk5tRkdkaWt5TjZYUUN0ZGZqdUhoMUUxZDIxSkV0T1B6andNb0ZndWRxdnB3QTA3eDhDWXcteDk3ZlM4anhGVjB4cExtM2dqNUZfb3cxZ3NhQ3kxQkVSNmlQU1VkSF9VYm5HQ2tUM2FjQWpfZlY4cFVB?oc=5",
+     "title": "Anwar unveils latest Cabinet line-up, Lukanisman Awang appointed Higher Education Minister"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3laSEhSdDJRSFF1TVZCUW9SYU5NVklPazIzcy1ld1JicFNRMTBucXFIOWdJVzNKQm50VVZlcFJiUFJjUjFmSjVLSUZaS2xmbEg2NEFLWTFja3JBaXR4RVNNWXczeXJvdFE0SkdISEVhZmhYRXdRODVHLVFPcGJaZHo0S1JSbFNxS29ETFhRWU42UTdNY0pzYTVhbjBOWmd1MlhJNm8yWXJlY1pScmlrb3V6SDh1WkpkM2NnQ1JIb1k?oc=5",
+     "title": "UM student group urges new minister to repeal UUCA, introduce free higher education"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56bWdqaHpHZC1SSjFZS2ZxX0t6UmhNbUxTSDRQUUlvWXNJM0MxbzlIc3B2aC1PbkR1LUppSUI3M3RPSURaMDNYWGJyXzVobVJq?oc=5",
+     "title": "Lukanisman named new higher education minister as Zambry dropped from Cabinet"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Rombakan Kabinet: Siapa muka baharu, siapa bertukar portfolio",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlJFV2djbkt6S2VTelI5dXlXT1dPYXVDb3dvSGE1WEhISGRHZlNlSHhVQmlBRWl2ajZNRmpqWWRlUVl0RWlRQTUxaE8wZkFNQWZzcWZJdHAyelpwWEFvLWxYbTdReDVPRXJCb2ZjSlFBTW5yLWo1NDNzZWIybkl3UjEyRWhlVmM5T21LUVlVdjRCSTM4MVdoNDVfY3A0V3ZKWlYteXk3MjdwQUlmMGtMTjQwWG4yWER4VUHSAb8BQVVfeXFMTnFsNUZLWW5SaWppejJsejJmenlETW44azJtM2RkbVJPZEo4ckZjVFJyM1ZmcERUZ3FnVHdxMGc4NVlEUVBUMmdRU04tWHBrd0U1eC1BV0NWLWNyZ3RVdVpmclhEaDB0WmU1QVQ5RFZhdERKeDdBZEZyNklKRHVuQ0U1RThLNXplNXcxU0E3Wm1QYXlhWjZ6X21hWS1ndXlUaGlNSlU4eUFOdHIwdHZDRTJLUHgtMmJWZVdzSDYtU28?oc=5",
+     "title": "Rombakan Kabinet: Siapa muka baharu, siapa bertukar portfolio"
+    },
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/rombakan-kabinet-iktiraf-kepimpinan-sabah-sarawak-dan-labuan-kata-mustapha",
+     "title": "Rombakan Kabinet iktiraf kepimpinan Sabah, Sarawak dan Labuan, kata Mustapha"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbnNUTmVHOHRJWU5BclU4eEpzc0gyT2ZUOUlKaW5Fb1JUcVJvRTk4T2Mtdk1xeldzRGlIZnNqRVZNbXFNZFdoZklqYklacXViQllYWVA5c3VZLWQ0LWJzZnpKamFwNjRKdDYweHc0WURkTWxvbHZCZkJKd08zV1Naa1hrR0VQNUFoLTNST3JPcjRGVHliU2lHdno1THNxSGVyb0ZoLTFQYjdvTXBIY0JEMDVCNHRRWE9ONHpQcWF3dUlYS0VUUFkwTFh2bWJIWlczNWc?oc=5",
+     "title": "Rombakan kecil Kabinet Madani boleh perkukuh Anwar untuk kekal PM penggal kedua - Penganalisis"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Elaun sara hidup pelajar Tingkatan 6 diagih mulai 25 Januari",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "Berita Harian",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFNLaEFFMlhoQU90Y1l4SFBQMkE5ckI4b1pCRE9fSkpSRU1pUzZHU0xXa29jQ0dIS2xHNDg0V1pqcldTOG1MbWpScnljb29pRmFsMGRWMXpFSTdZS0FvSzJQUklWa0xxOEVRZUlPZVRFZGlYTWxzclFONHN4RVRhdTYxTTU5b1pUQVU0ZGw4X3o0RHJwUFlqX3VuRmpweWxjOUtpYzJQNjdYV1NySlJnQTJvQmJrZGdjMXJR0gHAAUFVX3lxTE5Zel80aG1mNEwyWHpYaF9YOEVzcWdmUXpMczBhSWV1eGNaeEJVMk92VjVSeFdSQy1tN2gwLV9wREpMTUZvcVBYdVdCV3V0X20xWlUtMjR0V2J0NXVxZWpuT2hzRnhFc0RRZWRyMjlQLU01MGU5dmJLeFVFby1QNkNkSUpadWpWUXZPMk5RazM1dEt6c293QUV5Ni1VdFpQaWVLZFllN0g4ek9lU3NxNlBpWFFBSmlhcXVCNUFoUi1hSQ?oc=5",
+     "title": "Elaun sara hidup pelajar Tingkatan 6 diagih mulai 25 Januari"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd09VWVo4bmlsQ0x3SU5JZVJmVkRLMzFfTXVoclZDQi11YmY1Z29lNXJLeF9RWnFzVlpFcUVqYlVtNm5rZFdzMXRDaFVBRFVkRDR0ZE1DaWRWV1V3aXJvVXhHUFhtSUxIakNaZkV6QkRCbGlrUEpGUHpfNV9ycFIwZnZwMTJtSVh3cndSbU81OU54REh1QUZ1Yk5aTWozUFU?oc=5",
+     "title": "Elaun sara hidup tingkatan enam mula diagih 25 Jan 2027"
+    },
+    {
+     "source": "Utusan Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNUFkb2l6Z0gyb3hWT2NmdzkweDVSVUs0VXVLanp0X00ySzd1YjFjRWFhS0ZocS1MaGtuUmlidm15bkNWY3VKM2hSZEY5aE9KTTVJMm1xUFJiNWdBWUZoOG00M3FvUVE4SzdzUVRQRUVpX0Q2UVJ3ZGE0anJIcllQM0VOZVh2U29OQWtQUi1LRWoyS2F0RDVzWW01cDVPNF9uZ242TFJScw?oc=5",
+     "title": "Elaun sara hidup Tingkatan Enam mula diagih mulai 25 Januari"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Anwar invites Zahid to rejoin cabinet, but not as DPM [WATCH]",
+   "summary": "",
+   "scope": "my",
+   "category": "政治",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMmFwVXZSZHVNZmZmbmw0eDR3bGZOQ1Y4blU1QUlJcGZZcWQyQjBLdXJkcXZrSENFU1ZxdGZIUFRHd2V0dkNnczBTbTJqaFVfSVFRa0Jja3g4MlByQmJCNkxJOHdnaDVpNWZrZkk1dzU3UXRHUUNoQVUwTUs5SkNxX0NzV2NqZHZLSVRSZnpTeENQVElmWTRFWDJLWDNNQ2Ex0gGmAUFVX3lxTE80RnJzanBnaVVWSFQzRHVXTzJIUXBlMk1IUGM4UUEyMEcxd3Btb1prQUJhYVM2RHFnU3FtaTdGX1RRNVV5MGRIT0lhWk9iRkpKRWpXc01tM1FFZU1NZFNNM1VIQk16MVNDcHAxcEtUV2FDN3lrSjJkQVd2YWFPU0tIUXNaUUhJbUJpM0JpQmpIN05aRTJDUGhiN2JxX1FZbVVmdXh4V1E?oc=5",
+     "title": "Anwar invites Zahid to rejoin cabinet, but not as DPM [WATCH]"
+    },
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGtxY1gxQ2xGMTNNcjdEc1dEd3diV2U3Z2dxdjlUS29ROGNCVnI1ZjhxWHcxcW9Cc1ZPM0p2RDE3UEt2ek5SSzJ4ZWVCVkV1dGpZU0VHcm5hYTdiRmdlaVJBZG9TQm5xd3lYbTVnaHNia2RBNDROUjE4T0ZpNkg4TWFsMFJLdnJBeEpZZE5Ib1ZjZmtUYXdmMUo1TUNNd21Sd2c?oc=5",
+     "title": "Zahid resigned before Cabinet reshuffle, says Anwar"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qTVF3RkN0cGJ3d0ExeXRyblNjWGYtUG1TdHZGcmktcUNmRS1kMkRNbFpNQUhhbXJHR0dySWFYYTQ4bG1SYVNSZGlScE05bEJJ?oc=5",
+     "title": "Umno ministers given two days to decide on Cabinet positions — Anwar"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORDBZLXB6VUhCdHZSNGJoN2toVkIwTFBQaVVXVFc2WHZPS1M1NHgtaHVGNmowTk9NcXlldFVDTGZvTlN4VTZYOHJDc3FLUU1PQWNrdE4xbGwzY0sxMGxveFRVQlpTc2F1eDh2TV83dW16Qm91MUdtd3FwY2hRUXRPeUZzcTNsUmdiV1dEYVNMWmRjYUd3V2tEdGdJSG8tOF9oMTJ0UUVfeGhCUEpkMXNTb01HODFzMjTSAbwBQVVfeXFMTlhuaWpxel9NeUVqMTRiWnhmU2xUeUdPLWZuTXJtb05tazRhTEFqTHJ6cHRzb2pXdzM0Ql9ZdmloSTFyeDhrV1BLVko5NWtlczlvSmZRZFZhbHRDa2NHMk9IT0N6MllnVFZ3WnY5TUFYUVk1Mng4cXNFNWNPc2t2M2dobDNGM2dST2pIMWtmSzRoQTd4NlFxN3MycHYyRGEyenpFWGcxSUNaX0lrTE0tckpydWhaY084NUJOVWM?oc=5",
+     "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kUVFxbkNpMjN1VlJZSVA0cUlYYzRUckdudVlQQWRKeHQzT0dYRkd4QTgwdFpodVBscmF3Q1pFOTRyRDRCVXZvXzBiMERSLWZQ?oc=5",
+     "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+     "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Zahid to chair special Umno Supreme Council meeting tomorrow",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYVF2Vklab05vNXV6S1FUQWVaVE1ISXhSOENDdHdLNE1oQUhzaHFGcEoySjdwaHhYNUZsZXhvb0dSbldkeU9SbnZJYVVPanZrcHp5N0FleE0tNzBXVFNaUWxLeTVCTFptTWNwS0xZT19LUVEyS0luaFdrOWdwanZRclREODdPVklpR3IweEFNaWtyV21kb2JGc2RhbldZRksya1BJTVNUdWtuSUZCVXNjcWtRa2tJMlhIeUNNQkFJNNIBsgFBVV95cUxNUms2ajBzZnFKWTZ5d3dXbUlzcWgxT3UtbWY5NjdkSXFteUVXUmtxQ2F4NTNhQ0pGZHU5ZWtqenBnMTZFRnBVdWRoSnFUTEU1XzcxY3ZsMkk0V2pWUkxSTHdiQlFBcnBHZkRVWUpMSG05UG1kTlowVXFBTXhTQnczZEhyU0lteFI0Y3NMNXhFTUpzVlQwZFMxMjdyZnZzNjAzVFZpSG5fNnhFRTNfbGRocDhR?oc=5",
+     "title": "Zahid to chair special Umno Supreme Council meeting tomorrow"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnV3ZuZ2JGdmlaYzhmaE9vb29SZXl4RC15b1cxWGNNOGhWT1pLYjJEWHpiMTIxeG5lbFE3TEw2aWM4cGdiMDRmRXNDMklwUkxmVGNiVzJQWFduNlc4?oc=5",
+     "title": "Brazil Condemns US Strikes On Cuba, Urges UN Security Council Action"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmxtWlFhZGNhdS04UVVOd3hMamc4bUhxY2RiNWgtWThjX2xaSE14dGVRUlh6LTN5emVtZHFfR0RaMzVfUU42Zl9yaDk1ZUxWaFNhVW1LSVpiSHg4Wnlac0VicFQtdE90VDMtaFlQZVFURmttUDRPcnFkWi1jY19zTUNZVVg4Q3p6UGpSU20wYWlodw?oc=5",
+     "title": "UN Security Council to hold emergency meeting on Cuba"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "New Harry Potter series breaks HBO streaming record",
+   "summary": "",
+   "scope": "my",
+   "category": "要闻",
+   "importance": 3,
+   "owners": 3,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/29/new-harry-potter-series-breaks-hbo-streaming-record",
+     "title": "New Harry Potter series breaks HBO streaming record"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12RklNVmdFU0IybG1ibllLUUR4b09kZTQ1V2xxdzVkRnpWbTdvX3VUNUpCWkY5VlV3OUtGMTczcnlScHVLaVl3UlROQ2VmRnZmQldIYjVaSWR1VC0x?oc=5",
+     "title": "Harry Potter Tops House Of The Dragon With Record HBO Series Debut"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRzUyekVlSmNLTExHUkMtNklQVUdUUWV3WnE4WGRER3hVbVNQZXA3MVR0MUI3dUlnLWpEV1o5VjVPa21TaExaaGRkVGYyLU0yWk1rTEFWNVI5V00?oc=5",
+     "title": "Harry Potter series reaches 46.8m global viewers, Skydance says"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Investors Require Certainty, Anwar Emphasises Need For Clarity On Election Timing",
+   "summary": "",
+   "scope": "my",
+   "category": "经济",
+   "importance": 3,
+   "owners": 3,
+   "work": true,
+   "links": [
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCQXYzNl9sMVpLRGs5emVCaVZmcGVFTmJMY2hCNGRpa2FkZC1iMnMwLW5SbGotWUVqX3c2WEhqa1JWLU1HQVoxclJsbnNFSWtaTjhPag?oc=5",
+     "title": "Investors Require Certainty, Anwar Emphasises Need For Clarity On Election Timing"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDZhUzlVVWE4TUxkTGw3T2RQMkdVZnQzeXlaUEhUbTJ5eElrT1hZTGRPX0gtYkE1OXZmSEpBaGZkNmZEbjBuV1R0dy1PZXFlMGZzSlFEVm9SNi1uRE5CVUppX3NqZEx1REtCNjdSLUxNMG9qQVZ4a1FneXhOSC0wVzkweUR3S3V4V0llaWZHMXN4eXlrYXF0NnpFY1dsWnFa?oc=5",
+     "title": "AI enrichment classes for children are gaining popularity in Singapore. But is there a need to start young?"
+    },
+    {
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaW0tbG1HVTZQeUtYSUNxYzk5ZGRLM1VxTGgzeWRlTWc2dzZQODdDd1RXRnp1Z1FVSFhUOThpYlJkcWdOTzNJT1VTdk1tUE9QbUctdkNUd0hncEZpLWFTTC05UlpHbW1oLUdkTHd2STA0c252dHZ6TTUtd1dWbU1UU1haaXo0bk8zM1NEVDFrYmpCWFBSUFVjaEpob2hNb1lOV3BDLTlSdkRSSFBBbTBzcHFvTGd3Zk5BQzN0LXpwUzJEZ19iWFcwRnBZbUx1dWgzX0E?oc=5",
+     "title": "Others Investors Require Certainty, Anwar Emphasises Need For Clarity On Election Timing - Bursa Malaysia"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "- Bursa Malaysia",
+   "summary": "",
+   "scope": "my",
+   "category": "经济",
+   "importance": 3,
+   "owners": 3,
+   "work": true,
+   "links": [
+    {
+     "source": "大马交易所",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczh1cTdDYkQxWmY4ZmZYSEZfb25BTUc3NkRudWJSMFRYanBaR1U0UWJNQVdiNV8xaFRRZS1CQ0lGNWdVRi1MUUNxYTgwWjJzRTBuRkM0MGpneXlFMGlKWGpEaEhLUjQtcGppMVdDM0ZESmVFVElhNVZCVHRNYUhFbkhIVHUyaHc?oc=5",
+     "title": "- Bursa Malaysia"
+    },
+    {
+     "source": "统计局",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeGhxcGhBRWxVT2s0TFJTelJfR2VqVGhLOG5GRGtLQ0ZKT0tEd1hqUTM0UXJfR2doYXhZSm8wMTFQWThmWnhrYlZHeUQ3Y2VDWERET3FXdllCTnluTHZoVHpobnA5cmppaTlrNGI3YzZzdVBuZ254Mlo5V0czVTlpeFhKdE1xUGM?oc=5",
+     "title": "Department of Statistics Malaysia"
+    },
+    {
+     "source": "国会",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSllwTGNhQ3NodFhvUlFPSW5NMlROV2lYbHp0Qi0yX3RJQWJSNDRkanpnejVSNWRqWkRtQXVEcldyZXJCbWYxYzVUWmRld3dWdndaTmFlYTJqQUxpNUdDdFA5ZjVOMC1UYWdTV1FMbW1BTTJrX21pdmZ3SkFFcWdiYy1IaTNXX0VwQ0V6Rjg5VXBJN2l6Q3NwcklmOA?oc=5",
+     "title": "maklumat - Parlimen Malaysia - Portal Rasmi Parlimen Malaysia -"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer arrested",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 6,
+   "owners": 6,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-arrested",
+     "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer arrested"
+    },
+    {
+     "source": "Astro Awani",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOam9sZWp0RTFlVlJYRzc3SzFXLUdGdVBZNno0dmJGT2hpeFFmb1d5UjFNRnkwX2pqSVZmUXVKbEhtaDNnWmVPTlFabWNzam5nX0toZTJvZEdIb3NUanhNYTZBVjAzUmN4SmVfSzF1Zmd1aXhOd3Q0QmZLNmVIbkVCeFU5ZVRoUW1rWUJ2eHRaRlhLdGpEOUU2ai01ODc?oc=5",
+     "title": "Gagal pulang ke Bangladesh, Sheikh Hasina nekad cuba lagi"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdTVNU0dWaGdfRGItdlJsMWhSQml2bUszdFI2WjBtUDhyQmlXVUN0T3pVRHNIa2ExaFNJUlI5ZDB6NVdRV2loTWwtUEp6VU90SEdqYmZubmh5MDg?oc=5",
+     "title": "Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5",
+     "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2lMb1U4aHY2Ml8wMWVhMGdYRW9MQXVpUmxqR0RINjVjbDdfRmZqY1ZSajZOZHNZR0gxVzhab0UxOURUVmVWMnVScDdjZF9pWWY4Q1BHSEszUmloU3Y4R3JsVUdEdXZaQnNDZS1xSTRFVVZnTVZBOGZFb3hWelBhTmRfaWNvNTRlbl8wVXR4QUowNHlLLUZRY3VLaXRPdmJsX1pCRXJTOXpKRXl0SF9yN1NxMmdrUknSAbwBQVVfeXFMTXMwSHZvMVhZaVAxNFIwbmZnVnZfcUJpVDlBR1U5Z1IyMEZ5cTZaZnlEZktLQUYxNm1Rbzh4ZmNaTnIwX090ODZ3SDU1Z1NtakJiakYyd1ozUDJncGtuRzB2Vk1tT1luQk9iVkhXLTZoaUd0Qk5KdWJ6ckc1SnpUSGlYVnpZY0FrTDRxakNwV2p4aDNpZEJ4eWIwbjF6OGttVlQ5djFvOUw2cTR1d2pfNFN6cnMzWjdyUGsxQkI?oc=5",
+     "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVzJFVHhRb0RGS0RULW5ycExVMVU0VFR1NXd4N1pMM1hLeDhaZmVSQ1k4M2xuMWQzTEM4MjZtNkw4VTBTZ3NXalFQZkZpVGc5UEJEVzlpM0l4VnpqaEQzNk5BS0VVRUFSTnRZRjFzQ2Ywb3VFWGl3MzE1aERLdFctSE1oVjdtSkxGUnFReFJmN2hCS041T0hsSER3?oc=5",
+     "title": "Bangladesh concerned India helped Hasina's 'staged' return bid"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 6,
+   "owners": 6,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQnI4NUhYTV9uWFBoTUxMekdxN3pCdDlXTURHRVdOZTZKd1pZbFZhQ3J0STFKU2w2MEdRVmJtYjROdjVRX2FneEIxX0QyOHRueXZyemlhSE0taWc?oc=5",
+     "title": "Putin admits Russian cruise missile entered Finnish airspace"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+     "title": "Russia's Putin admits Finland missile incursion, blames technical fault"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+     "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa25zU0I0OUVTQ0ltc25wSkhkVG50aGRmeTQyTTRQY0ppNE9FVjl1R21EZ0hlelRTdUJaOGpVU21IN0dGYml5NnhFMEhNRkIweE40TmVUUW80RFVHZzJjc3hHSXZGdVliejZwbUVOMFRjOEc3ODdKdjdVeS1GOV9RRHJzck9uWE5OZ1JZYg?oc=5",
+     "title": "Russia's Putin admits Finland missile incursion, blames technical fault"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1V6NnVQWVlUeWhDOFNDMlh0bFFmcHJObWVGU2dHVE81TUlwdVg0a2NTcWxTOU1zYmN0bThiZGRyc2VTTHZVQkplUUdvVjE0R1ZFbkdQLW5FWXloTnFpeC1PWnpwZXpjM1R3akpqWFg3Q3djd0Flc2tadEE1RlFBQm9zdHhsZVZtNjBRR0JYS29DM3RJdFlUcGttczdCbzNxek9WR2t3?oc=5",
+     "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK0gGUAUFVX3lxTFAzYkZvTXBIbWUtc2dFd0tZMDkxQmVsQVVIa3h0bVJfcGJzeUZGdWNoWDl4alJ2ZUExTGlmWjk5ZUhZakdWNUJTNHRrNEVwYkJuQW5icHBSc2FVVXVfdWtzYXZKcFpZZUszSjl4MlF5Z0c1eXNkVDVHZmdqUmRaNnpIbEMtbExkY1cwS1l3WFFUamxxRFo?oc=5",
+     "title": "Putin 'apologizes' to Finland for Russian missile incursion"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Malaysia Local & National Latest News & Updates",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "New Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNV85UjlNTXkxdDJ0Yjc3cW1BWFExZW1xcFk5T05aMDhhMFRJaV85Rl9UV0VJeEpySEdRX1JOUXduNXo4OU5zbmxmS3o1MnpET1Z1LXVIVmE4aksybUtMeFZVanJzdUJFbnA5VXVNbGV5TzNaZHk3b2lBOGhkNURSVEpQdWx3LVpYSGdXLTJfdFRuX1h4S0JWU1N5aEFUUQ?oc=5",
+     "title": "Malaysia Local & National Latest News & Updates"
+    },
+    {
+     "source": "Malaysiakini",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rSHhJQUo4QUVEdVFGNEUyc05BRG9OMDJubkphTHZDOVhQWkczX3hNV1VtQWRUYUFjWmp4QTdLeGwwQmlLRjNXOGhOS3ZBbnNSajJaWWVB?oc=5",
+     "title": "News"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdFJCNlpCQ0VzbHQyUFdTc3lMQjBsWG5oS0tGb0tSNDU3M0JWZGMzMy02TEFLcko1cFAyTFlrV2JmZ29GTk5salk0ZGJPVlM5LV9oMlVpMGx6R196Z1FkQURDN3dkWEdHbEd0dkpWN3NmeU53dWQtY2NDQ0lyQWh1THNrSF9MTkJabm9UMEpRWDlfUVQ3QWZhZkVZWVBGUmpSZFZfSl9wSQ?oc=5",
+     "title": "- AP News"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNnFwQnRwX0g2NXZ0MmR2eWV2bjE1a1NFVzBWQ1FaVE0tclZXNjRMUWRGVlJWdGktd0czaGx2UXFhcEhhRGF2QVR5ZzdfbVJBTEQxLW4zaVdFY0hSc0I4eFZkSkYtZkNtOUJJcENpWmowUHFrMU1vejVmdW5rZGtlX0FBMld6d3BweW15UENQcVlCX2lNbF80d0tfOUY2UHpMZy1NSU0wblJWNWpfa1FHdEhOQlpCbUZkbFlNNlEtMEs?oc=5",
+     "title": "World - DW News"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Banks urged to boost cybersecurity",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "The Star",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaF9KdGZycmY3bktGSGxpRVRmRGhWVFNUaC1ERmVneUtxTXYzb1RKbjlUbzU2WGhQVUV0eVc0a1RFMlI2X1NpOU1SREFRdEV6eWM0WTNDdlVHeWxia1pwOVBZTllKcmNmYUNlMlVUTnFmZUtVT0RmdFZuUkpmTS1reElkLXdibUU4dWU0MA?oc=5",
+     "title": "Banks urged to boost cybersecurity"
+    },
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/china-tells-firms-to-boost-cybersecurity-after-ai-hacking",
+     "title": "China tells firms to boost cybersecurity after AI hacking"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzRxeEtVMXhPdjh0Ukt4MU05dDVkcjJFYVh1empOYWZpY19mNHdrc2t6bE9Xd1pwTF9GR1FFckw3dXBTWUFObFVmZF9xZzJaQV9FUDZ2QVc4NVVUN01BSVEwMktNcklDVFZKd1VpeVNiR2FBeTBCRkVOTV9JR1FNX3BHSElGOGpYcEdpd3NXbFFYbjQ?oc=5",
+     "title": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident"
+    },
+    {
+     "source": "DW",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHlQN0U1aXlCNGFFYm5NaGxsckZjcm42VXZxS2FUZUJsTW5EUFI0cFAteWNmNlIxNko1QU9KT3ZWQnhOeEloSlkwME9wLWFqa0J6Yy1JUHA4cHhtM3pxVnROb3o4TjMtZnVWelpyN09kejU4U0ZzZF9KRjlsek9ScHV0N1ZacXZYREh4YzJ0U3FhWEpOUm1BaGtCUQ?oc=5",
+     "title": "India news: Cybersecurity incidents hit Indian banks, raising concerns over financial sector"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "UN chief calls for end to further military action in Cuba after US strikes",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/un-chief-calls-for-end-to-further-military-action-in-cuba-after-us-strikes",
+     "title": "UN chief calls for end to further military action in Cuba after US strikes"
+    },
+    {
+     "source": "Bernama",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTN1JrSUYzTXpXcWNCdmljcEpZSEhRSWQwY3kwSmtrUDJ0UUhYUlJ2c1dObUc3OHIyR1czbmVZd08tSEMwcGRobS1RXzFHZ3Z0MkZTVWotMG1qV2pU?oc=5",
+     "title": "PKR Condemns US Military Attack On Cuba, Calls For Immediate Halt To Aggression"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0F0SGFSWlJhN0Fjd1llTlVjM2xaa0ZKRm9NWWtSdmRXNm9hSEpsT3pKbVJKLU1ESUFzWGl3QjAyeUVtUzVrVjFwWk5IQ3NxT2hvdTJFcDBRZWh6YllUUjc2bVV4ZDIxelRabVVOdVdxZnprSTZnUzVFVmtnNkRoYTUtQnBGYzNnd09wdtIBkgFBVV95cUxQNFhNZi1VWjVIUEE3X1lab2lFdFlTakpjcWR0SXVzX2JYZDZOdVNEcHE5Sk9UU3c3VG9sQndUVkthcmxQZUZfQy11VFZ6bkhYT2pLTTYtWERfT1FqZExKYmkwQ0dBQnBJMFlFTXdQLWoxbUJBMjFEUXljLXJnUHJPRjVTVmZKVjF3b0c5Vm4xOXN2dw?oc=5",
+     "title": "World reacts to US military attack on Cuba"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb0I0Rk1EVXlsanZVb1dRRUdfVXFIbWpVdThkTjhoYkFHa3UyVnkyVFFCRTJvSVFsUVN3cnk4UURvWGlfNUpwbV9Lc1NETS1Fc0t5dVQ0NmhaYndIU1h4M0tub0k1aVVDSTFXWi1tcmN2Qnh0WjY0QmY5aXRJbFVBNTFBSTllUXR2VS1MVA?oc=5",
+     "title": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "US aircraft remain near Cuba after attack",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/us-aircraft-remain-near-cuba-after-attack",
+     "title": "US aircraft remain near Cuba after attack"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS25mYmloSndZUXdUSTVOQThqaS1WbTFDcmNSY2FSU2I5Xzlsejd5QmRRWUZwNmJMZ1EwYW9YOEM4SzJDWVVlV1R1dEEwd0tiUzBPS0FEd2lrdGVVMEY1ejB2c1VwQ0VqM2NVU29ZTDdtSnVtMTJiSVU5Y0NTTjZya1d5VkRJcmQ0d3c3YmlNMi1BYVlUX1BpSzJkLXhreGdwN2dNRWVsMNIBrAFBVV95cUxQNGhtRUhkakg0ZGNXV2pfdXZXS3I3SEFSZWU2bFhROFVVUUxsa04yVWx4LS03Q0RvU2pKc2p1UDVPT20xSHFRc19Zak9HeG9meW5kZTh0Mkx0MV9TZTNqRWhPM1lSdFd2SG83WHdRUlRYazl5YUR4eGg3QzBlWjk2bFpxcHVNYUtXMG5OVTZZbDc2d19Fd2tyeXdaMnFrSzR0bkRaaXZYcEVXNGMz?oc=5",
+     "title": "Fight, submit or rise up? What are Cuba’s options after US attack?"
+    },
+    {
+     "source": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2hHVWFJeXJiOEhCSHpSQjdmU1hfekNpbkRDUzVDNi02QmgxeTRQamRlWDFtc1lYaERqTWlfR002Y3hHbU9La1hsbWt6Z2Y1eE42bjl0ekYyazFqam1LSE56eDBLd0U4MXdOVDZjTk5FZzMzMGxwVGZqWThhZTd4SVFKSFhJenBFN2Nz?oc=5",
+     "title": "Is the US attack on Cuba legal?"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd09rMkNUb2s4UlVyVTl4c2J4TjlDQkdZdkRpdXNOLVoxV3NOMVM0dlFKaDJjMFd5dnNkZnlxOTk3ZS1DblBaYnFyXzlYeVl1WC0tVnJxUWh3VS1ZNE44aGUxQjJPaS05OTU5X0JOLTZfT3J3bzVfWEpIa2dTOXA3V1pTWUxoYi1JZGZBaGkxTWt4Q2xESUJWZE9zZGpmbV9i?oc=5",
+     "title": "What next for Cuba’s government and could Trump’s attack backfire? What you need to know"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Vatican shares images of new papal puppy",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/vatican-shares-images-of-new-papal-puppy",
+     "title": "Vatican shares images of new papal puppy"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41TkE2Q0Z0MmE1YW5oQ1FweGpBRDBReW9hSTJSYlNiVXZlX1pfbEhYU21OSVdveEpMNkRiMTVETjNKckxBSjFoenE5TTZTY1EzZ08wc0psZUFDYUU?oc=5",
+     "title": "Pope welcomes Chow Chow puppy Max to Vatican"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
+     "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkc3c0IteFI5ak9uNWJTMUNXVmFqSFNJLW9VR3ozYl9RX0t5cm84XzN1V0JjVDN1ZllRdFNFS1NpdXJHcTFYYkRzX2V4bzROYlpMaGNkWi1rREY3X0NaRGN1VzY4RmJ6bXZYVXFLSktFQ25vTHVPbzkwMlQydDdzcENQZUlUUVo0ekF5M3J3?oc=5",
+     "title": "Vatican publishes photos of new papal puppy Max"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "UK’s minister says Britain ‘can’t support’ US strikes on Cuba",
+   "summary": "",
+   "scope": "world",
+   "category": "政治",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/uk-minister-says-britain-can-t-support-us-strikes-on-cuba",
+     "title": "UK’s minister says Britain ‘can’t support’ US strikes on Cuba"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
+     "title": "Macron and UN say US strikes on Cuba violated international law"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUZNVzl5RWwxelJudm5qb3Y2N3ZZRnJJWkZkenRSSnhXb1p0NWFPbUlrZ0dFTzdBOTIzbWxHZWFWTUNELW9zY0RUZUpZWDRQZXF6LWs4Ukk2OWtoSVEwS2tfcDYxdDVwWk1qUmhOZkI0Z2pIa2JnVEFlMlotN0kydjZRdEFOZmRDODJ0cUYxd2Jmd0JTcm00R0xrUFdVM3pjZ1plRFFPdDdJa2puNzBzNdIBtgFBVV95cUxPTUR0RHVfdnMzWi1NQU8zcHNjc21uTWdTZXpiZVB0RDdPZzNTZUdERFFqb2F4WUQ1VTFzcjJZMU1zMnpSb2dDemxPVm9hWmNldXBnQS1vQkVyS1o1MkJrVnRiRjg3Vk5aVk52R2JaV1pkYXBkX3NpUmdaWUdGbHlyb3hYcGZHYWh6elhNdjJSZnJiRkt2dWxHODBYOXBnTGxoM3FNWl9IbnRMVUpXeGFQVVRmT2RtZw?oc=5",
+     "title": "Experts say US strike on Cuba violates domestic and international law"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM2oxUF9Ea0F2M1NGUTFHOENVV2hKQUdxR0x2UlE2c2lBM29rU2RKUTFUM0Z0MjhEWDVCSHNtMFNwR3FNeWVVWklRZDhraWpUQkF1NGxmQkF1Zk1xQ1kyWENkNGhfTE12TUhGODdjdDZNaHREcjlTS2djcmlsZjk1WHJtcVE?oc=5",
+     "title": "Burnham stops short of saying US breached international law with strikes on Cuba"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Stocks rise as markets shrug off US attack on Cuba",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "FMT",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba",
+     "title": "Stocks rise as markets shrug off US attack on Cuba"
+    },
+    {
+     "source": "The Edge",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vRGdMSkRKZzZ3YXNTREFzamJ3Um9EZ2gybEtsUVBwWmlWd1NsNEZkTS15N045Y1N5QTYtZWJMdkR5RWZxamRGTXowT2Y1WFB6?oc=5",
+     "title": "Global stocks rise as markets shrug off US attack on Cuba"
+    },
+    {
+     "source": "AP",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+     "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNengzckVvWGV2TWtIYUI5NUJkVm51dy1MVU1Ec2FGd2htMEVHbXZ3YVBtcEcxZlVtUk93MFAwWmJreXlta1k0b2NSckIwbEd4TWQ1XzBWdkdDd2lvUVl5bXRBdllLRnB0Zjk0cVNObExYeWZDeGk5bWNKaGNoc1FuNldBd2h3S1pZRkRELVV3enRka0J6WUN0RDhhSmM3MGRJdVkyZ2NR0gGrAUFVX3lxTE00Y1lrUUNPQTZEdzd0TWpwQWlDb201SW5uZ2tMY21yZF85VGtKUFlfa01xY3p5amhVT0ZseFFlVF9VSFNFMmtqcTFkZmFta0wzMkRtdTdqdExoOHUwMDE5YjUtSUJidU5OOWZPcmVSQTNmR3IxTlM4QWREa3I0azVBTjdZN0xCWmdVM2J6b0F0VkU3SWNpZEQ3Z2lDTV9vQVR2SklZalNvSUVZcw?oc=5",
+     "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "summary": "",
+   "scope": "world",
+   "category": "要闻",
+   "importance": 4,
+   "owners": 4,
+   "work": false,
+   "links": [
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs?oc=5",
+     "title": "Trump chose a limited strike on Cuba - but what comes next is unclear"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+     "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sWDVodDJYUVNsQ0dWVXpzU2g5UF9ZOTl2UmJ1SXNPWHQ2N3MzdFNERjM1dXpEM1plcU1vUkQtamJJQk9zUUszOHQ5Y2M1NFpMdTdnd21vRlVrWW1nSzMtMzZMcTdRVzFLaFV1RjhscVRIcVFfNXFfV0Fub9IBgAFBVV95cUxPajNPa3RnZkQzOU96WU45STlNbDM3MGM3TFBOMnFqSkhkcEY1S29XdEdpYnRmT2wwZUZMeHNGcUl6a29xc0hkT1owTTRURWRTUDVDTkJRZ1FDVWlLOFNnWDhIb2hfWXFVZ0lEWThwcHBPT3FOV2tmOE9GLXJYX2MxZg?oc=5",
+     "title": "Why did Trump strike Cuba now?"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlVqSHF0S1RMdGtCcWhKZGhUQnB1em5SNDU5ZXUwektUUWc3TDRybm1zRndoY2dnUm5fV2d2dEUzbEd6UDk5SXFDNTEzZnNlODNNQnFZa1J5UXBXTmxrMHVuclQ1REt5SWJJX0FmVHBTSk5Zc3l1TVc3MHdxUFdvMFZoMHY?oc=5",
+     "title": "Experts and officials question what’s next after Trump’s strikes on Cuba"
+    }
+   ],
+   "new": true
+  }
+ ]
+}
